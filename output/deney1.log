@@ -1,0 +1,3001 @@
+[     0.046 ms] Basladi: 4 is parcacigi, 1 tampon, 60 sn
+[     0.355 ms] KILIT  C1, A kilidini aldi
+[     0.359 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[     0.394 ms] KILIT  C2, A kilidini aldi
+[     0.398 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[    20.554 ms] KILIT  P1, A kilidini aldi
+[    20.562 ms] KILIT  P2, A kilidini bekliyor
+[    20.568 ms] URET   P1, A tamponuna 1000001 ekledi (1/6)
+[    20.570 ms] KILIT  P1, A kilidini birakti
+[    20.574 ms] TUKET  C1, A tamponundan 1000001 aldi (0/6)
+[    20.576 ms] KILIT  C1, A kilidini birakti
+[    20.580 ms] KILIT  P2, A kilidini aldi
+[    20.585 ms] URET   P2, A tamponuna 2000001 ekledi (1/6)
+[    20.587 ms] KILIT  P2, A kilidini birakti
+[    20.595 ms] TUKET  C2, A tamponundan 2000001 aldi (0/6)
+[    20.598 ms] KILIT  C2, A kilidini birakti
+[    41.350 ms] KILIT  C2, A kilidini aldi
+[    41.356 ms] KILIT  C1, A kilidini bekliyor
+[    41.374 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[    41.381 ms] KILIT  P2, A kilidini bekliyor
+[    41.387 ms] KILIT  P2, A kilidini aldi
+[    41.390 ms] KILIT  P1, A kilidini bekliyor
+[    41.397 ms] URET   P2, A tamponuna 2000002 ekledi (1/6)
+[    41.402 ms] KILIT  P2, A kilidini birakti
+[    41.411 ms] KILIT  C1, A kilidini aldi
+[    41.413 ms] TUKET  C1, A tamponundan 2000002 aldi (0/6)
+[    41.415 ms] KILIT  C1, A kilidini birakti
+[    41.431 ms] KILIT  P1, A kilidini aldi
+[    41.435 ms] URET   P1, A tamponuna 1000002 ekledi (1/6)
+[    41.437 ms] KILIT  P1, A kilidini birakti
+[    41.441 ms] TUKET  C2, A tamponundan 1000002 aldi (0/6)
+[    41.443 ms] KILIT  C2, A kilidini birakti
+[    52.384 ms] KILIT  P1, A kilidini aldi
+[    52.388 ms] KILIT  C2, A kilidini bekliyor
+[    52.399 ms] KILIT  P2, A kilidini bekliyor
+[    52.404 ms] URET   P1, A tamponuna 1000003 ekledi (1/6)
+[    52.407 ms] KILIT  P1, A kilidini birakti
+[    52.411 ms] KILIT  C1, A kilidini bekliyor
+[    52.418 ms] KILIT  C2, A kilidini aldi
+[    52.420 ms] TUKET  C2, A tamponundan 1000003 aldi (0/6)
+[    52.421 ms] KILIT  C2, A kilidini birakti
+[    52.427 ms] KILIT  P2, A kilidini aldi
+[    52.429 ms] URET   P2, A tamponuna 2000003 ekledi (1/6)
+[    52.430 ms] KILIT  P2, A kilidini birakti
+[    52.434 ms] KILIT  C1, A kilidini aldi
+[    52.436 ms] TUKET  C1, A tamponundan 2000003 aldi (0/6)
+[    52.437 ms] KILIT  C1, A kilidini birakti
+[    72.469 ms] KILIT  C1, A kilidini aldi
+[    72.476 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[    72.513 ms] KILIT  P2, A kilidini aldi
+[    72.524 ms] URET   P2, A tamponuna 2000004 ekledi (1/6)
+[    72.530 ms] KILIT  P2, A kilidini birakti
+[    72.537 ms] KILIT  P1, A kilidini bekliyor
+[    72.541 ms] KILIT  P1, A kilidini aldi
+[    72.543 ms] URET   P1, A tamponuna 1000004 ekledi (2/6)
+[    72.545 ms] KILIT  P1, A kilidini birakti
+[    72.553 ms] KILIT  C2, A kilidini aldi
+[    72.558 ms] TUKET  C2, A tamponundan 2000004 aldi (1/6)
+[    72.561 ms] KILIT  C2, A kilidini birakti
+[    72.573 ms] TUKET  C1, A tamponundan 1000004 aldi (0/6)
+[    72.576 ms] KILIT  C1, A kilidini birakti
+[    83.491 ms] KILIT  C2, A kilidini aldi
+[    83.494 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[    83.497 ms] KILIT  P1, A kilidini bekliyor
+[    83.500 ms] KILIT  P1, A kilidini aldi
+[    83.504 ms] URET   P1, A tamponuna 1000005 ekledi (1/6)
+[    83.507 ms] KILIT  P1, A kilidini birakti
+[    83.512 ms] TUKET  C2, A tamponundan 1000005 aldi (0/6)
+[    83.519 ms] KILIT  C2, A kilidini birakti
+[    83.523 ms] KILIT  P2, A kilidini bekliyor
+[    83.530 ms] KILIT  P2, A kilidini aldi
+[    83.532 ms] KILIT  C1, A kilidini bekliyor
+[    83.539 ms] URET   P2, A tamponuna 2000005 ekledi (1/6)
+[    83.541 ms] KILIT  P2, A kilidini birakti
+[    83.548 ms] KILIT  C1, A kilidini aldi
+[    83.550 ms] TUKET  C1, A tamponundan 2000005 aldi (0/6)
+[    83.552 ms] KILIT  C1, A kilidini birakti
+[    94.507 ms] KILIT  C2, A kilidini aldi
+[    94.510 ms] KILIT  C1, A kilidini bekliyor
+[    94.517 ms] KILIT  P1, A kilidini bekliyor
+[    94.522 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[    94.531 ms] KILIT  P2, A kilidini bekliyor
+[    94.667 ms] KILIT  C1, A kilidini aldi
+[    94.669 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[    94.676 ms] KILIT  P1, A kilidini aldi
+[    94.678 ms] URET   P1, A tamponuna 1000006 ekledi (1/6)
+[    94.680 ms] KILIT  P1, A kilidini birakti
+[    94.685 ms] TUKET  C2, A tamponundan 1000006 aldi (0/6)
+[    94.688 ms] KILIT  C2, A kilidini birakti
+[    94.694 ms] KILIT  P2, A kilidini aldi
+[    94.698 ms] URET   P2, A tamponuna 2000006 ekledi (1/6)
+[    94.699 ms] KILIT  P2, A kilidini birakti
+[    94.703 ms] TUKET  C1, A tamponundan 2000006 aldi (0/6)
+[    94.704 ms] KILIT  C1, A kilidini birakti
+[   115.071 ms] KILIT  P1, A kilidini aldi
+[   115.075 ms] URET   P1, A tamponuna 1000007 ekledi (1/6)
+[   115.078 ms] KILIT  P1, A kilidini birakti
+[   115.085 ms] KILIT  C2, A kilidini aldi
+[   115.088 ms] TUKET  C2, A tamponundan 1000007 aldi (0/6)
+[   115.091 ms] KILIT  C2, A kilidini birakti
+[   115.121 ms] KILIT  C1, A kilidini aldi
+[   115.124 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   115.130 ms] KILIT  P2, A kilidini bekliyor
+[   115.134 ms] KILIT  P2, A kilidini aldi
+[   115.138 ms] URET   P2, A tamponuna 2000007 ekledi (1/6)
+[   115.141 ms] KILIT  P2, A kilidini birakti
+[   115.151 ms] TUKET  C1, A tamponundan 2000007 aldi (0/6)
+[   115.153 ms] KILIT  C1, A kilidini birakti
+[   136.049 ms] KILIT  C2, A kilidini aldi
+[   136.055 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   136.085 ms] KILIT  P1, A kilidini aldi
+[   136.090 ms] KILIT  C1, A kilidini bekliyor
+[   136.100 ms] URET   P1, A tamponuna 1000008 ekledi (1/6)
+[   136.103 ms] KILIT  P1, A kilidini birakti
+[   136.109 ms] KILIT  P2, A kilidini aldi
+[   136.113 ms] URET   P2, A tamponuna 2000008 ekledi (2/6)
+[   136.116 ms] KILIT  P2, A kilidini birakti
+[   136.125 ms] KILIT  C1, A kilidini aldi
+[   136.127 ms] TUKET  C1, A tamponundan 1000008 aldi (1/6)
+[   136.129 ms] KILIT  C1, A kilidini birakti
+[   136.135 ms] TUKET  C2, A tamponundan 2000008 aldi (0/6)
+[   136.137 ms] KILIT  C2, A kilidini birakti
+[   146.072 ms] KILIT  P1, A kilidini aldi
+[   146.077 ms] URET   P1, A tamponuna 1000009 ekledi (1/6)
+[   146.080 ms] KILIT  C2, A kilidini bekliyor
+[   146.085 ms] KILIT  C1, A kilidini bekliyor
+[   146.090 ms] KILIT  P1, A kilidini birakti
+[   146.110 ms] KILIT  P2, A kilidini bekliyor
+[   146.114 ms] KILIT  C2, A kilidini aldi
+[   146.117 ms] TUKET  C2, A tamponundan 1000009 aldi (0/6)
+[   146.119 ms] KILIT  C2, A kilidini birakti
+[   146.126 ms] KILIT  C1, A kilidini aldi
+[   146.128 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   146.135 ms] KILIT  P2, A kilidini aldi
+[   146.138 ms] URET   P2, A tamponuna 2000009 ekledi (1/6)
+[   146.139 ms] KILIT  P2, A kilidini birakti
+[   146.145 ms] TUKET  C1, A tamponundan 2000009 aldi (0/6)
+[   146.147 ms] KILIT  C1, A kilidini birakti
+[   157.098 ms] KILIT  P1, A kilidini aldi
+[   157.102 ms] URET   P1, A tamponuna 1000010 ekledi (1/6)
+[   157.104 ms] KILIT  P1, A kilidini birakti
+[   157.112 ms] KILIT  C2, A kilidini aldi
+[   157.115 ms] TUKET  C2, A tamponundan 1000010 aldi (0/6)
+[   157.117 ms] KILIT  C2, A kilidini birakti
+[   157.122 ms] KILIT  P2, A kilidini bekliyor
+[   157.127 ms] KILIT  P2, A kilidini aldi
+[   157.130 ms] URET   P2, A tamponuna 2000010 ekledi (1/6)
+[   157.133 ms] KILIT  P2, A kilidini birakti
+[   157.136 ms] KILIT  C1, A kilidini bekliyor
+[   157.140 ms] KILIT  C1, A kilidini aldi
+[   157.143 ms] TUKET  C1, A tamponundan 2000010 aldi (0/6)
+[   157.145 ms] KILIT  C1, A kilidini birakti
+[   178.069 ms] KILIT  C2, A kilidini aldi
+[   178.073 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   178.109 ms] KILIT  P1, A kilidini aldi
+[   178.128 ms] KILIT  P2, A kilidini bekliyor
+[   178.139 ms] URET   P1, A tamponuna 1000011 ekledi (1/6)
+[   178.143 ms] KILIT  P1, A kilidini birakti
+[   178.149 ms] KILIT  C1, A kilidini bekliyor
+[   178.152 ms] KILIT  C1, A kilidini aldi
+[   178.154 ms] TUKET  C1, A tamponundan 1000011 aldi (0/6)
+[   178.156 ms] KILIT  C1, A kilidini birakti
+[   178.168 ms] KILIT  P2, A kilidini aldi
+[   178.171 ms] URET   P2, A tamponuna 2000011 ekledi (1/6)
+[   178.235 ms] KILIT  P2, A kilidini birakti
+[   178.243 ms] TUKET  C2, A tamponundan 2000011 aldi (0/6)
+[   178.245 ms] KILIT  C2, A kilidini birakti
+[   188.615 ms] KILIT  C2, A kilidini aldi
+[   188.621 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   188.663 ms] KILIT  P1, A kilidini aldi
+[   188.674 ms] KILIT  P2, A kilidini bekliyor
+[   188.684 ms] KILIT  C1, A kilidini bekliyor
+[   188.693 ms] URET   P1, A tamponuna 1000012 ekledi (1/6)
+[   188.696 ms] KILIT  P1, A kilidini birakti
+[   188.706 ms] TUKET  C2, A tamponundan 1000012 aldi (0/6)
+[   188.710 ms] KILIT  C2, A kilidini birakti
+[   188.719 ms] KILIT  P2, A kilidini aldi
+[   188.720 ms] URET   P2, A tamponuna 2000012 ekledi (1/6)
+[   188.722 ms] KILIT  P2, A kilidini birakti
+[   188.727 ms] KILIT  C1, A kilidini aldi
+[   188.729 ms] TUKET  C1, A tamponundan 2000012 aldi (0/6)
+[   188.730 ms] KILIT  C1, A kilidini birakti
+[   209.687 ms] KILIT  C1, A kilidini aldi
+[   209.691 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   209.694 ms] KILIT  P2, A kilidini bekliyor
+[   209.706 ms] KILIT  P1, A kilidini bekliyor
+[   209.724 ms] KILIT  C2, A kilidini aldi
+[   209.740 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   209.748 ms] KILIT  P2, A kilidini aldi
+[   209.754 ms] URET   P2, A tamponuna 2000013 ekledi (1/6)
+[   209.756 ms] KILIT  P2, A kilidini birakti
+[   209.762 ms] KILIT  P1, A kilidini aldi
+[   209.766 ms] URET   P1, A tamponuna 1000013 ekledi (2/6)
+[   209.768 ms] KILIT  P1, A kilidini birakti
+[   209.774 ms] TUKET  C1, A tamponundan 2000013 aldi (1/6)
+[   209.775 ms] KILIT  C1, A kilidini birakti
+[   209.782 ms] TUKET  C2, A tamponundan 1000013 aldi (0/6)
+[   209.785 ms] KILIT  C2, A kilidini birakti
+[   220.605 ms] KILIT  C2, A kilidini aldi
+[   220.609 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   220.640 ms] KILIT  C1, A kilidini aldi
+[   220.643 ms] KILIT  P1, A kilidini bekliyor
+[   220.650 ms] KILIT  P2, A kilidini bekliyor
+[   220.658 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   220.666 ms] KILIT  P1, A kilidini aldi
+[   220.670 ms] URET   P1, A tamponuna 1000014 ekledi (1/6)
+[   220.671 ms] KILIT  P1, A kilidini birakti
+[   220.674 ms] TUKET  C2, A tamponundan 1000014 aldi (0/6)
+[   220.676 ms] KILIT  C2, A kilidini birakti
+[   220.681 ms] KILIT  P2, A kilidini aldi
+[   220.685 ms] URET   P2, A tamponuna 2000014 ekledi (1/6)
+[   220.687 ms] KILIT  P2, A kilidini birakti
+[   220.696 ms] TUKET  C1, A tamponundan 2000014 aldi (0/6)
+[   220.697 ms] KILIT  C1, A kilidini birakti
+[   241.638 ms] KILIT  P1, A kilidini aldi
+[   241.642 ms] URET   P1, A tamponuna 1000015 ekledi (1/6)
+[   241.645 ms] KILIT  P1, A kilidini birakti
+[   241.648 ms] KILIT  P2, A kilidini bekliyor
+[   241.656 ms] KILIT  C1, A kilidini aldi
+[   241.661 ms] TUKET  C1, A tamponundan 1000015 aldi (0/6)
+[   241.665 ms] KILIT  C1, A kilidini birakti
+[   241.669 ms] KILIT  C2, A kilidini bekliyor
+[   241.677 ms] KILIT  P2, A kilidini aldi
+[   241.681 ms] URET   P2, A tamponuna 2000015 ekledi (1/6)
+[   241.683 ms] KILIT  P2, A kilidini birakti
+[   241.688 ms] KILIT  C2, A kilidini aldi
+[   241.690 ms] TUKET  C2, A tamponundan 2000015 aldi (0/6)
+[   241.691 ms] KILIT  C2, A kilidini birakti
+[   252.604 ms] KILIT  P1, A kilidini aldi
+[   252.610 ms] URET   P1, A tamponuna 1000016 ekledi (1/6)
+[   252.613 ms] KILIT  P1, A kilidini birakti
+[   252.617 ms] KILIT  C2, A kilidini aldi
+[   252.619 ms] TUKET  C2, A tamponundan 1000016 aldi (0/6)
+[   252.623 ms] KILIT  C2, A kilidini birakti
+[   252.644 ms] KILIT  P2, A kilidini aldi
+[   252.649 ms] URET   P2, A tamponuna 2000016 ekledi (1/6)
+[   252.654 ms] KILIT  P2, A kilidini birakti
+[   252.658 ms] KILIT  C1, A kilidini bekliyor
+[   252.662 ms] KILIT  C1, A kilidini aldi
+[   252.664 ms] TUKET  C1, A tamponundan 2000016 aldi (0/6)
+[   252.665 ms] KILIT  C1, A kilidini birakti
+[   273.712 ms] KILIT  C1, A kilidini aldi
+[   273.719 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   273.726 ms] KILIT  C2, A kilidini bekliyor
+[   273.731 ms] KILIT  P1, A kilidini bekliyor
+[   273.750 ms] KILIT  P2, A kilidini aldi
+[   273.791 ms] URET   P2, A tamponuna 2000017 ekledi (1/6)
+[   273.792 ms] KILIT  P2, A kilidini birakti
+[   273.799 ms] TUKET  C1, A tamponundan 2000017 aldi (0/6)
+[   273.802 ms] KILIT  C1, A kilidini birakti
+[   273.811 ms] KILIT  P1, A kilidini aldi
+[   273.816 ms] URET   P1, A tamponuna 1000017 ekledi (1/6)
+[   273.818 ms] KILIT  P1, A kilidini birakti
+[   273.831 ms] KILIT  C2, A kilidini aldi
+[   273.835 ms] TUKET  C2, A tamponundan 1000017 aldi (0/6)
+[   273.836 ms] KILIT  C2, A kilidini birakti
+[   284.148 ms] KILIT  C2, A kilidini aldi
+[   284.152 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   284.180 ms] KILIT  C1, A kilidini aldi
+[   284.191 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   284.197 ms] KILIT  P2, A kilidini bekliyor
+[   284.200 ms] KILIT  P2, A kilidini aldi
+[   284.206 ms] KILIT  P1, A kilidini bekliyor
+[   284.213 ms] URET   P2, A tamponuna 2000018 ekledi (1/6)
+[   284.215 ms] KILIT  P2, A kilidini birakti
+[   284.224 ms] TUKET  C2, A tamponundan 2000018 aldi (0/6)
+[   284.228 ms] KILIT  C2, A kilidini birakti
+[   284.238 ms] KILIT  P1, A kilidini aldi
+[   284.242 ms] URET   P1, A tamponuna 1000018 ekledi (1/6)
+[   284.244 ms] KILIT  P1, A kilidini birakti
+[   284.246 ms] TUKET  C1, A tamponundan 1000018 aldi (0/6)
+[   284.248 ms] KILIT  C1, A kilidini birakti
+[   305.182 ms] KILIT  C2, A kilidini aldi
+[   305.187 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   305.196 ms] KILIT  P1, A kilidini aldi
+[   305.204 ms] KILIT  C1, A kilidini bekliyor
+[   305.212 ms] URET   P1, A tamponuna 1000019 ekledi (1/6)
+[   305.216 ms] KILIT  P1, A kilidini birakti
+[   305.223 ms] TUKET  C2, A tamponundan 1000019 aldi (0/6)
+[   305.229 ms] KILIT  C2, A kilidini birakti
+[   305.233 ms] KILIT  P2, A kilidini bekliyor
+[   305.244 ms] KILIT  C1, A kilidini aldi
+[   305.246 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   305.255 ms] KILIT  P2, A kilidini aldi
+[   305.259 ms] URET   P2, A tamponuna 2000019 ekledi (1/6)
+[   305.260 ms] KILIT  P2, A kilidini birakti
+[   305.264 ms] TUKET  C1, A tamponundan 2000019 aldi (0/6)
+[   305.265 ms] KILIT  C1, A kilidini birakti
+[   316.158 ms] KILIT  C2, A kilidini aldi
+[   316.161 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   316.174 ms] KILIT  C1, A kilidini aldi
+[   316.180 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   316.185 ms] KILIT  P1, A kilidini bekliyor
+[   316.199 ms] KILIT  P1, A kilidini aldi
+[   316.211 ms] KILIT  P2, A kilidini bekliyor
+[   316.215 ms] URET   P1, A tamponuna 1000020 ekledi (1/6)
+[   316.222 ms] KILIT  P1, A kilidini birakti
+[   316.234 ms] KILIT  P2, A kilidini aldi
+[   316.240 ms] URET   P2, A tamponuna 2000020 ekledi (2/6)
+[   316.241 ms] KILIT  P2, A kilidini birakti
+[   316.247 ms] TUKET  C2, A tamponundan 1000020 aldi (1/6)
+[   316.249 ms] KILIT  C2, A kilidini birakti
+[   316.255 ms] TUKET  C1, A tamponundan 2000020 aldi (0/6)
+[   316.256 ms] KILIT  C1, A kilidini birakti
+[   337.162 ms] KILIT  P1, A kilidini aldi
+[   337.171 ms] URET   P1, A tamponuna 1000021 ekledi (1/6)
+[   337.173 ms] KILIT  P1, A kilidini birakti
+[   337.175 ms] KILIT  C2, A kilidini bekliyor
+[   337.181 ms] KILIT  C2, A kilidini aldi
+[   337.184 ms] TUKET  C2, A tamponundan 1000021 aldi (0/6)
+[   337.188 ms] KILIT  C2, A kilidini birakti
+[   337.230 ms] KILIT  P2, A kilidini aldi
+[   337.238 ms] URET   P2, A tamponuna 2000021 ekledi (1/6)
+[   337.243 ms] KILIT  P2, A kilidini birakti
+[   337.246 ms] KILIT  C1, A kilidini bekliyor
+[   337.250 ms] KILIT  C1, A kilidini aldi
+[   337.253 ms] TUKET  C1, A tamponundan 2000021 aldi (0/6)
+[   337.255 ms] KILIT  C1, A kilidini birakti
+[   347.171 ms] KILIT  C2, A kilidini aldi
+[   347.175 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   347.196 ms] KILIT  P1, A kilidini aldi
+[   347.199 ms] KILIT  C1, A kilidini bekliyor
+[   347.202 ms] KILIT  P2, A kilidini bekliyor
+[   347.206 ms] URET   P1, A tamponuna 1000022 ekledi (1/6)
+[   347.209 ms] KILIT  P1, A kilidini birakti
+[   347.216 ms] KILIT  C1, A kilidini aldi
+[   347.220 ms] TUKET  C1, A tamponundan 1000022 aldi (0/6)
+[   347.300 ms] KILIT  C1, A kilidini birakti
+[   347.315 ms] KILIT  P2, A kilidini aldi
+[   347.317 ms] URET   P2, A tamponuna 2000022 ekledi (1/6)
+[   347.318 ms] KILIT  P2, A kilidini birakti
+[   347.323 ms] TUKET  C2, A tamponundan 2000022 aldi (0/6)
+[   347.324 ms] KILIT  C2, A kilidini birakti
+[   369.205 ms] KILIT  P1, A kilidini aldi
+[   369.213 ms] URET   P1, A tamponuna 1000023 ekledi (1/6)
+[   369.215 ms] KILIT  P1, A kilidini birakti
+[   369.239 ms] KILIT  C1, A kilidini aldi
+[   369.244 ms] KILIT  P2, A kilidini bekliyor
+[   369.251 ms] TUKET  C1, A tamponundan 1000023 aldi (0/6)
+[   369.254 ms] KILIT  C1, A kilidini birakti
+[   369.258 ms] KILIT  C2, A kilidini bekliyor
+[   369.265 ms] KILIT  P2, A kilidini aldi
+[   369.269 ms] URET   P2, A tamponuna 2000023 ekledi (1/6)
+[   369.271 ms] KILIT  P2, A kilidini birakti
+[   369.278 ms] KILIT  C2, A kilidini aldi
+[   369.282 ms] TUKET  C2, A tamponundan 2000023 aldi (0/6)
+[   369.284 ms] KILIT  C2, A kilidini birakti
+[   379.168 ms] KILIT  C2, A kilidini aldi
+[   379.174 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   379.209 ms] KILIT  P2, A kilidini bekliyor
+[   379.213 ms] KILIT  P2, A kilidini aldi
+[   379.216 ms] URET   P2, A tamponuna 2000024 ekledi (1/6)
+[   379.217 ms] KILIT  P2, A kilidini birakti
+[   379.221 ms] KILIT  C1, A kilidini bekliyor
+[   379.224 ms] TUKET  C2, A tamponundan 2000024 aldi (0/6)
+[   379.227 ms] KILIT  C2, A kilidini birakti
+[   379.229 ms] KILIT  P1, A kilidini bekliyor
+[   379.233 ms] KILIT  C1, A kilidini aldi
+[   379.235 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   379.242 ms] KILIT  P1, A kilidini aldi
+[   379.246 ms] URET   P1, A tamponuna 1000024 ekledi (1/6)
+[   379.248 ms] KILIT  P1, A kilidini birakti
+[   379.254 ms] TUKET  C1, A tamponundan 1000024 aldi (0/6)
+[   379.258 ms] KILIT  C1, A kilidini birakti
+[   399.662 ms] KILIT  C2, A kilidini aldi
+[   399.667 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   399.672 ms] KILIT  C1, A kilidini aldi
+[   399.675 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   399.681 ms] KILIT  P1, A kilidini aldi
+[   399.700 ms] URET   P1, A tamponuna 1000025 ekledi (1/6)
+[   399.704 ms] KILIT  P1, A kilidini birakti
+[   399.707 ms] KILIT  P2, A kilidini bekliyor
+[   399.711 ms] TUKET  C2, A tamponundan 1000025 aldi (0/6)
+[   399.715 ms] KILIT  C2, A kilidini birakti
+[   399.723 ms] KILIT  P2, A kilidini aldi
+[   399.726 ms] URET   P2, A tamponuna 2000025 ekledi (1/6)
+[   399.728 ms] KILIT  P2, A kilidini birakti
+[   399.733 ms] TUKET  C1, A tamponundan 2000025 aldi (0/6)
+[   399.734 ms] KILIT  C1, A kilidini birakti
+[   410.660 ms] KILIT  C2, A kilidini aldi
+[   410.668 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   410.674 ms] KILIT  P1, A kilidini bekliyor
+[   410.700 ms] KILIT  C1, A kilidini aldi
+[   410.705 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   410.710 ms] KILIT  P2, A kilidini bekliyor
+[   410.713 ms] KILIT  P1, A kilidini aldi
+[   410.718 ms] URET   P1, A tamponuna 1000026 ekledi (1/6)
+[   410.720 ms] KILIT  P1, A kilidini birakti
+[   410.728 ms] KILIT  P2, A kilidini aldi
+[   410.733 ms] URET   P2, A tamponuna 2000026 ekledi (2/6)
+[   410.736 ms] KILIT  P2, A kilidini birakti
+[   410.742 ms] TUKET  C2, A tamponundan 1000026 aldi (1/6)
+[   410.745 ms] KILIT  C2, A kilidini birakti
+[   410.752 ms] TUKET  C1, A tamponundan 2000026 aldi (0/6)
+[   410.755 ms] KILIT  C1, A kilidini birakti
+[   432.542 ms] KILIT  P1, A kilidini aldi
+[   432.547 ms] URET   P1, A tamponuna 1000027 ekledi (1/6)
+[   432.550 ms] KILIT  P1, A kilidini birakti
+[   432.555 ms] KILIT  C2, A kilidini aldi
+[   432.558 ms] TUKET  C2, A tamponundan 1000027 aldi (0/6)
+[   432.560 ms] KILIT  C2, A kilidini birakti
+[   432.563 ms] KILIT  P2, A kilidini bekliyor
+[   432.566 ms] KILIT  P2, A kilidini aldi
+[   432.568 ms] URET   P2, A tamponuna 2000027 ekledi (1/6)
+[   432.571 ms] KILIT  P2, A kilidini birakti
+[   432.575 ms] KILIT  C1, A kilidini aldi
+[   432.578 ms] TUKET  C1, A tamponundan 2000027 aldi (0/6)
+[   432.580 ms] KILIT  C1, A kilidini birakti
+[   443.118 ms] KILIT  C1, A kilidini aldi
+[   443.122 ms] KILIT  P2, A kilidini bekliyor
+[   443.128 ms] KILIT  P1, A kilidini bekliyor
+[   443.134 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   443.142 ms] KILIT  C2, A kilidini bekliyor
+[   443.149 ms] KILIT  P2, A kilidini aldi
+[   443.156 ms] URET   P2, A tamponuna 2000028 ekledi (1/6)
+[   443.158 ms] KILIT  P2, A kilidini birakti
+[   443.160 ms] TUKET  C1, A tamponundan 2000028 aldi (0/6)
+[   443.163 ms] KILIT  C1, A kilidini birakti
+[   443.165 ms] KILIT  P1, A kilidini aldi
+[   443.167 ms] URET   P1, A tamponuna 1000028 ekledi (1/6)
+[   443.168 ms] KILIT  P1, A kilidini birakti
+[   443.174 ms] KILIT  C2, A kilidini aldi
+[   443.176 ms] TUKET  C2, A tamponundan 1000028 aldi (0/6)
+[   443.178 ms] KILIT  C2, A kilidini birakti
+[   454.104 ms] KILIT  C1, A kilidini aldi
+[   454.111 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   454.117 ms] KILIT  C2, A kilidini bekliyor
+[   454.123 ms] KILIT  C2, A kilidini aldi
+[   454.125 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   454.134 ms] KILIT  P2, A kilidini bekliyor
+[   454.140 ms] KILIT  P2, A kilidini aldi
+[   454.142 ms] KILIT  P1, A kilidini bekliyor
+[   454.151 ms] URET   P2, A tamponuna 2000029 ekledi (1/6)
+[   454.153 ms] KILIT  P2, A kilidini birakti
+[   454.161 ms] KILIT  P1, A kilidini aldi
+[   454.165 ms] URET   P1, A tamponuna 1000029 ekledi (2/6)
+[   454.167 ms] KILIT  P1, A kilidini birakti
+[   454.171 ms] TUKET  C1, A tamponundan 2000029 aldi (1/6)
+[   454.173 ms] KILIT  C1, A kilidini birakti
+[   454.178 ms] TUKET  C2, A tamponundan 1000029 aldi (0/6)
+[   454.180 ms] KILIT  C2, A kilidini birakti
+[   475.610 ms] KILIT  C2, A kilidini aldi
+[   475.615 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   475.643 ms] KILIT  P2, A kilidini aldi
+[   475.656 ms] KILIT  C1, A kilidini bekliyor
+[   475.661 ms] KILIT  P1, A kilidini bekliyor
+[   475.664 ms] URET   P2, A tamponuna 2000030 ekledi (1/6)
+[   475.669 ms] KILIT  P2, A kilidini birakti
+[   475.674 ms] KILIT  C1, A kilidini aldi
+[   475.676 ms] TUKET  C1, A tamponundan 2000030 aldi (0/6)
+[   475.677 ms] KILIT  C1, A kilidini birakti
+[   475.690 ms] KILIT  P1, A kilidini aldi
+[   475.694 ms] URET   P1, A tamponuna 1000030 ekledi (1/6)
+[   475.695 ms] KILIT  P1, A kilidini birakti
+[   475.699 ms] TUKET  C2, A tamponundan 1000030 aldi (0/6)
+[   475.701 ms] KILIT  C2, A kilidini birakti
+[   485.664 ms] KILIT  P1, A kilidini aldi
+[   485.667 ms] URET   P1, A tamponuna 1000031 ekledi (1/6)
+[   485.669 ms] KILIT  C2, A kilidini bekliyor
+[   485.672 ms] KILIT  P1, A kilidini birakti
+[   485.676 ms] KILIT  C1, A kilidini bekliyor
+[   485.681 ms] KILIT  C2, A kilidini aldi
+[   485.684 ms] TUKET  C2, A tamponundan 1000031 aldi (0/6)
+[   485.688 ms] KILIT  C2, A kilidini birakti
+[   485.694 ms] KILIT  C1, A kilidini aldi
+[   485.698 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   485.702 ms] KILIT  P2, A kilidini bekliyor
+[   485.705 ms] KILIT  P2, A kilidini aldi
+[   485.708 ms] URET   P2, A tamponuna 2000031 ekledi (1/6)
+[   485.709 ms] KILIT  P2, A kilidini birakti
+[   485.715 ms] TUKET  C1, A tamponundan 2000031 aldi (0/6)
+[   485.717 ms] KILIT  C1, A kilidini birakti
+[   507.618 ms] KILIT  C2, A kilidini aldi
+[   507.623 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   507.625 ms] KILIT  P2, A kilidini bekliyor
+[   507.637 ms] KILIT  P1, A kilidini bekliyor
+[   507.646 ms] KILIT  C1, A kilidini aldi
+[   507.648 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   507.673 ms] KILIT  P2, A kilidini aldi
+[   507.677 ms] URET   P2, A tamponuna 2000032 ekledi (1/6)
+[   507.680 ms] KILIT  P2, A kilidini birakti
+[   507.683 ms] TUKET  C2, A tamponundan 2000032 aldi (0/6)
+[   507.685 ms] KILIT  C2, A kilidini birakti
+[   507.690 ms] KILIT  P1, A kilidini aldi
+[   507.693 ms] URET   P1, A tamponuna 1000032 ekledi (1/6)
+[   507.695 ms] KILIT  P1, A kilidini birakti
+[   507.699 ms] TUKET  C1, A tamponundan 1000032 aldi (0/6)
+[   507.702 ms] KILIT  C1, A kilidini birakti
+[   517.635 ms] KILIT  C2, A kilidini aldi
+[   517.640 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   517.699 ms] KILIT  P1, A kilidini bekliyor
+[   517.703 ms] KILIT  P1, A kilidini aldi
+[   517.704 ms] KILIT  P2, A kilidini bekliyor
+[   517.712 ms] KILIT  C1, A kilidini bekliyor
+[   517.720 ms] URET   P1, A tamponuna 1000033 ekledi (1/6)
+[   517.731 ms] KILIT  P1, A kilidini birakti
+[   517.740 ms] KILIT  P2, A kilidini aldi
+[   517.742 ms] URET   P2, A tamponuna 2000033 ekledi (2/6)
+[   517.743 ms] KILIT  P2, A kilidini birakti
+[   517.749 ms] TUKET  C2, A tamponundan 1000033 aldi (1/6)
+[   517.750 ms] KILIT  C2, A kilidini birakti
+[   517.754 ms] KILIT  C1, A kilidini aldi
+[   517.756 ms] TUKET  C1, A tamponundan 2000033 aldi (0/6)
+[   517.757 ms] KILIT  C1, A kilidini birakti
+[   538.629 ms] KILIT  C2, A kilidini aldi
+[   538.634 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   538.639 ms] KILIT  C1, A kilidini bekliyor
+[   538.665 ms] KILIT  C1, A kilidini aldi
+[   538.669 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   538.675 ms] KILIT  P2, A kilidini bekliyor
+[   538.678 ms] KILIT  P2, A kilidini aldi
+[   538.682 ms] URET   P2, A tamponuna 2000034 ekledi (1/6)
+[   538.684 ms] KILIT  P2, A kilidini birakti
+[   538.687 ms] KILIT  P1, A kilidini bekliyor
+[   538.689 ms] TUKET  C2, A tamponundan 2000034 aldi (0/6)
+[   538.691 ms] KILIT  C2, A kilidini birakti
+[   538.695 ms] KILIT  P1, A kilidini aldi
+[   538.698 ms] URET   P1, A tamponuna 1000034 ekledi (1/6)
+[   538.700 ms] KILIT  P1, A kilidini birakti
+[   538.704 ms] TUKET  C1, A tamponundan 1000034 aldi (0/6)
+[   538.707 ms] KILIT  C1, A kilidini birakti
+[   548.666 ms] KILIT  C2, A kilidini aldi
+[   548.670 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   548.678 ms] KILIT  C1, A kilidini bekliyor
+[   548.720 ms] KILIT  P2, A kilidini bekliyor
+[   548.726 ms] KILIT  P1, A kilidini aldi
+[   548.732 ms] URET   P1, A tamponuna 1000035 ekledi (1/6)
+[   548.735 ms] KILIT  P1, A kilidini birakti
+[   548.741 ms] KILIT  C1, A kilidini aldi
+[   548.742 ms] TUKET  C1, A tamponundan 1000035 aldi (0/6)
+[   548.744 ms] KILIT  C1, A kilidini birakti
+[   548.747 ms] KILIT  P2, A kilidini aldi
+[   548.749 ms] URET   P2, A tamponuna 2000035 ekledi (1/6)
+[   548.750 ms] KILIT  P2, A kilidini birakti
+[   548.754 ms] TUKET  C2, A tamponundan 2000035 aldi (0/6)
+[   548.756 ms] KILIT  C2, A kilidini birakti
+[   569.908 ms] KILIT  C1, A kilidini aldi
+[   569.915 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   569.940 ms] KILIT  P1, A kilidini bekliyor
+[   569.944 ms] KILIT  C2, A kilidini aldi
+[   569.965 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   569.970 ms] KILIT  P2, A kilidini bekliyor
+[   569.973 ms] KILIT  P2, A kilidini aldi
+[   569.977 ms] URET   P2, A tamponuna 2000036 ekledi (1/6)
+[   569.979 ms] KILIT  P2, A kilidini birakti
+[   569.984 ms] KILIT  P1, A kilidini aldi
+[   569.988 ms] URET   P1, A tamponuna 1000036 ekledi (2/6)
+[   569.990 ms] KILIT  P1, A kilidini birakti
+[   569.992 ms] TUKET  C2, A tamponundan 2000036 aldi (1/6)
+[   569.994 ms] KILIT  C2, A kilidini birakti
+[   569.998 ms] TUKET  C1, A tamponundan 1000036 aldi (0/6)
+[   569.999 ms] KILIT  C1, A kilidini birakti
+[   580.010 ms] KILIT  C2, A kilidini aldi
+[   580.017 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   580.019 ms] KILIT  C1, A kilidini bekliyor
+[   580.028 ms] KILIT  C1, A kilidini aldi
+[   580.030 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   580.038 ms] KILIT  P2, A kilidini bekliyor
+[   580.043 ms] KILIT  P2, A kilidini aldi
+[   580.046 ms] KILIT  P1, A kilidini bekliyor
+[   580.052 ms] URET   P2, A tamponuna 2000037 ekledi (1/6)
+[   580.056 ms] KILIT  P2, A kilidini birakti
+[   580.062 ms] TUKET  C2, A tamponundan 2000037 aldi (0/6)
+[   580.064 ms] KILIT  C2, A kilidini birakti
+[   580.069 ms] KILIT  P1, A kilidini aldi
+[   580.072 ms] URET   P1, A tamponuna 1000037 ekledi (1/6)
+[   580.074 ms] KILIT  P1, A kilidini birakti
+[   580.084 ms] TUKET  C1, A tamponundan 1000037 aldi (0/6)
+[   580.087 ms] KILIT  C1, A kilidini birakti
+[   601.921 ms] KILIT  P1, A kilidini aldi
+[   601.933 ms] URET   P1, A tamponuna 1000038 ekledi (1/6)
+[   601.979 ms] KILIT  C2, A kilidini bekliyor
+[   601.985 ms] KILIT  P2, A kilidini bekliyor
+[   601.991 ms] KILIT  C1, A kilidini bekliyor
+[   601.996 ms] KILIT  P1, A kilidini birakti
+[   602.003 ms] KILIT  C2, A kilidini aldi
+[   602.005 ms] TUKET  C2, A tamponundan 1000038 aldi (0/6)
+[   602.006 ms] KILIT  C2, A kilidini birakti
+[   602.013 ms] KILIT  P2, A kilidini aldi
+[   602.015 ms] URET   P2, A tamponuna 2000038 ekledi (1/6)
+[   602.017 ms] KILIT  P2, A kilidini birakti
+[   602.023 ms] KILIT  C1, A kilidini aldi
+[   602.024 ms] TUKET  C1, A tamponundan 2000038 aldi (0/6)
+[   602.025 ms] KILIT  C1, A kilidini birakti
+[   612.069 ms] KILIT  C2, A kilidini aldi
+[   612.077 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   612.081 ms] KILIT  P2, A kilidini bekliyor
+[   612.091 ms] KILIT  P2, A kilidini aldi
+[   612.111 ms] KILIT  P1, A kilidini bekliyor
+[   612.120 ms] URET   P2, A tamponuna 2000039 ekledi (1/6)
+[   612.124 ms] KILIT  P2, A kilidini birakti
+[   612.128 ms] KILIT  C1, A kilidini bekliyor
+[   612.134 ms] KILIT  P1, A kilidini aldi
+[   612.137 ms] URET   P1, A tamponuna 1000039 ekledi (2/6)
+[   612.138 ms] KILIT  P1, A kilidini birakti
+[   612.144 ms] TUKET  C2, A tamponundan 2000039 aldi (1/6)
+[   612.145 ms] KILIT  C2, A kilidini birakti
+[   612.151 ms] KILIT  C1, A kilidini aldi
+[   612.153 ms] TUKET  C1, A tamponundan 1000039 aldi (0/6)
+[   612.155 ms] KILIT  C1, A kilidini birakti
+[   632.107 ms] KILIT  P2, A kilidini aldi
+[   632.129 ms] URET   P2, A tamponuna 2000040 ekledi (1/6)
+[   632.132 ms] KILIT  P2, A kilidini birakti
+[   632.139 ms] KILIT  C1, A kilidini bekliyor
+[   632.148 ms] KILIT  C1, A kilidini aldi
+[   632.150 ms] TUKET  C1, A tamponundan 2000040 aldi (0/6)
+[   632.154 ms] KILIT  C1, A kilidini birakti
+[   632.157 ms] KILIT  P1, A kilidini bekliyor
+[   632.161 ms] KILIT  P1, A kilidini aldi
+[   632.163 ms] URET   P1, A tamponuna 1000040 ekledi (1/6)
+[   632.167 ms] KILIT  P1, A kilidini birakti
+[   632.170 ms] KILIT  C2, A kilidini bekliyor
+[   632.173 ms] KILIT  C2, A kilidini aldi
+[   632.175 ms] TUKET  C2, A tamponundan 1000040 aldi (0/6)
+[   632.176 ms] KILIT  C2, A kilidini birakti
+[   642.076 ms] KILIT  C2, A kilidini aldi
+[   642.081 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   642.105 ms] KILIT  P1, A kilidini aldi
+[   642.113 ms] KILIT  C1, A kilidini bekliyor
+[   642.120 ms] KILIT  P2, A kilidini bekliyor
+[   642.128 ms] URET   P1, A tamponuna 1000041 ekledi (1/6)
+[   642.131 ms] KILIT  P1, A kilidini birakti
+[   642.138 ms] KILIT  C1, A kilidini aldi
+[   642.139 ms] TUKET  C1, A tamponundan 1000041 aldi (0/6)
+[   642.141 ms] KILIT  C1, A kilidini birakti
+[   642.152 ms] KILIT  P2, A kilidini aldi
+[   642.156 ms] URET   P2, A tamponuna 2000041 ekledi (1/6)
+[   642.158 ms] KILIT  P2, A kilidini birakti
+[   642.162 ms] TUKET  C2, A tamponundan 2000041 aldi (0/6)
+[   642.163 ms] KILIT  C2, A kilidini birakti
+[   663.301 ms] KILIT  C2, A kilidini aldi
+[   663.305 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   663.323 ms] KILIT  P2, A kilidini aldi
+[   663.343 ms] KILIT  C1, A kilidini bekliyor
+[   663.354 ms] KILIT  P1, A kilidini bekliyor
+[   663.363 ms] URET   P2, A tamponuna 2000042 ekledi (1/6)
+[   663.366 ms] KILIT  P2, A kilidini birakti
+[   663.372 ms] TUKET  C2, A tamponundan 2000042 aldi (0/6)
+[   663.374 ms] KILIT  C2, A kilidini birakti
+[   663.379 ms] KILIT  C1, A kilidini aldi
+[   663.380 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   663.385 ms] KILIT  P1, A kilidini aldi
+[   663.390 ms] URET   P1, A tamponuna 1000042 ekledi (1/6)
+[   663.391 ms] KILIT  P1, A kilidini birakti
+[   663.395 ms] TUKET  C1, A tamponundan 1000042 aldi (0/6)
+[   663.397 ms] KILIT  C1, A kilidini birakti
+[   673.416 ms] KILIT  C2, A kilidini aldi
+[   673.422 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   673.425 ms] KILIT  C1, A kilidini bekliyor
+[   673.430 ms] KILIT  P2, A kilidini bekliyor
+[   673.437 ms] KILIT  P1, A kilidini bekliyor
+[   673.445 ms] KILIT  C1, A kilidini aldi
+[   673.448 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   673.511 ms] KILIT  P2, A kilidini aldi
+[   673.515 ms] URET   P2, A tamponuna 2000043 ekledi (1/6)
+[   673.517 ms] KILIT  P2, A kilidini birakti
+[   673.520 ms] TUKET  C2, A tamponundan 2000043 aldi (0/6)
+[   673.522 ms] KILIT  C2, A kilidini birakti
+[   673.528 ms] KILIT  P1, A kilidini aldi
+[   673.532 ms] URET   P1, A tamponuna 1000043 ekledi (1/6)
+[   673.534 ms] KILIT  P1, A kilidini birakti
+[   673.540 ms] TUKET  C1, A tamponundan 1000043 aldi (0/6)
+[   673.542 ms] KILIT  C1, A kilidini birakti
+[   693.952 ms] KILIT  P1, A kilidini aldi
+[   693.957 ms] KILIT  C2, A kilidini bekliyor
+[   693.971 ms] KILIT  C1, A kilidini bekliyor
+[   694.007 ms] URET   P1, A tamponuna 1000044 ekledi (1/6)
+[   694.010 ms] KILIT  P1, A kilidini birakti
+[   694.015 ms] KILIT  P2, A kilidini bekliyor
+[   694.018 ms] KILIT  C2, A kilidini aldi
+[   694.020 ms] TUKET  C2, A tamponundan 1000044 aldi (0/6)
+[   694.022 ms] KILIT  C2, A kilidini birakti
+[   694.028 ms] KILIT  C1, A kilidini aldi
+[   694.029 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   694.042 ms] KILIT  P2, A kilidini aldi
+[   694.049 ms] URET   P2, A tamponuna 2000044 ekledi (1/6)
+[   694.051 ms] KILIT  P2, A kilidini birakti
+[   694.062 ms] TUKET  C1, A tamponundan 2000044 aldi (0/6)
+[   694.065 ms] KILIT  C1, A kilidini birakti
+[   704.933 ms] KILIT  C2, A kilidini aldi
+[   704.937 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   704.960 ms] KILIT  P1, A kilidini aldi
+[   704.993 ms] URET   P1, A tamponuna 1000045 ekledi (1/6)
+[   704.996 ms] KILIT  P2, A kilidini bekliyor
+[   705.001 ms] KILIT  C1, A kilidini bekliyor
+[   705.012 ms] KILIT  P1, A kilidini birakti
+[   705.017 ms] TUKET  C2, A tamponundan 1000045 aldi (0/6)
+[   705.020 ms] KILIT  C2, A kilidini birakti
+[   705.026 ms] KILIT  P2, A kilidini aldi
+[   705.027 ms] URET   P2, A tamponuna 2000045 ekledi (1/6)
+[   705.029 ms] KILIT  P2, A kilidini birakti
+[   705.034 ms] KILIT  C1, A kilidini aldi
+[   705.036 ms] TUKET  C1, A tamponundan 2000045 aldi (0/6)
+[   705.038 ms] KILIT  C1, A kilidini birakti
+[   725.465 ms] KILIT  C1, A kilidini aldi
+[   725.493 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   725.496 ms] KILIT  C2, A kilidini bekliyor
+[   725.502 ms] KILIT  C2, A kilidini aldi
+[   725.503 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   725.509 ms] KILIT  P1, A kilidini bekliyor
+[   725.515 ms] KILIT  P1, A kilidini aldi
+[   725.518 ms] KILIT  P2, A kilidini bekliyor
+[   725.524 ms] URET   P1, A tamponuna 1000046 ekledi (1/6)
+[   725.527 ms] KILIT  P1, A kilidini birakti
+[   725.532 ms] KILIT  P2, A kilidini aldi
+[   725.536 ms] URET   P2, A tamponuna 2000046 ekledi (2/6)
+[   725.537 ms] KILIT  P2, A kilidini birakti
+[   725.541 ms] TUKET  C2, A tamponundan 1000046 aldi (1/6)
+[   725.543 ms] KILIT  C2, A kilidini birakti
+[   725.551 ms] TUKET  C1, A tamponundan 2000046 aldi (0/6)
+[   725.553 ms] KILIT  C1, A kilidini birakti
+[   735.534 ms] KILIT  P1, A kilidini aldi
+[   735.537 ms] URET   P1, A tamponuna 1000047 ekledi (1/6)
+[   735.539 ms] KILIT  P1, A kilidini birakti
+[   735.543 ms] KILIT  C2, A kilidini bekliyor
+[   735.549 ms] KILIT  C2, A kilidini aldi
+[   735.552 ms] KILIT  C1, A kilidini bekliyor
+[   735.562 ms] TUKET  C2, A tamponundan 1000047 aldi (0/6)
+[   735.586 ms] KILIT  C2, A kilidini birakti
+[   735.591 ms] KILIT  P2, A kilidini bekliyor
+[   735.598 ms] KILIT  C1, A kilidini aldi
+[   735.600 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   735.608 ms] KILIT  P2, A kilidini aldi
+[   735.611 ms] URET   P2, A tamponuna 2000047 ekledi (1/6)
+[   735.613 ms] KILIT  P2, A kilidini birakti
+[   735.618 ms] TUKET  C1, A tamponundan 2000047 aldi (0/6)
+[   735.620 ms] KILIT  C1, A kilidini birakti
+[   756.812 ms] KILIT  C1, A kilidini aldi
+[   756.818 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   756.830 ms] KILIT  P1, A kilidini bekliyor
+[   756.843 ms] KILIT  C2, A kilidini aldi
+[   756.852 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   756.867 ms] KILIT  P2, A kilidini bekliyor
+[   756.884 ms] KILIT  P1, A kilidini aldi
+[   756.917 ms] URET   P1, A tamponuna 1000048 ekledi (1/6)
+[   756.919 ms] KILIT  P1, A kilidini birakti
+[   756.928 ms] KILIT  P2, A kilidini aldi
+[   756.937 ms] URET   P2, A tamponuna 2000048 ekledi (2/6)
+[   756.939 ms] KILIT  P2, A kilidini birakti
+[   756.949 ms] TUKET  C1, A tamponundan 1000048 aldi (1/6)
+[   756.951 ms] KILIT  C1, A kilidini birakti
+[   756.958 ms] TUKET  C2, A tamponundan 2000048 aldi (0/6)
+[   756.960 ms] KILIT  C2, A kilidini birakti
+[   767.828 ms] KILIT  C2, A kilidini aldi
+[   767.831 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   767.837 ms] KILIT  P1, A kilidini aldi
+[   767.849 ms] URET   P1, A tamponuna 1000049 ekledi (1/6)
+[   767.859 ms] KILIT  P1, A kilidini birakti
+[   767.862 ms] KILIT  P2, A kilidini aldi
+[   767.864 ms] URET   P2, A tamponuna 2000049 ekledi (2/6)
+[   767.869 ms] KILIT  P2, A kilidini birakti
+[   767.872 ms] KILIT  C1, A kilidini bekliyor
+[   767.876 ms] KILIT  C1, A kilidini aldi
+[   767.877 ms] TUKET  C1, A tamponundan 1000049 aldi (1/6)
+[   767.879 ms] KILIT  C1, A kilidini birakti
+[   767.886 ms] TUKET  C2, A tamponundan 2000049 aldi (0/6)
+[   767.887 ms] KILIT  C2, A kilidini birakti
+[   788.816 ms] KILIT  C2, A kilidini aldi
+[   788.847 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   788.855 ms] KILIT  P2, A kilidini bekliyor
+[   788.859 ms] KILIT  P1, A kilidini bekliyor
+[   788.863 ms] KILIT  C1, A kilidini aldi
+[   788.865 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   788.870 ms] KILIT  P2, A kilidini aldi
+[   788.873 ms] URET   P2, A tamponuna 2000050 ekledi (1/6)
+[   788.875 ms] KILIT  P2, A kilidini birakti
+[   788.879 ms] TUKET  C2, A tamponundan 2000050 aldi (0/6)
+[   788.881 ms] KILIT  C2, A kilidini birakti
+[   788.887 ms] KILIT  P1, A kilidini aldi
+[   788.890 ms] URET   P1, A tamponuna 1000050 ekledi (1/6)
+[   788.891 ms] KILIT  P1, A kilidini birakti
+[   788.896 ms] TUKET  C1, A tamponundan 1000050 aldi (0/6)
+[   788.899 ms] KILIT  C1, A kilidini birakti
+[   798.814 ms] KILIT  C1, A kilidini aldi
+[   798.819 ms] KILIT  P2, A kilidini bekliyor
+[   798.826 ms] KILIT  C2, A kilidini bekliyor
+[   798.847 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   798.858 ms] KILIT  P1, A kilidini bekliyor
+[   798.862 ms] KILIT  P1, A kilidini aldi
+[   798.867 ms] URET   P1, A tamponuna 1000051 ekledi (1/6)
+[   798.869 ms] KILIT  P1, A kilidini birakti
+[   798.879 ms] KILIT  C2, A kilidini aldi
+[   798.882 ms] TUKET  C2, A tamponundan 1000051 aldi (0/6)
+[   798.885 ms] KILIT  C2, A kilidini birakti
+[   798.893 ms] KILIT  P2, A kilidini aldi
+[   798.895 ms] URET   P2, A tamponuna 2000051 ekledi (1/6)
+[   798.896 ms] KILIT  P2, A kilidini birakti
+[   798.911 ms] TUKET  C1, A tamponundan 2000051 aldi (0/6)
+[   798.916 ms] KILIT  C1, A kilidini birakti
+[   819.413 ms] KILIT  C2, A kilidini aldi
+[   819.420 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   819.438 ms] KILIT  C1, A kilidini bekliyor
+[   819.462 ms] KILIT  C1, A kilidini aldi
+[   819.475 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   819.485 ms] KILIT  P1, A kilidini bekliyor
+[   819.489 ms] KILIT  P1, A kilidini aldi
+[   819.492 ms] KILIT  P2, A kilidini bekliyor
+[   819.499 ms] URET   P1, A tamponuna 1000052 ekledi (1/6)
+[   819.506 ms] KILIT  P1, A kilidini birakti
+[   819.518 ms] TUKET  C2, A tamponundan 1000052 aldi (0/6)
+[   819.521 ms] KILIT  C2, A kilidini birakti
+[   819.528 ms] KILIT  P2, A kilidini aldi
+[   819.534 ms] URET   P2, A tamponuna 2000052 ekledi (1/6)
+[   819.536 ms] KILIT  P2, A kilidini birakti
+[   819.556 ms] TUKET  C1, A tamponundan 2000052 aldi (0/6)
+[   819.558 ms] KILIT  C1, A kilidini birakti
+[   829.408 ms] KILIT  P1, A kilidini aldi
+[   829.412 ms] URET   P1, A tamponuna 1000053 ekledi (1/6)
+[   829.417 ms] KILIT  P1, A kilidini birakti
+[   829.445 ms] KILIT  C1, A kilidini aldi
+[   829.448 ms] TUKET  C1, A tamponundan 1000053 aldi (0/6)
+[   829.461 ms] KILIT  C1, A kilidini birakti
+[   829.463 ms] KILIT  C2, A kilidini bekliyor
+[   829.469 ms] KILIT  C2, A kilidini aldi
+[   829.471 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   829.503 ms] KILIT  P2, A kilidini bekliyor
+[   829.510 ms] KILIT  P2, A kilidini aldi
+[   829.516 ms] URET   P2, A tamponuna 2000053 ekledi (1/6)
+[   829.518 ms] KILIT  P2, A kilidini birakti
+[   829.522 ms] TUKET  C2, A tamponundan 2000053 aldi (0/6)
+[   829.523 ms] KILIT  C2, A kilidini birakti
+[   850.406 ms] KILIT  C2, A kilidini aldi
+[   850.409 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   850.421 ms] KILIT  P1, A kilidini aldi
+[   850.442 ms] KILIT  P2, A kilidini bekliyor
+[   850.447 ms] URET   P1, A tamponuna 1000054 ekledi (1/6)
+[   850.450 ms] KILIT  P1, A kilidini birakti
+[   850.455 ms] KILIT  C1, A kilidini bekliyor
+[   850.461 ms] TUKET  C2, A tamponundan 1000054 aldi (0/6)
+[   850.463 ms] KILIT  C2, A kilidini birakti
+[   850.468 ms] KILIT  P2, A kilidini aldi
+[   850.470 ms] URET   P2, A tamponuna 2000054 ekledi (1/6)
+[   850.471 ms] KILIT  P2, A kilidini birakti
+[   850.476 ms] KILIT  C1, A kilidini aldi
+[   850.478 ms] TUKET  C1, A tamponundan 2000054 aldi (0/6)
+[   850.479 ms] KILIT  C1, A kilidini birakti
+[   860.537 ms] KILIT  P2, A kilidini aldi
+[   860.555 ms] URET   P2, A tamponuna 2000055 ekledi (1/6)
+[   860.561 ms] KILIT  P2, A kilidini birakti
+[   860.566 ms] KILIT  C2, A kilidini bekliyor
+[   860.573 ms] KILIT  C2, A kilidini aldi
+[   860.575 ms] KILIT  P1, A kilidini bekliyor
+[   860.581 ms] KILIT  C1, A kilidini bekliyor
+[   860.586 ms] TUKET  C2, A tamponundan 2000055 aldi (0/6)
+[   860.589 ms] KILIT  C2, A kilidini birakti
+[   860.593 ms] KILIT  P1, A kilidini aldi
+[   860.594 ms] URET   P1, A tamponuna 1000055 ekledi (1/6)
+[   860.596 ms] KILIT  P1, A kilidini birakti
+[   860.606 ms] KILIT  C1, A kilidini aldi
+[   860.611 ms] TUKET  C1, A tamponundan 1000055 aldi (0/6)
+[   860.614 ms] KILIT  C1, A kilidini birakti
+[   881.022 ms] KILIT  P1, A kilidini aldi
+[   881.062 ms] URET   P1, A tamponuna 1000056 ekledi (1/6)
+[   881.064 ms] KILIT  P1, A kilidini birakti
+[   881.066 ms] KILIT  P2, A kilidini bekliyor
+[   881.073 ms] KILIT  P2, A kilidini aldi
+[   881.075 ms] KILIT  C2, A kilidini bekliyor
+[   881.083 ms] KILIT  C1, A kilidini bekliyor
+[   881.088 ms] URET   P2, A tamponuna 2000056 ekledi (2/6)
+[   881.090 ms] KILIT  P2, A kilidini birakti
+[   881.098 ms] KILIT  C2, A kilidini aldi
+[   881.100 ms] TUKET  C2, A tamponundan 1000056 aldi (1/6)
+[   881.102 ms] KILIT  C2, A kilidini birakti
+[   881.107 ms] KILIT  C1, A kilidini aldi
+[   881.109 ms] TUKET  C1, A tamponundan 2000056 aldi (0/6)
+[   881.110 ms] KILIT  C1, A kilidini birakti
+[   891.999 ms] KILIT  C1, A kilidini aldi
+[   892.002 ms] KILIT  P2, A kilidini bekliyor
+[   892.006 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   892.009 ms] KILIT  C2, A kilidini bekliyor
+[   892.021 ms] KILIT  P2, A kilidini aldi
+[   892.028 ms] URET   P2, A tamponuna 2000057 ekledi (1/6)
+[   892.030 ms] KILIT  P2, A kilidini birakti
+[   892.034 ms] KILIT  P1, A kilidini bekliyor
+[   892.058 ms] KILIT  C2, A kilidini aldi
+[   892.061 ms] TUKET  C2, A tamponundan 2000057 aldi (0/6)
+[   892.062 ms] KILIT  C2, A kilidini birakti
+[   892.076 ms] KILIT  P1, A kilidini aldi
+[   892.080 ms] URET   P1, A tamponuna 1000057 ekledi (1/6)
+[   892.082 ms] KILIT  P1, A kilidini birakti
+[   892.089 ms] TUKET  C1, A tamponundan 1000057 aldi (0/6)
+[   892.091 ms] KILIT  C1, A kilidini birakti
+[   913.010 ms] KILIT  C2, A kilidini aldi
+[   913.015 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   913.043 ms] KILIT  P1, A kilidini aldi
+[   913.054 ms] URET   P1, A tamponuna 1000058 ekledi (1/6)
+[   913.057 ms] KILIT  P2, A kilidini bekliyor
+[   913.060 ms] KILIT  C1, A kilidini bekliyor
+[   913.070 ms] KILIT  P1, A kilidini birakti
+[   913.078 ms] TUKET  C2, A tamponundan 1000058 aldi (0/6)
+[   913.080 ms] KILIT  C2, A kilidini birakti
+[   913.088 ms] KILIT  P2, A kilidini aldi
+[   913.089 ms] URET   P2, A tamponuna 2000058 ekledi (1/6)
+[   913.091 ms] KILIT  P2, A kilidini birakti
+[   913.097 ms] KILIT  C1, A kilidini aldi
+[   913.099 ms] TUKET  C1, A tamponundan 2000058 aldi (0/6)
+[   913.100 ms] KILIT  C1, A kilidini birakti
+[   923.016 ms] KILIT  C2, A kilidini aldi
+[   923.067 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   923.073 ms] KILIT  P1, A kilidini bekliyor
+[   923.078 ms] KILIT  P1, A kilidini aldi
+[   923.080 ms] KILIT  P2, A kilidini bekliyor
+[   923.088 ms] KILIT  C1, A kilidini bekliyor
+[   923.097 ms] URET   P1, A tamponuna 1000059 ekledi (1/6)
+[   923.100 ms] KILIT  P1, A kilidini birakti
+[   923.106 ms] KILIT  P2, A kilidini aldi
+[   923.108 ms] URET   P2, A tamponuna 2000059 ekledi (2/6)
+[   923.109 ms] KILIT  P2, A kilidini birakti
+[   923.116 ms] TUKET  C2, A tamponundan 1000059 aldi (1/6)
+[   923.119 ms] KILIT  C2, A kilidini birakti
+[   923.129 ms] KILIT  C1, A kilidini aldi
+[   923.132 ms] TUKET  C1, A tamponundan 2000059 aldi (0/6)
+[   923.134 ms] KILIT  C1, A kilidini birakti
+[   944.013 ms] KILIT  C2, A kilidini aldi
+[   944.018 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   944.029 ms] KILIT  C1, A kilidini aldi
+[   944.055 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   944.064 ms] KILIT  P1, A kilidini bekliyor
+[   944.068 ms] KILIT  P1, A kilidini aldi
+[   944.072 ms] KILIT  P2, A kilidini bekliyor
+[   944.078 ms] URET   P1, A tamponuna 1000060 ekledi (1/6)
+[   944.085 ms] KILIT  P1, A kilidini birakti
+[   944.092 ms] TUKET  C2, A tamponundan 1000060 aldi (0/6)
+[   944.094 ms] KILIT  C2, A kilidini birakti
+[   944.098 ms] KILIT  P2, A kilidini aldi
+[   944.102 ms] URET   P2, A tamponuna 2000060 ekledi (1/6)
+[   944.104 ms] KILIT  P2, A kilidini birakti
+[   944.110 ms] TUKET  C1, A tamponundan 2000060 aldi (0/6)
+[   944.113 ms] KILIT  C1, A kilidini birakti
+[   955.028 ms] KILIT  C2, A kilidini aldi
+[   955.032 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   955.041 ms] KILIT  P1, A kilidini aldi
+[   955.044 ms] KILIT  P2, A kilidini bekliyor
+[   955.054 ms] KILIT  C1, A kilidini bekliyor
+[   955.059 ms] URET   P1, A tamponuna 1000061 ekledi (1/6)
+[   955.062 ms] KILIT  P1, A kilidini birakti
+[   955.068 ms] TUKET  C2, A tamponundan 1000061 aldi (0/6)
+[   955.070 ms] KILIT  C2, A kilidini birakti
+[   955.075 ms] KILIT  P2, A kilidini aldi
+[   955.077 ms] URET   P2, A tamponuna 2000061 ekledi (1/6)
+[   955.078 ms] KILIT  P2, A kilidini birakti
+[   955.086 ms] KILIT  C1, A kilidini aldi
+[   955.088 ms] TUKET  C1, A tamponundan 2000061 aldi (0/6)
+[   955.090 ms] KILIT  C1, A kilidini birakti
+[   975.059 ms] KILIT  C2, A kilidini aldi
+[   975.062 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[   975.066 ms] KILIT  P2, A kilidini bekliyor
+[   975.071 ms] KILIT  C1, A kilidini aldi
+[   975.076 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[   975.080 ms] KILIT  P1, A kilidini bekliyor
+[   975.082 ms] KILIT  P1, A kilidini aldi
+[   975.086 ms] URET   P1, A tamponuna 1000062 ekledi (1/6)
+[   975.088 ms] KILIT  P1, A kilidini birakti
+[   975.097 ms] KILIT  P2, A kilidini aldi
+[   975.102 ms] URET   P2, A tamponuna 2000062 ekledi (2/6)
+[   975.104 ms] KILIT  P2, A kilidini birakti
+[   975.106 ms] TUKET  C1, A tamponundan 1000062 aldi (1/6)
+[   975.108 ms] KILIT  C1, A kilidini birakti
+[   975.110 ms] TUKET  C2, A tamponundan 2000062 aldi (0/6)
+[   975.112 ms] KILIT  C2, A kilidini birakti
+[   985.996 ms] KILIT  P1, A kilidini aldi
+[   986.004 ms] URET   P1, A tamponuna 1000063 ekledi (1/6)
+[   986.007 ms] KILIT  P1, A kilidini birakti
+[   986.013 ms] KILIT  C2, A kilidini bekliyor
+[   986.057 ms] KILIT  C1, A kilidini bekliyor
+[   986.063 ms] KILIT  P2, A kilidini aldi
+[   986.079 ms] URET   P2, A tamponuna 2000063 ekledi (2/6)
+[   986.081 ms] KILIT  P2, A kilidini birakti
+[   986.088 ms] KILIT  C2, A kilidini aldi
+[   986.091 ms] TUKET  C2, A tamponundan 1000063 aldi (1/6)
+[   986.093 ms] KILIT  C2, A kilidini birakti
+[   986.100 ms] KILIT  C1, A kilidini aldi
+[   986.102 ms] TUKET  C1, A tamponundan 2000063 aldi (0/6)
+[   986.103 ms] KILIT  C1, A kilidini birakti
+[  1007.035 ms] KILIT  C2, A kilidini aldi
+[  1007.040 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1007.043 ms] KILIT  P2, A kilidini bekliyor
+[  1007.070 ms] KILIT  P1, A kilidini bekliyor
+[  1007.079 ms] KILIT  C1, A kilidini aldi
+[  1007.112 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1007.120 ms] KILIT  P2, A kilidini aldi
+[  1007.125 ms] URET   P2, A tamponuna 2000064 ekledi (1/6)
+[  1007.127 ms] KILIT  P2, A kilidini birakti
+[  1007.132 ms] TUKET  C2, A tamponundan 2000064 aldi (0/6)
+[  1007.134 ms] KILIT  C2, A kilidini birakti
+[  1007.137 ms] KILIT  P1, A kilidini aldi
+[  1007.151 ms] URET   P1, A tamponuna 1000064 ekledi (1/6)
+[  1007.152 ms] KILIT  P1, A kilidini birakti
+[  1007.155 ms] TUKET  C1, A tamponundan 1000064 aldi (0/6)
+[  1007.158 ms] KILIT  C1, A kilidini birakti
+[  1017.032 ms] KILIT  P2, A kilidini aldi
+[  1017.074 ms] URET   P2, A tamponuna 2000065 ekledi (1/6)
+[  1017.078 ms] KILIT  P2, A kilidini birakti
+[  1017.081 ms] KILIT  P1, A kilidini bekliyor
+[  1017.085 ms] KILIT  P1, A kilidini aldi
+[  1017.087 ms] URET   P1, A tamponuna 1000065 ekledi (2/6)
+[  1017.088 ms] KILIT  P1, A kilidini birakti
+[  1017.093 ms] KILIT  C2, A kilidini bekliyor
+[  1017.098 ms] KILIT  C2, A kilidini aldi
+[  1017.100 ms] TUKET  C2, A tamponundan 2000065 aldi (1/6)
+[  1017.102 ms] KILIT  C2, A kilidini birakti
+[  1017.108 ms] KILIT  C1, A kilidini bekliyor
+[  1017.109 ms] KILIT  C1, A kilidini aldi
+[  1017.111 ms] TUKET  C1, A tamponundan 1000065 aldi (0/6)
+[  1017.112 ms] KILIT  C1, A kilidini birakti
+[  1038.363 ms] KILIT  C2, A kilidini aldi
+[  1038.368 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1038.379 ms] KILIT  C1, A kilidini aldi
+[  1038.387 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1038.390 ms] KILIT  P1, A kilidini bekliyor
+[  1038.397 ms] KILIT  P1, A kilidini aldi
+[  1038.399 ms] KILIT  P2, A kilidini bekliyor
+[  1038.407 ms] URET   P1, A tamponuna 1000066 ekledi (1/6)
+[  1038.411 ms] KILIT  P1, A kilidini birakti
+[  1038.417 ms] TUKET  C2, A tamponundan 1000066 aldi (0/6)
+[  1038.419 ms] KILIT  C2, A kilidini birakti
+[  1038.425 ms] KILIT  P2, A kilidini aldi
+[  1038.429 ms] URET   P2, A tamponuna 2000066 ekledi (1/6)
+[  1038.431 ms] KILIT  P2, A kilidini birakti
+[  1038.434 ms] TUKET  C1, A tamponundan 2000066 aldi (0/6)
+[  1038.437 ms] KILIT  C1, A kilidini birakti
+[  1048.362 ms] KILIT  C2, A kilidini aldi
+[  1048.366 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1048.373 ms] KILIT  P1, A kilidini aldi
+[  1048.378 ms] URET   P1, A tamponuna 1000067 ekledi (1/6)
+[  1048.381 ms] KILIT  P1, A kilidini birakti
+[  1048.387 ms] KILIT  C1, A kilidini bekliyor
+[  1048.391 ms] TUKET  C2, A tamponundan 1000067 aldi (0/6)
+[  1048.396 ms] KILIT  C2, A kilidini birakti
+[  1048.399 ms] KILIT  P2, A kilidini bekliyor
+[  1048.403 ms] KILIT  C1, A kilidini aldi
+[  1048.406 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1048.416 ms] KILIT  P2, A kilidini aldi
+[  1048.421 ms] URET   P2, A tamponuna 2000067 ekledi (1/6)
+[  1048.424 ms] KILIT  P2, A kilidini birakti
+[  1048.433 ms] TUKET  C1, A tamponundan 2000067 aldi (0/6)
+[  1048.434 ms] KILIT  C1, A kilidini birakti
+[  1070.349 ms] KILIT  C2, A kilidini aldi
+[  1070.353 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1070.366 ms] KILIT  P1, A kilidini aldi
+[  1070.370 ms] KILIT  C1, A kilidini bekliyor
+[  1070.386 ms] KILIT  P2, A kilidini bekliyor
+[  1070.407 ms] URET   P1, A tamponuna 1000068 ekledi (1/6)
+[  1070.412 ms] KILIT  P1, A kilidini birakti
+[  1070.418 ms] TUKET  C2, A tamponundan 1000068 aldi (0/6)
+[  1070.420 ms] KILIT  C2, A kilidini birakti
+[  1070.426 ms] KILIT  C1, A kilidini aldi
+[  1070.429 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1070.438 ms] KILIT  P2, A kilidini aldi
+[  1070.443 ms] URET   P2, A tamponuna 2000068 ekledi (1/6)
+[  1070.445 ms] KILIT  P2, A kilidini birakti
+[  1070.461 ms] TUKET  C1, A tamponundan 2000068 aldi (0/6)
+[  1070.463 ms] KILIT  C1, A kilidini birakti
+[  1081.365 ms] KILIT  C2, A kilidini aldi
+[  1081.368 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1081.398 ms] KILIT  P1, A kilidini aldi
+[  1081.405 ms] URET   P1, A tamponuna 1000069 ekledi (1/6)
+[  1081.410 ms] KILIT  P1, A kilidini birakti
+[  1081.417 ms] KILIT  C1, A kilidini bekliyor
+[  1081.421 ms] TUKET  C2, A tamponundan 1000069 aldi (0/6)
+[  1081.449 ms] KILIT  C2, A kilidini birakti
+[  1081.451 ms] KILIT  P2, A kilidini bekliyor
+[  1081.462 ms] KILIT  C1, A kilidini aldi
+[  1081.468 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1081.485 ms] KILIT  P2, A kilidini aldi
+[  1081.489 ms] URET   P2, A tamponuna 2000069 ekledi (1/6)
+[  1081.491 ms] KILIT  P2, A kilidini birakti
+[  1081.498 ms] TUKET  C1, A tamponundan 2000069 aldi (0/6)
+[  1081.500 ms] KILIT  C1, A kilidini birakti
+[  1102.394 ms] KILIT  P2, A kilidini aldi
+[  1102.398 ms] KILIT  C2, A kilidini bekliyor
+[  1102.409 ms] KILIT  C1, A kilidini bekliyor
+[  1102.432 ms] URET   P2, A tamponuna 2000070 ekledi (1/6)
+[  1102.437 ms] KILIT  P2, A kilidini birakti
+[  1102.441 ms] KILIT  P1, A kilidini bekliyor
+[  1102.447 ms] KILIT  C2, A kilidini aldi
+[  1102.450 ms] TUKET  C2, A tamponundan 2000070 aldi (0/6)
+[  1102.453 ms] KILIT  C2, A kilidini birakti
+[  1102.457 ms] KILIT  C1, A kilidini aldi
+[  1102.459 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1102.465 ms] KILIT  P1, A kilidini aldi
+[  1102.468 ms] URET   P1, A tamponuna 1000070 ekledi (1/6)
+[  1102.470 ms] KILIT  P1, A kilidini birakti
+[  1102.476 ms] TUKET  C1, A tamponundan 1000070 aldi (0/6)
+[  1102.478 ms] KILIT  C1, A kilidini birakti
+[  1113.353 ms] KILIT  C2, A kilidini aldi
+[  1113.357 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1113.361 ms] KILIT  P1, A kilidini bekliyor
+[  1113.364 ms] KILIT  P1, A kilidini aldi
+[  1113.370 ms] URET   P1, A tamponuna 1000071 ekledi (1/6)
+[  1113.372 ms] KILIT  P1, A kilidini birakti
+[  1113.388 ms] KILIT  P2, A kilidini aldi
+[  1113.393 ms] URET   P2, A tamponuna 2000071 ekledi (2/6)
+[  1113.396 ms] KILIT  P2, A kilidini birakti
+[  1113.403 ms] KILIT  C1, A kilidini bekliyor
+[  1113.406 ms] TUKET  C2, A tamponundan 1000071 aldi (1/6)
+[  1113.409 ms] KILIT  C2, A kilidini birakti
+[  1113.416 ms] KILIT  C1, A kilidini aldi
+[  1113.418 ms] TUKET  C1, A tamponundan 2000071 aldi (0/6)
+[  1113.420 ms] KILIT  C1, A kilidini birakti
+[  1134.972 ms] KILIT  C2, A kilidini aldi
+[  1134.977 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1135.010 ms] KILIT  P1, A kilidini aldi
+[  1135.031 ms] KILIT  C1, A kilidini bekliyor
+[  1135.037 ms] KILIT  P2, A kilidini bekliyor
+[  1135.043 ms] URET   P1, A tamponuna 1000072 ekledi (1/6)
+[  1135.045 ms] KILIT  P1, A kilidini birakti
+[  1135.051 ms] TUKET  C2, A tamponundan 1000072 aldi (0/6)
+[  1135.053 ms] KILIT  C2, A kilidini birakti
+[  1135.060 ms] KILIT  C1, A kilidini aldi
+[  1135.063 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1135.071 ms] KILIT  P2, A kilidini aldi
+[  1135.075 ms] URET   P2, A tamponuna 2000072 ekledi (1/6)
+[  1135.077 ms] KILIT  P2, A kilidini birakti
+[  1135.080 ms] TUKET  C1, A tamponundan 2000072 aldi (0/6)
+[  1135.082 ms] KILIT  C1, A kilidini birakti
+[  1145.988 ms] KILIT  C2, A kilidini aldi
+[  1145.991 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1146.007 ms] KILIT  P1, A kilidini aldi
+[  1146.011 ms] KILIT  C1, A kilidini bekliyor
+[  1146.017 ms] KILIT  P2, A kilidini bekliyor
+[  1146.025 ms] URET   P1, A tamponuna 1000073 ekledi (1/6)
+[  1146.029 ms] KILIT  P1, A kilidini birakti
+[  1146.036 ms] KILIT  C1, A kilidini aldi
+[  1146.038 ms] TUKET  C1, A tamponundan 1000073 aldi (0/6)
+[  1146.040 ms] KILIT  C1, A kilidini birakti
+[  1146.048 ms] KILIT  P2, A kilidini aldi
+[  1146.050 ms] URET   P2, A tamponuna 2000073 ekledi (1/6)
+[  1146.052 ms] KILIT  P2, A kilidini birakti
+[  1146.054 ms] TUKET  C2, A tamponundan 2000073 aldi (0/6)
+[  1146.056 ms] KILIT  C2, A kilidini birakti
+[  1166.951 ms] KILIT  C1, A kilidini bekliyor
+[  1166.981 ms] KILIT  P2, A kilidini bekliyor
+[  1166.997 ms] KILIT  C2, A kilidini aldi
+[  1167.002 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1167.005 ms] KILIT  P1, A kilidini bekliyor
+[  1167.009 ms] KILIT  C1, A kilidini aldi
+[  1167.012 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1167.020 ms] KILIT  P2, A kilidini aldi
+[  1167.023 ms] URET   P2, A tamponuna 2000074 ekledi (1/6)
+[  1167.025 ms] KILIT  P2, A kilidini birakti
+[  1167.030 ms] KILIT  P1, A kilidini aldi
+[  1167.059 ms] URET   P1, A tamponuna 1000074 ekledi (2/6)
+[  1167.061 ms] KILIT  P1, A kilidini birakti
+[  1167.066 ms] TUKET  C1, A tamponundan 2000074 aldi (1/6)
+[  1167.067 ms] KILIT  C1, A kilidini birakti
+[  1167.071 ms] TUKET  C2, A tamponundan 1000074 aldi (0/6)
+[  1167.073 ms] KILIT  C2, A kilidini birakti
+[  1176.989 ms] KILIT  C1, A kilidini aldi
+[  1176.994 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1177.011 ms] KILIT  P2, A kilidini bekliyor
+[  1177.030 ms] KILIT  P2, A kilidini aldi
+[  1177.036 ms] KILIT  P1, A kilidini bekliyor
+[  1177.042 ms] URET   P2, A tamponuna 2000075 ekledi (1/6)
+[  1177.057 ms] KILIT  C2, A kilidini bekliyor
+[  1177.064 ms] KILIT  P2, A kilidini birakti
+[  1177.086 ms] KILIT  P1, A kilidini aldi
+[  1177.091 ms] URET   P1, A tamponuna 1000075 ekledi (2/6)
+[  1177.093 ms] KILIT  P1, A kilidini birakti
+[  1177.104 ms] TUKET  C1, A tamponundan 2000075 aldi (1/6)
+[  1177.107 ms] KILIT  C1, A kilidini birakti
+[  1177.116 ms] KILIT  C2, A kilidini aldi
+[  1177.118 ms] TUKET  C2, A tamponundan 1000075 aldi (0/6)
+[  1177.121 ms] KILIT  C2, A kilidini birakti
+[  1187.970 ms] KILIT  C2, A kilidini aldi
+[  1187.973 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1187.988 ms] KILIT  C1, A kilidini aldi
+[  1187.998 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1188.012 ms] KILIT  P1, A kilidini aldi
+[  1188.020 ms] URET   P1, A tamponuna 1000076 ekledi (1/6)
+[  1188.022 ms] KILIT  P1, A kilidini birakti
+[  1188.025 ms] KILIT  P2, A kilidini bekliyor
+[  1188.029 ms] KILIT  P2, A kilidini aldi
+[  1188.032 ms] URET   P2, A tamponuna 2000076 ekledi (2/6)
+[  1188.035 ms] KILIT  P2, A kilidini birakti
+[  1188.043 ms] TUKET  C2, A tamponundan 1000076 aldi (1/6)
+[  1188.046 ms] KILIT  C2, A kilidini birakti
+[  1188.051 ms] TUKET  C1, A tamponundan 2000076 aldi (0/6)
+[  1188.053 ms] KILIT  C1, A kilidini birakti
+[  1209.112 ms] KILIT  P2, A kilidini aldi
+[  1209.117 ms] URET   P2, A tamponuna 2000077 ekledi (1/6)
+[  1209.121 ms] KILIT  P2, A kilidini birakti
+[  1209.126 ms] KILIT  C1, A kilidini bekliyor
+[  1209.130 ms] KILIT  C1, A kilidini aldi
+[  1209.133 ms] TUKET  C1, A tamponundan 2000077 aldi (0/6)
+[  1209.135 ms] KILIT  C1, A kilidini birakti
+[  1209.139 ms] KILIT  C2, A kilidini bekliyor
+[  1209.161 ms] KILIT  C2, A kilidini aldi
+[  1209.164 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1209.167 ms] KILIT  P1, A kilidini bekliyor
+[  1209.172 ms] KILIT  P1, A kilidini aldi
+[  1209.175 ms] URET   P1, A tamponuna 1000077 ekledi (1/6)
+[  1209.178 ms] KILIT  P1, A kilidini birakti
+[  1209.186 ms] TUKET  C2, A tamponundan 1000077 aldi (0/6)
+[  1209.189 ms] KILIT  C2, A kilidini birakti
+[  1219.698 ms] KILIT  C2, A kilidini aldi
+[  1219.701 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1219.707 ms] KILIT  P1, A kilidini aldi
+[  1219.711 ms] URET   P1, A tamponuna 1000078 ekledi (1/6)
+[  1219.714 ms] KILIT  P1, A kilidini birakti
+[  1219.717 ms] TUKET  C2, A tamponundan 1000078 aldi (0/6)
+[  1219.720 ms] KILIT  C2, A kilidini birakti
+[  1219.726 ms] KILIT  C1, A kilidini aldi
+[  1219.728 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1219.742 ms] KILIT  P2, A kilidini bekliyor
+[  1219.745 ms] KILIT  P2, A kilidini aldi
+[  1219.748 ms] URET   P2, A tamponuna 2000078 ekledi (1/6)
+[  1219.751 ms] KILIT  P2, A kilidini birakti
+[  1219.758 ms] TUKET  C1, A tamponundan 2000078 aldi (0/6)
+[  1219.761 ms] KILIT  C1, A kilidini birakti
+[  1240.190 ms] KILIT  C2, A kilidini aldi
+[  1240.192 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1240.231 ms] KILIT  P1, A kilidini aldi
+[  1240.234 ms] KILIT  P2, A kilidini bekliyor
+[  1240.239 ms] KILIT  C1, A kilidini bekliyor
+[  1240.243 ms] URET   P1, A tamponuna 1000079 ekledi (1/6)
+[  1240.247 ms] KILIT  P1, A kilidini birakti
+[  1240.254 ms] KILIT  P2, A kilidini aldi
+[  1240.256 ms] URET   P2, A tamponuna 2000079 ekledi (2/6)
+[  1240.259 ms] KILIT  P2, A kilidini birakti
+[  1240.265 ms] TUKET  C2, A tamponundan 1000079 aldi (1/6)
+[  1240.268 ms] KILIT  C2, A kilidini birakti
+[  1240.275 ms] KILIT  C1, A kilidini aldi
+[  1240.297 ms] TUKET  C1, A tamponundan 2000079 aldi (0/6)
+[  1240.298 ms] KILIT  C1, A kilidini birakti
+[  1250.778 ms] KILIT  C2, A kilidini aldi
+[  1250.781 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1250.789 ms] KILIT  P1, A kilidini aldi
+[  1250.796 ms] URET   P1, A tamponuna 1000080 ekledi (1/6)
+[  1250.799 ms] KILIT  P2, A kilidini bekliyor
+[  1250.821 ms] KILIT  P1, A kilidini birakti
+[  1250.825 ms] TUKET  C2, A tamponundan 1000080 aldi (0/6)
+[  1250.829 ms] KILIT  C2, A kilidini birakti
+[  1250.833 ms] KILIT  P2, A kilidini aldi
+[  1250.836 ms] URET   P2, A tamponuna 2000080 ekledi (1/6)
+[  1250.842 ms] KILIT  P2, A kilidini birakti
+[  1250.847 ms] KILIT  C1, A kilidini bekliyor
+[  1250.853 ms] KILIT  C1, A kilidini aldi
+[  1250.856 ms] TUKET  C1, A tamponundan 2000080 aldi (0/6)
+[  1250.859 ms] KILIT  C1, A kilidini birakti
+[  1271.060 ms] KILIT  C2, A kilidini aldi
+[  1271.064 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1271.116 ms] KILIT  P2, A kilidini aldi
+[  1271.120 ms] URET   P2, A tamponuna 2000081 ekledi (1/6)
+[  1271.123 ms] KILIT  P2, A kilidini birakti
+[  1271.129 ms] TUKET  C2, A tamponundan 2000081 aldi (0/6)
+[  1271.132 ms] KILIT  C2, A kilidini birakti
+[  1271.138 ms] KILIT  C1, A kilidini aldi
+[  1271.141 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1271.145 ms] KILIT  P1, A kilidini bekliyor
+[  1271.150 ms] KILIT  P1, A kilidini aldi
+[  1271.156 ms] URET   P1, A tamponuna 1000081 ekledi (1/6)
+[  1271.158 ms] KILIT  P1, A kilidini birakti
+[  1271.166 ms] TUKET  C1, A tamponundan 1000081 aldi (0/6)
+[  1271.167 ms] KILIT  C1, A kilidini birakti
+[  1281.429 ms] KILIT  C2, A kilidini aldi
+[  1281.444 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1281.457 ms] KILIT  P2, A kilidini aldi
+[  1281.461 ms] KILIT  P1, A kilidini bekliyor
+[  1281.470 ms] URET   P2, A tamponuna 2000082 ekledi (1/6)
+[  1281.475 ms] KILIT  P2, A kilidini birakti
+[  1281.483 ms] KILIT  C1, A kilidini bekliyor
+[  1281.488 ms] TUKET  C2, A tamponundan 2000082 aldi (0/6)
+[  1281.492 ms] KILIT  C2, A kilidini birakti
+[  1281.497 ms] KILIT  P1, A kilidini aldi
+[  1281.499 ms] URET   P1, A tamponuna 1000082 ekledi (1/6)
+[  1281.500 ms] KILIT  P1, A kilidini birakti
+[  1281.509 ms] KILIT  C1, A kilidini aldi
+[  1281.511 ms] TUKET  C1, A tamponundan 1000082 aldi (0/6)
+[  1281.513 ms] KILIT  C1, A kilidini birakti
+[  1302.403 ms] KILIT  C2, A kilidini aldi
+[  1302.406 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1302.444 ms] KILIT  P2, A kilidini aldi
+[  1302.450 ms] KILIT  C1, A kilidini bekliyor
+[  1302.456 ms] URET   P2, A tamponuna 2000083 ekledi (1/6)
+[  1302.460 ms] KILIT  P2, A kilidini birakti
+[  1302.463 ms] KILIT  P1, A kilidini bekliyor
+[  1302.468 ms] KILIT  P1, A kilidini aldi
+[  1302.470 ms] URET   P1, A tamponuna 1000083 ekledi (2/6)
+[  1302.473 ms] KILIT  P1, A kilidini birakti
+[  1302.487 ms] TUKET  C2, A tamponundan 2000083 aldi (1/6)
+[  1302.491 ms] KILIT  C2, A kilidini birakti
+[  1302.502 ms] KILIT  C1, A kilidini aldi
+[  1302.504 ms] TUKET  C1, A tamponundan 1000083 aldi (0/6)
+[  1302.505 ms] KILIT  C1, A kilidini birakti
+[  1323.417 ms] KILIT  C2, A kilidini aldi
+[  1323.421 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1323.427 ms] KILIT  P1, A kilidini aldi
+[  1323.434 ms] URET   P1, A tamponuna 1000084 ekledi (1/6)
+[  1323.437 ms] KILIT  P1, A kilidini birakti
+[  1323.440 ms] KILIT  C1, A kilidini bekliyor
+[  1323.464 ms] KILIT  C1, A kilidini aldi
+[  1323.466 ms] TUKET  C1, A tamponundan 1000084 aldi (0/6)
+[  1323.469 ms] KILIT  C1, A kilidini birakti
+[  1323.479 ms] KILIT  P2, A kilidini bekliyor
+[  1323.482 ms] KILIT  P2, A kilidini aldi
+[  1323.488 ms] URET   P2, A tamponuna 2000084 ekledi (1/6)
+[  1323.490 ms] KILIT  P2, A kilidini birakti
+[  1323.493 ms] TUKET  C2, A tamponundan 2000084 aldi (0/6)
+[  1323.496 ms] KILIT  C2, A kilidini birakti
+[  1334.404 ms] KILIT  C2, A kilidini aldi
+[  1334.407 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1334.424 ms] KILIT  C1, A kilidini bekliyor
+[  1334.427 ms] KILIT  C1, A kilidini aldi
+[  1334.499 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1334.504 ms] KILIT  P2, A kilidini bekliyor
+[  1334.508 ms] KILIT  P2, A kilidini aldi
+[  1334.512 ms] URET   P2, A tamponuna 2000085 ekledi (1/6)
+[  1334.513 ms] KILIT  P2, A kilidini birakti
+[  1334.517 ms] KILIT  P1, A kilidini bekliyor
+[  1334.529 ms] TUKET  C2, A tamponundan 2000085 aldi (0/6)
+[  1334.532 ms] KILIT  C2, A kilidini birakti
+[  1334.539 ms] KILIT  P1, A kilidini aldi
+[  1334.543 ms] URET   P1, A tamponuna 1000085 ekledi (1/6)
+[  1334.544 ms] KILIT  P1, A kilidini birakti
+[  1334.551 ms] TUKET  C1, A tamponundan 1000085 aldi (0/6)
+[  1334.553 ms] KILIT  C1, A kilidini birakti
+[  1345.420 ms] KILIT  C2, A kilidini aldi
+[  1345.423 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1345.455 ms] KILIT  P2, A kilidini aldi
+[  1345.460 ms] KILIT  C1, A kilidini bekliyor
+[  1345.468 ms] URET   P2, A tamponuna 2000086 ekledi (1/6)
+[  1345.473 ms] KILIT  P2, A kilidini birakti
+[  1345.475 ms] KILIT  P1, A kilidini bekliyor
+[  1345.478 ms] KILIT  P1, A kilidini aldi
+[  1345.480 ms] URET   P1, A tamponuna 1000086 ekledi (2/6)
+[  1345.481 ms] KILIT  P1, A kilidini birakti
+[  1345.486 ms] KILIT  C1, A kilidini aldi
+[  1345.488 ms] TUKET  C1, A tamponundan 2000086 aldi (1/6)
+[  1345.490 ms] KILIT  C1, A kilidini birakti
+[  1345.497 ms] TUKET  C2, A tamponundan 1000086 aldi (0/6)
+[  1345.499 ms] KILIT  C2, A kilidini birakti
+[  1365.958 ms] KILIT  P1, A kilidini aldi
+[  1365.962 ms] URET   P1, A tamponuna 1000087 ekledi (1/6)
+[  1365.964 ms] KILIT  P1, A kilidini birakti
+[  1365.984 ms] KILIT  C2, A kilidini aldi
+[  1365.996 ms] TUKET  C2, A tamponundan 1000087 aldi (0/6)
+[  1365.998 ms] KILIT  C2, A kilidini birakti
+[  1366.009 ms] KILIT  P2, A kilidini aldi
+[  1366.014 ms] URET   P2, A tamponuna 2000087 ekledi (1/6)
+[  1366.016 ms] KILIT  P2, A kilidini birakti
+[  1366.020 ms] KILIT  C1, A kilidini bekliyor
+[  1366.025 ms] KILIT  C1, A kilidini aldi
+[  1366.026 ms] TUKET  C1, A tamponundan 2000087 aldi (0/6)
+[  1366.028 ms] KILIT  C1, A kilidini birakti
+[  1376.933 ms] KILIT  C2, A kilidini aldi
+[  1376.936 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1376.963 ms] KILIT  P1, A kilidini aldi
+[  1376.968 ms] URET   P1, A tamponuna 1000088 ekledi (1/6)
+[  1376.970 ms] KILIT  P1, A kilidini birakti
+[  1376.976 ms] KILIT  P2, A kilidini aldi
+[  1376.980 ms] URET   P2, A tamponuna 2000088 ekledi (2/6)
+[  1376.989 ms] KILIT  P2, A kilidini birakti
+[  1376.998 ms] TUKET  C2, A tamponundan 1000088 aldi (1/6)
+[  1377.004 ms] KILIT  C2, A kilidini birakti
+[  1377.006 ms] KILIT  C1, A kilidini bekliyor
+[  1377.010 ms] KILIT  C1, A kilidini aldi
+[  1377.013 ms] TUKET  C1, A tamponundan 2000088 aldi (0/6)
+[  1377.015 ms] KILIT  C1, A kilidini birakti
+[  1397.458 ms] KILIT  C2, A kilidini aldi
+[  1397.461 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1397.471 ms] KILIT  C1, A kilidini aldi
+[  1397.473 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1397.494 ms] KILIT  P2, A kilidini aldi
+[  1397.497 ms] KILIT  P1, A kilidini bekliyor
+[  1397.500 ms] URET   P2, A tamponuna 2000089 ekledi (1/6)
+[  1397.503 ms] KILIT  P2, A kilidini birakti
+[  1397.507 ms] TUKET  C2, A tamponundan 2000089 aldi (0/6)
+[  1397.510 ms] KILIT  C2, A kilidini birakti
+[  1397.517 ms] KILIT  P1, A kilidini aldi
+[  1397.521 ms] URET   P1, A tamponuna 1000089 ekledi (1/6)
+[  1397.523 ms] KILIT  P1, A kilidini birakti
+[  1397.528 ms] TUKET  C1, A tamponundan 1000089 aldi (0/6)
+[  1397.531 ms] KILIT  C1, A kilidini birakti
+[  1408.450 ms] KILIT  C2, A kilidini aldi
+[  1408.455 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1408.497 ms] KILIT  P1, A kilidini aldi
+[  1408.504 ms] URET   P1, A tamponuna 1000090 ekledi (1/6)
+[  1408.506 ms] KILIT  P1, A kilidini birakti
+[  1408.510 ms] TUKET  C2, A tamponundan 1000090 aldi (0/6)
+[  1408.514 ms] KILIT  C2, A kilidini birakti
+[  1408.517 ms] KILIT  C1, A kilidini bekliyor
+[  1408.531 ms] KILIT  P2, A kilidini aldi
+[  1408.534 ms] URET   P2, A tamponuna 2000090 ekledi (1/6)
+[  1408.537 ms] KILIT  P2, A kilidini birakti
+[  1408.564 ms] KILIT  C1, A kilidini aldi
+[  1408.566 ms] TUKET  C1, A tamponundan 2000090 aldi (0/6)
+[  1408.568 ms] KILIT  C1, A kilidini birakti
+[  1429.187 ms] KILIT  C1, A kilidini aldi
+[  1429.191 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1429.194 ms] KILIT  C2, A kilidini bekliyor
+[  1429.197 ms] KILIT  C2, A kilidini aldi
+[  1429.199 ms] KILIT  P1, A kilidini bekliyor
+[  1429.241 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1429.246 ms] KILIT  P2, A kilidini bekliyor
+[  1429.251 ms] KILIT  P1, A kilidini aldi
+[  1429.258 ms] URET   P1, A tamponuna 1000091 ekledi (1/6)
+[  1429.261 ms] KILIT  P1, A kilidini birakti
+[  1429.266 ms] KILIT  P2, A kilidini aldi
+[  1429.270 ms] URET   P2, A tamponuna 2000091 ekledi (2/6)
+[  1429.272 ms] KILIT  P2, A kilidini birakti
+[  1429.275 ms] TUKET  C2, A tamponundan 1000091 aldi (1/6)
+[  1429.277 ms] KILIT  C2, A kilidini birakti
+[  1429.293 ms] TUKET  C1, A tamponundan 2000091 aldi (0/6)
+[  1429.298 ms] KILIT  C1, A kilidini birakti
+[  1439.728 ms] KILIT  C2, A kilidini aldi
+[  1439.732 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1439.761 ms] KILIT  P1, A kilidini aldi
+[  1439.767 ms] KILIT  P2, A kilidini bekliyor
+[  1439.791 ms] KILIT  C1, A kilidini bekliyor
+[  1439.797 ms] URET   P1, A tamponuna 1000092 ekledi (1/6)
+[  1439.799 ms] KILIT  P1, A kilidini birakti
+[  1439.804 ms] KILIT  P2, A kilidini aldi
+[  1439.805 ms] URET   P2, A tamponuna 2000092 ekledi (2/6)
+[  1439.807 ms] KILIT  P2, A kilidini birakti
+[  1439.812 ms] TUKET  C2, A tamponundan 1000092 aldi (1/6)
+[  1439.814 ms] KILIT  C2, A kilidini birakti
+[  1439.818 ms] KILIT  C1, A kilidini aldi
+[  1439.821 ms] TUKET  C1, A tamponundan 2000092 aldi (0/6)
+[  1439.822 ms] KILIT  C1, A kilidini birakti
+[  1460.734 ms] KILIT  P1, A kilidini aldi
+[  1460.738 ms] URET   P1, A tamponuna 1000093 ekledi (1/6)
+[  1460.741 ms] KILIT  P1, A kilidini birakti
+[  1460.782 ms] KILIT  C1, A kilidini aldi
+[  1460.785 ms] TUKET  C1, A tamponundan 1000093 aldi (0/6)
+[  1460.787 ms] KILIT  C1, A kilidini birakti
+[  1460.793 ms] KILIT  C2, A kilidini aldi
+[  1460.797 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1460.800 ms] KILIT  P2, A kilidini bekliyor
+[  1460.804 ms] KILIT  P2, A kilidini aldi
+[  1460.807 ms] URET   P2, A tamponuna 2000093 ekledi (1/6)
+[  1460.809 ms] KILIT  P2, A kilidini birakti
+[  1460.815 ms] TUKET  C2, A tamponundan 2000093 aldi (0/6)
+[  1460.817 ms] KILIT  C2, A kilidini birakti
+[  1471.012 ms] KILIT  P1, A kilidini aldi
+[  1471.021 ms] KILIT  C2, A kilidini bekliyor
+[  1471.047 ms] KILIT  C1, A kilidini bekliyor
+[  1471.057 ms] KILIT  P2, A kilidini bekliyor
+[  1471.064 ms] URET   P1, A tamponuna 1000094 ekledi (1/6)
+[  1471.067 ms] KILIT  P1, A kilidini birakti
+[  1471.077 ms] KILIT  C2, A kilidini aldi
+[  1471.079 ms] TUKET  C2, A tamponundan 1000094 aldi (0/6)
+[  1471.080 ms] KILIT  C2, A kilidini birakti
+[  1471.086 ms] KILIT  C1, A kilidini aldi
+[  1471.087 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1471.094 ms] KILIT  P2, A kilidini aldi
+[  1471.098 ms] URET   P2, A tamponuna 2000094 ekledi (1/6)
+[  1471.099 ms] KILIT  P2, A kilidini birakti
+[  1471.103 ms] TUKET  C1, A tamponundan 2000094 aldi (0/6)
+[  1471.106 ms] KILIT  C1, A kilidini birakti
+[  1492.021 ms] KILIT  C2, A kilidini aldi
+[  1492.033 ms] KILIT  P1, A kilidini bekliyor
+[  1492.040 ms] KILIT  C1, A kilidini bekliyor
+[  1492.048 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1492.054 ms] KILIT  P2, A kilidini bekliyor
+[  1492.056 ms] KILIT  P2, A kilidini aldi
+[  1492.061 ms] URET   P2, A tamponuna 2000095 ekledi (1/6)
+[  1492.062 ms] KILIT  P2, A kilidini birakti
+[  1492.066 ms] TUKET  C2, A tamponundan 2000095 aldi (0/6)
+[  1492.068 ms] KILIT  C2, A kilidini birakti
+[  1492.074 ms] KILIT  P1, A kilidini aldi
+[  1492.076 ms] URET   P1, A tamponuna 1000095 ekledi (1/6)
+[  1492.078 ms] KILIT  P1, A kilidini birakti
+[  1492.083 ms] KILIT  C1, A kilidini aldi
+[  1492.085 ms] TUKET  C1, A tamponundan 1000095 aldi (0/6)
+[  1492.086 ms] KILIT  C1, A kilidini birakti
+[  1502.984 ms] KILIT  P1, A kilidini aldi
+[  1503.036 ms] URET   P1, A tamponuna 1000096 ekledi (1/6)
+[  1503.038 ms] KILIT  P1, A kilidini birakti
+[  1503.044 ms] KILIT  P2, A kilidini bekliyor
+[  1503.047 ms] KILIT  P2, A kilidini aldi
+[  1503.049 ms] URET   P2, A tamponuna 2000096 ekledi (2/6)
+[  1503.050 ms] KILIT  P2, A kilidini birakti
+[  1503.051 ms] KILIT  C2, A kilidini bekliyor
+[  1503.058 ms] KILIT  C2, A kilidini aldi
+[  1503.059 ms] TUKET  C2, A tamponundan 1000096 aldi (1/6)
+[  1503.061 ms] KILIT  C2, A kilidini birakti
+[  1503.067 ms] KILIT  C1, A kilidini bekliyor
+[  1503.069 ms] KILIT  C1, A kilidini aldi
+[  1503.071 ms] TUKET  C1, A tamponundan 2000096 aldi (0/6)
+[  1503.072 ms] KILIT  C1, A kilidini birakti
+[  1522.990 ms] KILIT  C2, A kilidini aldi
+[  1522.995 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1523.009 ms] KILIT  P1, A kilidini aldi
+[  1523.038 ms] KILIT  C1, A kilidini bekliyor
+[  1523.041 ms] KILIT  P2, A kilidini bekliyor
+[  1523.045 ms] URET   P1, A tamponuna 1000097 ekledi (1/6)
+[  1523.048 ms] KILIT  P1, A kilidini birakti
+[  1523.055 ms] KILIT  C1, A kilidini aldi
+[  1523.057 ms] TUKET  C1, A tamponundan 1000097 aldi (0/6)
+[  1523.058 ms] KILIT  C1, A kilidini birakti
+[  1523.066 ms] KILIT  P2, A kilidini aldi
+[  1523.070 ms] URET   P2, A tamponuna 2000097 ekledi (1/6)
+[  1523.072 ms] KILIT  P2, A kilidini birakti
+[  1523.075 ms] TUKET  C2, A tamponundan 2000097 aldi (0/6)
+[  1523.078 ms] KILIT  C2, A kilidini birakti
+[  1532.998 ms] KILIT  C2, A kilidini aldi
+[  1533.003 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1533.040 ms] KILIT  P1, A kilidini aldi
+[  1533.053 ms] KILIT  C1, A kilidini bekliyor
+[  1533.058 ms] URET   P1, A tamponuna 1000098 ekledi (1/6)
+[  1533.062 ms] KILIT  P1, A kilidini birakti
+[  1533.066 ms] KILIT  P2, A kilidini bekliyor
+[  1533.069 ms] KILIT  P2, A kilidini aldi
+[  1533.071 ms] URET   P2, A tamponuna 2000098 ekledi (2/6)
+[  1533.072 ms] KILIT  P2, A kilidini birakti
+[  1533.079 ms] TUKET  C2, A tamponundan 1000098 aldi (1/6)
+[  1533.081 ms] KILIT  C2, A kilidini birakti
+[  1533.086 ms] KILIT  C1, A kilidini aldi
+[  1533.087 ms] TUKET  C1, A tamponundan 2000098 aldi (0/6)
+[  1533.089 ms] KILIT  C1, A kilidini birakti
+[  1553.989 ms] KILIT  C1, A kilidini aldi
+[  1553.998 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1554.003 ms] KILIT  P1, A kilidini bekliyor
+[  1554.011 ms] KILIT  P1, A kilidini aldi
+[  1554.024 ms] KILIT  C2, A kilidini bekliyor
+[  1554.037 ms] URET   P1, A tamponuna 1000099 ekledi (1/6)
+[  1554.040 ms] KILIT  P1, A kilidini birakti
+[  1554.046 ms] KILIT  P2, A kilidini bekliyor
+[  1554.048 ms] KILIT  C2, A kilidini aldi
+[  1554.051 ms] TUKET  C2, A tamponundan 1000099 aldi (0/6)
+[  1554.052 ms] KILIT  C2, A kilidini birakti
+[  1554.063 ms] KILIT  P2, A kilidini aldi
+[  1554.066 ms] URET   P2, A tamponuna 2000099 ekledi (1/6)
+[  1554.068 ms] KILIT  P2, A kilidini birakti
+[  1554.072 ms] TUKET  C1, A tamponundan 2000099 aldi (0/6)
+[  1554.074 ms] KILIT  C1, A kilidini birakti
+[  1563.984 ms] KILIT  P1, A kilidini aldi
+[  1563.988 ms] KILIT  C1, A kilidini bekliyor
+[  1564.001 ms] KILIT  P2, A kilidini bekliyor
+[  1564.019 ms] KILIT  C2, A kilidini bekliyor
+[  1564.027 ms] URET   P1, A tamponuna 1000100 ekledi (1/6)
+[  1564.029 ms] KILIT  P1, A kilidini birakti
+[  1564.037 ms] KILIT  P2, A kilidini aldi
+[  1564.038 ms] URET   P2, A tamponuna 2000100 ekledi (2/6)
+[  1564.040 ms] KILIT  P2, A kilidini birakti
+[  1564.055 ms] KILIT  C1, A kilidini aldi
+[  1564.057 ms] TUKET  C1, A tamponundan 1000100 aldi (1/6)
+[  1564.060 ms] KILIT  C1, A kilidini birakti
+[  1564.067 ms] KILIT  C2, A kilidini aldi
+[  1564.070 ms] TUKET  C2, A tamponundan 2000100 aldi (0/6)
+[  1564.073 ms] KILIT  C2, A kilidini birakti
+[  1584.991 ms] KILIT  C2, A kilidini aldi
+[  1584.998 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1585.023 ms] KILIT  C1, A kilidini aldi
+[  1585.028 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1585.031 ms] KILIT  P1, A kilidini bekliyor
+[  1585.035 ms] KILIT  P1, A kilidini aldi
+[  1585.039 ms] URET   P1, A tamponuna 1000101 ekledi (1/6)
+[  1585.075 ms] KILIT  P1, A kilidini birakti
+[  1585.085 ms] KILIT  P2, A kilidini bekliyor
+[  1585.093 ms] TUKET  C2, A tamponundan 1000101 aldi (0/6)
+[  1585.095 ms] KILIT  C2, A kilidini birakti
+[  1585.101 ms] KILIT  P2, A kilidini aldi
+[  1585.104 ms] URET   P2, A tamponuna 2000101 ekledi (1/6)
+[  1585.105 ms] KILIT  P2, A kilidini birakti
+[  1585.108 ms] TUKET  C1, A tamponundan 2000101 aldi (0/6)
+[  1585.110 ms] KILIT  C1, A kilidini birakti
+[  1595.024 ms] KILIT  C1, A kilidini aldi
+[  1595.029 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1595.052 ms] KILIT  P2, A kilidini aldi
+[  1595.057 ms] KILIT  P1, A kilidini bekliyor
+[  1595.072 ms] KILIT  C2, A kilidini bekliyor
+[  1595.079 ms] URET   P2, A tamponuna 2000102 ekledi (1/6)
+[  1595.083 ms] KILIT  P2, A kilidini birakti
+[  1595.099 ms] KILIT  P1, A kilidini aldi
+[  1595.104 ms] URET   P1, A tamponuna 1000102 ekledi (2/6)
+[  1595.106 ms] KILIT  P1, A kilidini birakti
+[  1595.121 ms] TUKET  C1, A tamponundan 2000102 aldi (1/6)
+[  1595.123 ms] KILIT  C1, A kilidini birakti
+[  1595.130 ms] KILIT  C2, A kilidini aldi
+[  1595.131 ms] TUKET  C2, A tamponundan 1000102 aldi (0/6)
+[  1595.133 ms] KILIT  C2, A kilidini birakti
+[  1615.760 ms] KILIT  C2, A kilidini aldi
+[  1615.764 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1615.786 ms] KILIT  P1, A kilidini bekliyor
+[  1615.792 ms] KILIT  P1, A kilidini aldi
+[  1615.796 ms] KILIT  P2, A kilidini bekliyor
+[  1615.808 ms] KILIT  C1, A kilidini bekliyor
+[  1615.816 ms] URET   P1, A tamponuna 1000103 ekledi (1/6)
+[  1615.819 ms] KILIT  P1, A kilidini birakti
+[  1615.826 ms] TUKET  C2, A tamponundan 1000103 aldi (0/6)
+[  1615.828 ms] KILIT  C2, A kilidini birakti
+[  1615.835 ms] KILIT  P2, A kilidini aldi
+[  1615.837 ms] URET   P2, A tamponuna 2000103 ekledi (1/6)
+[  1615.838 ms] KILIT  P2, A kilidini birakti
+[  1615.843 ms] KILIT  C1, A kilidini aldi
+[  1615.845 ms] TUKET  C1, A tamponundan 2000103 aldi (0/6)
+[  1615.846 ms] KILIT  C1, A kilidini birakti
+[  1625.802 ms] KILIT  C1, A kilidini bekliyor
+[  1625.807 ms] KILIT  P2, A kilidini bekliyor
+[  1625.811 ms] KILIT  C2, A kilidini aldi
+[  1625.818 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1625.828 ms] KILIT  P1, A kilidini bekliyor
+[  1625.841 ms] KILIT  C1, A kilidini aldi
+[  1625.848 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1625.862 ms] KILIT  P2, A kilidini aldi
+[  1625.869 ms] URET   P2, A tamponuna 2000104 ekledi (1/6)
+[  1625.871 ms] KILIT  P2, A kilidini birakti
+[  1625.875 ms] TUKET  C2, A tamponundan 2000104 aldi (0/6)
+[  1625.881 ms] KILIT  C2, A kilidini birakti
+[  1625.892 ms] KILIT  P1, A kilidini aldi
+[  1625.897 ms] URET   P1, A tamponuna 1000104 ekledi (1/6)
+[  1625.900 ms] KILIT  P1, A kilidini birakti
+[  1625.908 ms] TUKET  C1, A tamponundan 1000104 aldi (0/6)
+[  1625.912 ms] KILIT  C1, A kilidini birakti
+[  1647.743 ms] KILIT  P1, A kilidini aldi
+[  1647.755 ms] URET   P1, A tamponuna 1000105 ekledi (1/6)
+[  1647.762 ms] KILIT  P1, A kilidini birakti
+[  1647.778 ms] KILIT  P2, A kilidini bekliyor
+[  1647.785 ms] KILIT  P2, A kilidini aldi
+[  1647.789 ms] URET   P2, A tamponuna 2000105 ekledi (2/6)
+[  1647.792 ms] KILIT  P2, A kilidini birakti
+[  1647.799 ms] KILIT  C1, A kilidini bekliyor
+[  1647.803 ms] KILIT  C1, A kilidini aldi
+[  1647.804 ms] TUKET  C1, A tamponundan 1000105 aldi (1/6)
+[  1647.807 ms] KILIT  C1, A kilidini birakti
+[  1647.810 ms] KILIT  C2, A kilidini bekliyor
+[  1647.814 ms] KILIT  C2, A kilidini aldi
+[  1647.816 ms] TUKET  C2, A tamponundan 2000105 aldi (0/6)
+[  1647.817 ms] KILIT  C2, A kilidini birakti
+[  1658.446 ms] KILIT  C1, A kilidini aldi
+[  1658.467 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1658.472 ms] KILIT  C2, A kilidini bekliyor
+[  1658.477 ms] KILIT  C2, A kilidini aldi
+[  1658.479 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1658.490 ms] KILIT  P2, A kilidini bekliyor
+[  1658.498 ms] KILIT  P2, A kilidini aldi
+[  1658.503 ms] KILIT  P1, A kilidini bekliyor
+[  1658.511 ms] URET   P2, A tamponuna 2000106 ekledi (1/6)
+[  1658.513 ms] KILIT  P2, A kilidini birakti
+[  1658.548 ms] TUKET  C1, A tamponundan 2000106 aldi (0/6)
+[  1658.551 ms] KILIT  C1, A kilidini birakti
+[  1658.559 ms] KILIT  P1, A kilidini aldi
+[  1658.562 ms] URET   P1, A tamponuna 1000106 ekledi (1/6)
+[  1658.564 ms] KILIT  P1, A kilidini birakti
+[  1658.568 ms] TUKET  C2, A tamponundan 1000106 aldi (0/6)
+[  1658.572 ms] KILIT  C2, A kilidini birakti
+[  1679.931 ms] KILIT  P2, A kilidini aldi
+[  1679.936 ms] KILIT  C2, A kilidini bekliyor
+[  1679.963 ms] URET   P2, A tamponuna 2000107 ekledi (1/6)
+[  1679.968 ms] KILIT  P2, A kilidini birakti
+[  1679.973 ms] KILIT  C1, A kilidini bekliyor
+[  1679.977 ms] KILIT  C2, A kilidini aldi
+[  1679.983 ms] TUKET  C2, A tamponundan 2000107 aldi (0/6)
+[  1679.985 ms] KILIT  C2, A kilidini birakti
+[  1679.993 ms] KILIT  P1, A kilidini bekliyor
+[  1679.999 ms] KILIT  C1, A kilidini aldi
+[  1680.001 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1680.011 ms] KILIT  P1, A kilidini aldi
+[  1680.019 ms] URET   P1, A tamponuna 1000107 ekledi (1/6)
+[  1680.021 ms] KILIT  P1, A kilidini birakti
+[  1680.028 ms] TUKET  C1, A tamponundan 1000107 aldi (0/6)
+[  1680.030 ms] KILIT  C1, A kilidini birakti
+[  1690.026 ms] KILIT  C2, A kilidini aldi
+[  1690.031 ms] KILIT  C1, A kilidini bekliyor
+[  1690.040 ms] KILIT  P2, A kilidini bekliyor
+[  1690.047 ms] KILIT  P1, A kilidini bekliyor
+[  1690.072 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1690.084 ms] KILIT  C1, A kilidini aldi
+[  1690.086 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1690.093 ms] KILIT  P2, A kilidini aldi
+[  1690.098 ms] URET   P2, A tamponuna 2000108 ekledi (1/6)
+[  1690.100 ms] KILIT  P2, A kilidini birakti
+[  1690.107 ms] TUKET  C2, A tamponundan 2000108 aldi (0/6)
+[  1690.109 ms] KILIT  C2, A kilidini birakti
+[  1690.114 ms] KILIT  P1, A kilidini aldi
+[  1690.117 ms] URET   P1, A tamponuna 1000108 ekledi (1/6)
+[  1690.119 ms] KILIT  P1, A kilidini birakti
+[  1690.122 ms] TUKET  C1, A tamponundan 1000108 aldi (0/6)
+[  1690.125 ms] KILIT  C1, A kilidini birakti
+[  1710.513 ms] KILIT  C1, A kilidini aldi
+[  1710.520 ms] KILIT  C2, A kilidini bekliyor
+[  1710.528 ms] KILIT  P2, A kilidini bekliyor
+[  1710.549 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1710.561 ms] KILIT  C2, A kilidini aldi
+[  1710.565 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1710.572 ms] KILIT  P1, A kilidini bekliyor
+[  1710.575 ms] KILIT  P1, A kilidini aldi
+[  1710.580 ms] URET   P1, A tamponuna 1000109 ekledi (1/6)
+[  1710.582 ms] KILIT  P1, A kilidini birakti
+[  1710.589 ms] KILIT  P2, A kilidini aldi
+[  1710.593 ms] URET   P2, A tamponuna 2000109 ekledi (2/6)
+[  1710.596 ms] KILIT  P2, A kilidini birakti
+[  1710.601 ms] TUKET  C1, A tamponundan 1000109 aldi (1/6)
+[  1710.604 ms] KILIT  C1, A kilidini birakti
+[  1710.610 ms] TUKET  C2, A tamponundan 2000109 aldi (0/6)
+[  1710.612 ms] KILIT  C2, A kilidini birakti
+[  1720.523 ms] KILIT  C1, A kilidini aldi
+[  1720.531 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1720.552 ms] KILIT  C2, A kilidini bekliyor
+[  1720.561 ms] KILIT  P1, A kilidini bekliyor
+[  1720.568 ms] KILIT  P2, A kilidini aldi
+[  1720.575 ms] URET   P2, A tamponuna 2000110 ekledi (1/6)
+[  1720.578 ms] KILIT  P2, A kilidini birakti
+[  1720.585 ms] KILIT  C2, A kilidini aldi
+[  1720.586 ms] TUKET  C2, A tamponundan 2000110 aldi (0/6)
+[  1720.588 ms] KILIT  C2, A kilidini birakti
+[  1720.592 ms] KILIT  P1, A kilidini aldi
+[  1720.594 ms] URET   P1, A tamponuna 1000110 ekledi (1/6)
+[  1720.595 ms] KILIT  P1, A kilidini birakti
+[  1720.600 ms] TUKET  C1, A tamponundan 1000110 aldi (0/6)
+[  1720.601 ms] KILIT  C1, A kilidini birakti
+[  1741.538 ms] KILIT  C2, A kilidini aldi
+[  1741.560 ms] KILIT  P1, A kilidini bekliyor
+[  1741.571 ms] KILIT  C1, A kilidini bekliyor
+[  1741.575 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1741.582 ms] KILIT  P2, A kilidini aldi
+[  1741.589 ms] URET   P2, A tamponuna 2000111 ekledi (1/6)
+[  1741.592 ms] KILIT  P2, A kilidini birakti
+[  1741.599 ms] KILIT  C1, A kilidini aldi
+[  1741.602 ms] TUKET  C1, A tamponundan 2000111 aldi (0/6)
+[  1741.639 ms] KILIT  C1, A kilidini birakti
+[  1741.646 ms] KILIT  P1, A kilidini aldi
+[  1741.647 ms] URET   P1, A tamponuna 1000111 ekledi (1/6)
+[  1741.649 ms] KILIT  P1, A kilidini birakti
+[  1741.655 ms] TUKET  C2, A tamponundan 1000111 aldi (0/6)
+[  1741.656 ms] KILIT  C2, A kilidini birakti
+[  1751.527 ms] KILIT  C2, A kilidini aldi
+[  1751.530 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1751.550 ms] KILIT  P1, A kilidini aldi
+[  1751.571 ms] KILIT  P2, A kilidini bekliyor
+[  1751.578 ms] URET   P1, A tamponuna 1000112 ekledi (1/6)
+[  1751.581 ms] KILIT  P1, A kilidini birakti
+[  1751.587 ms] KILIT  C1, A kilidini bekliyor
+[  1751.592 ms] TUKET  C2, A tamponundan 1000112 aldi (0/6)
+[  1751.594 ms] KILIT  C2, A kilidini birakti
+[  1751.602 ms] KILIT  P2, A kilidini aldi
+[  1751.605 ms] URET   P2, A tamponuna 2000112 ekledi (1/6)
+[  1751.607 ms] KILIT  P2, A kilidini birakti
+[  1751.614 ms] KILIT  C1, A kilidini aldi
+[  1751.616 ms] TUKET  C1, A tamponundan 2000112 aldi (0/6)
+[  1751.617 ms] KILIT  C1, A kilidini birakti
+[  1772.533 ms] KILIT  C2, A kilidini aldi
+[  1772.539 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1772.568 ms] KILIT  C1, A kilidini aldi
+[  1772.587 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1772.594 ms] KILIT  P2, A kilidini bekliyor
+[  1772.600 ms] KILIT  P2, A kilidini aldi
+[  1772.603 ms] KILIT  P1, A kilidini bekliyor
+[  1772.611 ms] URET   P2, A tamponuna 2000113 ekledi (1/6)
+[  1772.614 ms] KILIT  P2, A kilidini birakti
+[  1772.621 ms] TUKET  C2, A tamponundan 2000113 aldi (0/6)
+[  1772.623 ms] KILIT  C2, A kilidini birakti
+[  1772.629 ms] KILIT  P1, A kilidini aldi
+[  1772.631 ms] URET   P1, A tamponuna 1000113 ekledi (1/6)
+[  1772.633 ms] KILIT  P1, A kilidini birakti
+[  1772.645 ms] TUKET  C1, A tamponundan 1000113 aldi (0/6)
+[  1772.649 ms] KILIT  C1, A kilidini birakti
+[  1783.527 ms] KILIT  C2, A kilidini aldi
+[  1783.529 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1783.539 ms] KILIT  P1, A kilidini bekliyor
+[  1783.571 ms] KILIT  C1, A kilidini aldi
+[  1783.578 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1783.581 ms] KILIT  P2, A kilidini bekliyor
+[  1783.584 ms] KILIT  P2, A kilidini aldi
+[  1783.587 ms] URET   P2, A tamponuna 2000114 ekledi (1/6)
+[  1783.589 ms] KILIT  P2, A kilidini birakti
+[  1783.594 ms] KILIT  P1, A kilidini aldi
+[  1783.596 ms] URET   P1, A tamponuna 1000114 ekledi (2/6)
+[  1783.598 ms] KILIT  P1, A kilidini birakti
+[  1783.606 ms] TUKET  C2, A tamponundan 2000114 aldi (1/6)
+[  1783.609 ms] KILIT  C2, A kilidini birakti
+[  1783.616 ms] TUKET  C1, A tamponundan 1000114 aldi (0/6)
+[  1783.618 ms] KILIT  C1, A kilidini birakti
+[  1805.538 ms] KILIT  P1, A kilidini aldi
+[  1805.544 ms] URET   P1, A tamponuna 1000115 ekledi (1/6)
+[  1805.547 ms] KILIT  P1, A kilidini birakti
+[  1805.561 ms] KILIT  C1, A kilidini aldi
+[  1805.577 ms] KILIT  C2, A kilidini bekliyor
+[  1805.581 ms] KILIT  P2, A kilidini bekliyor
+[  1805.586 ms] TUKET  C1, A tamponundan 1000115 aldi (0/6)
+[  1805.587 ms] KILIT  C1, A kilidini birakti
+[  1805.593 ms] KILIT  C2, A kilidini aldi
+[  1805.595 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1805.600 ms] KILIT  P2, A kilidini aldi
+[  1805.604 ms] URET   P2, A tamponuna 2000115 ekledi (1/6)
+[  1805.605 ms] KILIT  P2, A kilidini birakti
+[  1805.610 ms] TUKET  C2, A tamponundan 2000115 aldi (0/6)
+[  1805.612 ms] KILIT  C2, A kilidini birakti
+[  1815.538 ms] KILIT  P1, A kilidini aldi
+[  1815.543 ms] URET   P1, A tamponuna 1000116 ekledi (1/6)
+[  1815.555 ms] KILIT  P1, A kilidini birakti
+[  1815.566 ms] KILIT  C2, A kilidini bekliyor
+[  1815.570 ms] KILIT  C2, A kilidini aldi
+[  1815.574 ms] KILIT  C1, A kilidini bekliyor
+[  1815.576 ms] TUKET  C2, A tamponundan 1000116 aldi (0/6)
+[  1815.579 ms] KILIT  C2, A kilidini birakti
+[  1815.581 ms] KILIT  P2, A kilidini bekliyor
+[  1815.586 ms] KILIT  P2, A kilidini aldi
+[  1815.589 ms] URET   P2, A tamponuna 2000116 ekledi (1/6)
+[  1815.591 ms] KILIT  P2, A kilidini birakti
+[  1815.598 ms] KILIT  C1, A kilidini aldi
+[  1815.599 ms] TUKET  C1, A tamponundan 2000116 aldi (0/6)
+[  1815.625 ms] KILIT  C1, A kilidini birakti
+[  1836.527 ms] KILIT  P2, A kilidini aldi
+[  1836.534 ms] KILIT  C2, A kilidini bekliyor
+[  1836.559 ms] KILIT  P1, A kilidini bekliyor
+[  1836.566 ms] URET   P2, A tamponuna 2000117 ekledi (1/6)
+[  1836.571 ms] KILIT  P2, A kilidini birakti
+[  1836.574 ms] KILIT  C1, A kilidini bekliyor
+[  1836.583 ms] KILIT  C2, A kilidini aldi
+[  1836.585 ms] TUKET  C2, A tamponundan 2000117 aldi (0/6)
+[  1836.587 ms] KILIT  C2, A kilidini birakti
+[  1836.593 ms] KILIT  P1, A kilidini aldi
+[  1836.595 ms] URET   P1, A tamponuna 1000117 ekledi (1/6)
+[  1836.597 ms] KILIT  P1, A kilidini birakti
+[  1836.606 ms] KILIT  C1, A kilidini aldi
+[  1836.608 ms] TUKET  C1, A tamponundan 1000117 aldi (0/6)
+[  1836.610 ms] KILIT  C1, A kilidini birakti
+[  1847.513 ms] KILIT  P1, A kilidini aldi
+[  1847.516 ms] URET   P1, A tamponuna 1000118 ekledi (1/6)
+[  1847.518 ms] KILIT  P1, A kilidini birakti
+[  1847.545 ms] KILIT  C2, A kilidini bekliyor
+[  1847.548 ms] KILIT  C2, A kilidini aldi
+[  1847.551 ms] TUKET  C2, A tamponundan 1000118 aldi (0/6)
+[  1847.553 ms] KILIT  C2, A kilidini birakti
+[  1847.560 ms] KILIT  C1, A kilidini aldi
+[  1847.569 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1847.578 ms] KILIT  P2, A kilidini bekliyor
+[  1847.580 ms] KILIT  P2, A kilidini aldi
+[  1847.584 ms] URET   P2, A tamponuna 2000118 ekledi (1/6)
+[  1847.586 ms] KILIT  P2, A kilidini birakti
+[  1847.588 ms] TUKET  C1, A tamponundan 2000118 aldi (0/6)
+[  1847.591 ms] KILIT  C1, A kilidini birakti
+[  1868.135 ms] KILIT  C2, A kilidini aldi
+[  1868.140 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1868.164 ms] KILIT  C1, A kilidini aldi
+[  1868.168 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1868.171 ms] KILIT  P1, A kilidini bekliyor
+[  1868.180 ms] KILIT  P2, A kilidini bekliyor
+[  1868.183 ms] KILIT  P2, A kilidini aldi
+[  1868.190 ms] URET   P2, A tamponuna 2000119 ekledi (1/6)
+[  1868.192 ms] KILIT  P2, A kilidini birakti
+[  1868.200 ms] KILIT  P1, A kilidini aldi
+[  1868.206 ms] URET   P1, A tamponuna 1000119 ekledi (2/6)
+[  1868.207 ms] KILIT  P1, A kilidini birakti
+[  1868.211 ms] TUKET  C1, A tamponundan 2000119 aldi (1/6)
+[  1868.213 ms] KILIT  C1, A kilidini birakti
+[  1868.220 ms] TUKET  C2, A tamponundan 1000119 aldi (0/6)
+[  1868.224 ms] KILIT  C2, A kilidini birakti
+[  1878.122 ms] KILIT  C2, A kilidini bekliyor
+[  1878.128 ms] KILIT  P1, A kilidini aldi
+[  1878.133 ms] URET   P1, A tamponuna 1000120 ekledi (1/6)
+[  1878.135 ms] KILIT  P1, A kilidini birakti
+[  1878.150 ms] KILIT  C2, A kilidini aldi
+[  1878.153 ms] TUKET  C2, A tamponundan 1000120 aldi (0/6)
+[  1878.160 ms] KILIT  C2, A kilidini birakti
+[  1878.162 ms] KILIT  C1, A kilidini bekliyor
+[  1878.168 ms] KILIT  C1, A kilidini aldi
+[  1878.169 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1878.178 ms] KILIT  P2, A kilidini bekliyor
+[  1878.180 ms] KILIT  P2, A kilidini aldi
+[  1878.182 ms] URET   P2, A tamponuna 2000120 ekledi (1/6)
+[  1878.184 ms] KILIT  P2, A kilidini birakti
+[  1878.195 ms] TUKET  C1, A tamponundan 2000120 aldi (0/6)
+[  1878.199 ms] KILIT  C1, A kilidini birakti
+[  1900.099 ms] KILIT  C2, A kilidini aldi
+[  1900.103 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1900.136 ms] KILIT  P1, A kilidini bekliyor
+[  1900.141 ms] KILIT  P2, A kilidini aldi
+[  1900.153 ms] KILIT  C1, A kilidini bekliyor
+[  1900.164 ms] URET   P2, A tamponuna 2000121 ekledi (1/6)
+[  1900.168 ms] KILIT  P2, A kilidini birakti
+[  1900.174 ms] KILIT  P1, A kilidini aldi
+[  1900.176 ms] URET   P1, A tamponuna 1000121 ekledi (2/6)
+[  1900.177 ms] KILIT  P1, A kilidini birakti
+[  1900.182 ms] TUKET  C2, A tamponundan 2000121 aldi (1/6)
+[  1900.183 ms] KILIT  C2, A kilidini birakti
+[  1900.188 ms] KILIT  C1, A kilidini aldi
+[  1900.189 ms] TUKET  C1, A tamponundan 1000121 aldi (0/6)
+[  1900.191 ms] KILIT  C1, A kilidini birakti
+[  1911.119 ms] KILIT  C2, A kilidini aldi
+[  1911.142 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1911.160 ms] KILIT  P1, A kilidini aldi
+[  1911.165 ms] URET   P1, A tamponuna 1000122 ekledi (1/6)
+[  1911.194 ms] KILIT  P1, A kilidini birakti
+[  1911.201 ms] TUKET  C2, A tamponundan 1000122 aldi (0/6)
+[  1911.202 ms] KILIT  C2, A kilidini birakti
+[  1911.204 ms] KILIT  C1, A kilidini bekliyor
+[  1911.214 ms] KILIT  C1, A kilidini aldi
+[  1911.216 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1911.220 ms] KILIT  P2, A kilidini bekliyor
+[  1911.224 ms] KILIT  P2, A kilidini aldi
+[  1911.237 ms] URET   P2, A tamponuna 2000122 ekledi (1/6)
+[  1911.240 ms] KILIT  P2, A kilidini birakti
+[  1911.247 ms] TUKET  C1, A tamponundan 2000122 aldi (0/6)
+[  1911.250 ms] KILIT  C1, A kilidini birakti
+[  1922.112 ms] KILIT  C2, A kilidini aldi
+[  1922.119 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1922.167 ms] KILIT  P1, A kilidini aldi
+[  1922.175 ms] URET   P1, A tamponuna 1000123 ekledi (1/6)
+[  1922.178 ms] KILIT  C1, A kilidini bekliyor
+[  1922.185 ms] KILIT  P1, A kilidini birakti
+[  1922.188 ms] KILIT  P2, A kilidini bekliyor
+[  1922.193 ms] TUKET  C2, A tamponundan 1000123 aldi (0/6)
+[  1922.196 ms] KILIT  C2, A kilidini birakti
+[  1922.202 ms] KILIT  P2, A kilidini aldi
+[  1922.205 ms] URET   P2, A tamponuna 2000123 ekledi (1/6)
+[  1922.207 ms] KILIT  P2, A kilidini birakti
+[  1922.213 ms] KILIT  C1, A kilidini aldi
+[  1922.214 ms] TUKET  C1, A tamponundan 2000123 aldi (0/6)
+[  1922.216 ms] KILIT  C1, A kilidini birakti
+[  1943.356 ms] KILIT  P1, A kilidini aldi
+[  1943.363 ms] URET   P1, A tamponuna 1000124 ekledi (1/6)
+[  1943.365 ms] KILIT  P1, A kilidini birakti
+[  1943.370 ms] KILIT  C2, A kilidini bekliyor
+[  1943.375 ms] KILIT  C1, A kilidini aldi
+[  1943.411 ms] TUKET  C1, A tamponundan 1000124 aldi (0/6)
+[  1943.414 ms] KILIT  C1, A kilidini birakti
+[  1943.417 ms] KILIT  P2, A kilidini bekliyor
+[  1943.422 ms] KILIT  C2, A kilidini aldi
+[  1943.424 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1943.434 ms] KILIT  P2, A kilidini aldi
+[  1943.439 ms] URET   P2, A tamponuna 2000124 ekledi (1/6)
+[  1943.442 ms] KILIT  P2, A kilidini birakti
+[  1943.447 ms] TUKET  C2, A tamponundan 2000124 aldi (0/6)
+[  1943.449 ms] KILIT  C2, A kilidini birakti
+[  1953.992 ms] KILIT  P1, A kilidini aldi
+[  1953.998 ms] URET   P1, A tamponuna 1000125 ekledi (1/6)
+[  1954.000 ms] KILIT  P1, A kilidini birakti
+[  1954.030 ms] KILIT  C2, A kilidini aldi
+[  1954.035 ms] TUKET  C2, A tamponundan 1000125 aldi (0/6)
+[  1954.038 ms] KILIT  C2, A kilidini birakti
+[  1954.040 ms] KILIT  C1, A kilidini bekliyor
+[  1954.043 ms] KILIT  C1, A kilidini aldi
+[  1954.045 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1954.060 ms] KILIT  P2, A kilidini aldi
+[  1954.065 ms] URET   P2, A tamponuna 2000125 ekledi (1/6)
+[  1954.068 ms] KILIT  P2, A kilidini birakti
+[  1954.081 ms] TUKET  C1, A tamponundan 2000125 aldi (0/6)
+[  1954.085 ms] KILIT  C1, A kilidini birakti
+[  1975.526 ms] KILIT  P1, A kilidini aldi
+[  1975.530 ms] URET   P1, A tamponuna 1000126 ekledi (1/6)
+[  1975.533 ms] KILIT  P1, A kilidini birakti
+[  1975.544 ms] KILIT  P2, A kilidini aldi
+[  1975.562 ms] URET   P2, A tamponuna 2000126 ekledi (2/6)
+[  1975.573 ms] KILIT  P2, A kilidini birakti
+[  1975.578 ms] KILIT  C1, A kilidini aldi
+[  1975.583 ms] TUKET  C1, A tamponundan 1000126 aldi (1/6)
+[  1975.587 ms] KILIT  C1, A kilidini birakti
+[  1975.592 ms] KILIT  C2, A kilidini bekliyor
+[  1975.595 ms] KILIT  C2, A kilidini aldi
+[  1975.598 ms] TUKET  C2, A tamponundan 2000126 aldi (0/6)
+[  1975.600 ms] KILIT  C2, A kilidini birakti
+[  1985.978 ms] KILIT  C1, A kilidini aldi
+[  1985.982 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  1986.020 ms] KILIT  C2, A kilidini aldi
+[  1986.024 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  1986.030 ms] KILIT  P2, A kilidini bekliyor
+[  1986.039 ms] KILIT  P1, A kilidini aldi
+[  1986.044 ms] URET   P1, A tamponuna 1000127 ekledi (1/6)
+[  1986.045 ms] KILIT  P1, A kilidini birakti
+[  1986.048 ms] TUKET  C1, A tamponundan 1000127 aldi (0/6)
+[  1986.050 ms] KILIT  C1, A kilidini birakti
+[  1986.057 ms] KILIT  P2, A kilidini aldi
+[  1986.059 ms] URET   P2, A tamponuna 2000127 ekledi (1/6)
+[  1986.084 ms] KILIT  P2, A kilidini birakti
+[  1986.091 ms] TUKET  C2, A tamponundan 2000127 aldi (0/6)
+[  1986.093 ms] KILIT  C2, A kilidini birakti
+[  2006.307 ms] KILIT  P1, A kilidini aldi
+[  2006.312 ms] KILIT  C2, A kilidini bekliyor
+[  2006.335 ms] URET   P1, A tamponuna 1000128 ekledi (1/6)
+[  2006.338 ms] KILIT  P1, A kilidini birakti
+[  2006.343 ms] KILIT  C1, A kilidini bekliyor
+[  2006.370 ms] KILIT  C2, A kilidini aldi
+[  2006.376 ms] TUKET  C2, A tamponundan 1000128 aldi (0/6)
+[  2006.382 ms] KILIT  C2, A kilidini birakti
+[  2006.385 ms] KILIT  P2, A kilidini bekliyor
+[  2006.387 ms] KILIT  P2, A kilidini aldi
+[  2006.389 ms] URET   P2, A tamponuna 2000128 ekledi (1/6)
+[  2006.391 ms] KILIT  P2, A kilidini birakti
+[  2006.397 ms] KILIT  C1, A kilidini aldi
+[  2006.399 ms] TUKET  C1, A tamponundan 2000128 aldi (0/6)
+[  2006.400 ms] KILIT  C1, A kilidini birakti
+[  2017.315 ms] KILIT  C2, A kilidini aldi
+[  2017.319 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2017.325 ms] KILIT  P1, A kilidini bekliyor
+[  2017.331 ms] KILIT  C1, A kilidini bekliyor
+[  2017.336 ms] KILIT  C1, A kilidini aldi
+[  2017.341 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2017.348 ms] KILIT  P2, A kilidini bekliyor
+[  2017.351 ms] KILIT  P1, A kilidini aldi
+[  2017.356 ms] URET   P1, A tamponuna 1000129 ekledi (1/6)
+[  2017.358 ms] KILIT  P1, A kilidini birakti
+[  2017.365 ms] KILIT  P2, A kilidini aldi
+[  2017.372 ms] URET   P2, A tamponuna 2000129 ekledi (2/6)
+[  2017.373 ms] KILIT  P2, A kilidini birakti
+[  2017.386 ms] TUKET  C1, A tamponundan 1000129 aldi (1/6)
+[  2017.390 ms] KILIT  C1, A kilidini birakti
+[  2017.397 ms] TUKET  C2, A tamponundan 2000129 aldi (0/6)
+[  2017.400 ms] KILIT  C2, A kilidini birakti
+[  2038.798 ms] KILIT  P2, A kilidini aldi
+[  2038.803 ms] URET   P2, A tamponuna 2000130 ekledi (1/6)
+[  2038.806 ms] KILIT  P1, A kilidini bekliyor
+[  2038.815 ms] KILIT  P2, A kilidini birakti
+[  2038.820 ms] KILIT  C1, A kilidini bekliyor
+[  2038.851 ms] KILIT  C2, A kilidini aldi
+[  2038.856 ms] TUKET  C2, A tamponundan 2000130 aldi (0/6)
+[  2038.858 ms] KILIT  C2, A kilidini birakti
+[  2038.863 ms] KILIT  C1, A kilidini aldi
+[  2038.867 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2038.876 ms] KILIT  P1, A kilidini aldi
+[  2038.881 ms] URET   P1, A tamponuna 1000130 ekledi (1/6)
+[  2038.883 ms] KILIT  P1, A kilidini birakti
+[  2038.886 ms] TUKET  C1, A tamponundan 1000130 aldi (0/6)
+[  2038.888 ms] KILIT  C1, A kilidini birakti
+[  2049.815 ms] KILIT  P2, A kilidini bekliyor
+[  2049.826 ms] KILIT  P1, A kilidini bekliyor
+[  2049.844 ms] KILIT  C1, A kilidini aldi
+[  2049.850 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2049.853 ms] KILIT  C2, A kilidini bekliyor
+[  2049.857 ms] KILIT  C2, A kilidini aldi
+[  2049.859 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2049.867 ms] KILIT  P1, A kilidini aldi
+[  2049.873 ms] URET   P1, A tamponuna 1000131 ekledi (1/6)
+[  2049.875 ms] KILIT  P1, A kilidini birakti
+[  2049.877 ms] TUKET  C1, A tamponundan 1000131 aldi (0/6)
+[  2049.879 ms] KILIT  C1, A kilidini birakti
+[  2049.884 ms] KILIT  P2, A kilidini aldi
+[  2049.888 ms] URET   P2, A tamponuna 2000131 ekledi (1/6)
+[  2049.889 ms] KILIT  P2, A kilidini birakti
+[  2049.893 ms] TUKET  C2, A tamponundan 2000131 aldi (0/6)
+[  2049.896 ms] KILIT  C2, A kilidini birakti
+[  2070.784 ms] KILIT  C2, A kilidini aldi
+[  2070.790 ms] KILIT  P2, A kilidini bekliyor
+[  2070.794 ms] KILIT  P1, A kilidini bekliyor
+[  2070.803 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2070.824 ms] KILIT  C1, A kilidini bekliyor
+[  2070.828 ms] KILIT  C1, A kilidini aldi
+[  2070.830 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2070.839 ms] KILIT  P1, A kilidini aldi
+[  2070.846 ms] URET   P1, A tamponuna 1000132 ekledi (1/6)
+[  2070.848 ms] KILIT  P1, A kilidini birakti
+[  2070.853 ms] TUKET  C2, A tamponundan 1000132 aldi (0/6)
+[  2070.856 ms] KILIT  C2, A kilidini birakti
+[  2070.863 ms] KILIT  P2, A kilidini aldi
+[  2070.867 ms] URET   P2, A tamponuna 2000132 ekledi (1/6)
+[  2070.897 ms] KILIT  P2, A kilidini birakti
+[  2070.902 ms] TUKET  C1, A tamponundan 2000132 aldi (0/6)
+[  2070.904 ms] KILIT  C1, A kilidini birakti
+[  2080.788 ms] KILIT  C2, A kilidini aldi
+[  2080.794 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2080.821 ms] KILIT  P1, A kilidini aldi
+[  2080.825 ms] URET   P1, A tamponuna 1000133 ekledi (1/6)
+[  2080.830 ms] KILIT  P1, A kilidini birakti
+[  2080.833 ms] KILIT  C1, A kilidini bekliyor
+[  2080.836 ms] TUKET  C2, A tamponundan 1000133 aldi (0/6)
+[  2080.841 ms] KILIT  C2, A kilidini birakti
+[  2080.847 ms] KILIT  C1, A kilidini aldi
+[  2080.850 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2080.854 ms] KILIT  P2, A kilidini bekliyor
+[  2080.856 ms] KILIT  P2, A kilidini aldi
+[  2080.859 ms] URET   P2, A tamponuna 2000133 ekledi (1/6)
+[  2080.861 ms] KILIT  P2, A kilidini birakti
+[  2080.866 ms] TUKET  C1, A tamponundan 2000133 aldi (0/6)
+[  2080.868 ms] KILIT  C1, A kilidini birakti
+[  2101.835 ms] KILIT  P1, A kilidini aldi
+[  2101.841 ms] URET   P1, A tamponuna 1000134 ekledi (1/6)
+[  2101.843 ms] KILIT  C2, A kilidini bekliyor
+[  2101.851 ms] KILIT  P1, A kilidini birakti
+[  2101.866 ms] KILIT  C2, A kilidini aldi
+[  2101.875 ms] TUKET  C2, A tamponundan 1000134 aldi (0/6)
+[  2101.886 ms] KILIT  C2, A kilidini birakti
+[  2101.889 ms] KILIT  P2, A kilidini bekliyor
+[  2101.907 ms] KILIT  P2, A kilidini aldi
+[  2101.909 ms] URET   P2, A tamponuna 2000134 ekledi (1/6)
+[  2101.910 ms] KILIT  P2, A kilidini birakti
+[  2101.916 ms] KILIT  C1, A kilidini bekliyor
+[  2101.918 ms] KILIT  C1, A kilidini aldi
+[  2101.919 ms] TUKET  C1, A tamponundan 2000134 aldi (0/6)
+[  2101.920 ms] KILIT  C1, A kilidini birakti
+[  2111.862 ms] KILIT  P1, A kilidini aldi
+[  2111.866 ms] URET   P1, A tamponuna 1000135 ekledi (1/6)
+[  2111.873 ms] KILIT  P1, A kilidini birakti
+[  2111.880 ms] KILIT  C2, A kilidini bekliyor
+[  2111.890 ms] KILIT  C1, A kilidini aldi
+[  2111.897 ms] TUKET  C1, A tamponundan 1000135 aldi (0/6)
+[  2111.903 ms] KILIT  C1, A kilidini birakti
+[  2111.905 ms] KILIT  P2, A kilidini bekliyor
+[  2111.908 ms] KILIT  P2, A kilidini aldi
+[  2111.910 ms] URET   P2, A tamponuna 2000135 ekledi (1/6)
+[  2111.911 ms] KILIT  P2, A kilidini birakti
+[  2111.918 ms] KILIT  C2, A kilidini aldi
+[  2111.921 ms] TUKET  C2, A tamponundan 2000135 aldi (0/6)
+[  2111.922 ms] KILIT  C2, A kilidini birakti
+[  2132.856 ms] KILIT  C2, A kilidini aldi
+[  2132.860 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2132.869 ms] KILIT  C1, A kilidini bekliyor
+[  2132.875 ms] KILIT  P2, A kilidini aldi
+[  2132.905 ms] URET   P2, A tamponuna 2000136 ekledi (1/6)
+[  2132.907 ms] KILIT  P2, A kilidini birakti
+[  2132.908 ms] KILIT  P1, A kilidini bekliyor
+[  2132.911 ms] KILIT  P1, A kilidini aldi
+[  2132.913 ms] URET   P1, A tamponuna 1000136 ekledi (2/6)
+[  2132.914 ms] KILIT  P1, A kilidini birakti
+[  2132.920 ms] TUKET  C2, A tamponundan 2000136 aldi (1/6)
+[  2132.922 ms] KILIT  C2, A kilidini birakti
+[  2132.927 ms] KILIT  C1, A kilidini aldi
+[  2132.928 ms] TUKET  C1, A tamponundan 1000136 aldi (0/6)
+[  2132.930 ms] KILIT  C1, A kilidini birakti
+[  2142.842 ms] KILIT  C2, A kilidini aldi
+[  2142.845 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2142.858 ms] KILIT  P2, A kilidini aldi
+[  2142.883 ms] URET   P2, A tamponuna 2000137 ekledi (1/6)
+[  2142.887 ms] KILIT  P2, A kilidini birakti
+[  2142.891 ms] KILIT  P1, A kilidini bekliyor
+[  2142.896 ms] TUKET  C2, A tamponundan 2000137 aldi (0/6)
+[  2142.899 ms] KILIT  C2, A kilidini birakti
+[  2142.901 ms] KILIT  C1, A kilidini bekliyor
+[  2142.905 ms] KILIT  C1, A kilidini aldi
+[  2142.907 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2142.914 ms] KILIT  P1, A kilidini aldi
+[  2142.917 ms] URET   P1, A tamponuna 1000137 ekledi (1/6)
+[  2142.918 ms] KILIT  P1, A kilidini birakti
+[  2142.921 ms] TUKET  C1, A tamponundan 1000137 aldi (0/6)
+[  2142.924 ms] KILIT  C1, A kilidini birakti
+[  2163.948 ms] KILIT  C2, A kilidini aldi
+[  2163.953 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2163.959 ms] KILIT  C1, A kilidini bekliyor
+[  2164.024 ms] KILIT  P1, A kilidini aldi
+[  2164.031 ms] KILIT  P2, A kilidini bekliyor
+[  2164.036 ms] URET   P1, A tamponuna 1000138 ekledi (1/6)
+[  2164.038 ms] KILIT  P1, A kilidini birakti
+[  2164.046 ms] KILIT  C1, A kilidini aldi
+[  2164.048 ms] TUKET  C1, A tamponundan 1000138 aldi (0/6)
+[  2164.049 ms] KILIT  C1, A kilidini birakti
+[  2164.061 ms] KILIT  P2, A kilidini aldi
+[  2164.065 ms] URET   P2, A tamponuna 2000138 ekledi (1/6)
+[  2164.066 ms] KILIT  P2, A kilidini birakti
+[  2164.072 ms] TUKET  C2, A tamponundan 2000138 aldi (0/6)
+[  2164.076 ms] KILIT  C2, A kilidini birakti
+[  2174.432 ms] KILIT  C2, A kilidini aldi
+[  2174.436 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2174.461 ms] KILIT  P2, A kilidini aldi
+[  2174.468 ms] KILIT  P1, A kilidini bekliyor
+[  2174.475 ms] URET   P2, A tamponuna 2000139 ekledi (1/6)
+[  2174.480 ms] KILIT  P2, A kilidini birakti
+[  2174.487 ms] KILIT  P1, A kilidini aldi
+[  2174.491 ms] URET   P1, A tamponuna 1000139 ekledi (2/6)
+[  2174.494 ms] KILIT  P1, A kilidini birakti
+[  2174.498 ms] KILIT  C1, A kilidini bekliyor
+[  2174.500 ms] TUKET  C2, A tamponundan 2000139 aldi (1/6)
+[  2174.502 ms] KILIT  C2, A kilidini birakti
+[  2174.510 ms] KILIT  C1, A kilidini aldi
+[  2174.515 ms] TUKET  C1, A tamponundan 1000139 aldi (0/6)
+[  2174.517 ms] KILIT  C1, A kilidini birakti
+[  2194.940 ms] KILIT  C2, A kilidini aldi
+[  2194.945 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2194.953 ms] KILIT  P2, A kilidini aldi
+[  2194.996 ms] KILIT  C1, A kilidini bekliyor
+[  2195.005 ms] KILIT  P1, A kilidini bekliyor
+[  2195.009 ms] URET   P2, A tamponuna 2000140 ekledi (1/6)
+[  2195.011 ms] KILIT  P2, A kilidini birakti
+[  2195.018 ms] TUKET  C2, A tamponundan 2000140 aldi (0/6)
+[  2195.022 ms] KILIT  C2, A kilidini birakti
+[  2195.030 ms] KILIT  C1, A kilidini aldi
+[  2195.032 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2195.037 ms] KILIT  P1, A kilidini aldi
+[  2195.041 ms] URET   P1, A tamponuna 1000140 ekledi (1/6)
+[  2195.042 ms] KILIT  P1, A kilidini birakti
+[  2195.045 ms] TUKET  C1, A tamponundan 1000140 aldi (0/6)
+[  2195.049 ms] KILIT  C1, A kilidini birakti
+[  2205.441 ms] KILIT  C2, A kilidini aldi
+[  2205.446 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2205.485 ms] KILIT  P1, A kilidini aldi
+[  2205.488 ms] KILIT  P2, A kilidini bekliyor
+[  2205.497 ms] KILIT  C1, A kilidini bekliyor
+[  2205.505 ms] URET   P1, A tamponuna 1000141 ekledi (1/6)
+[  2205.509 ms] KILIT  P1, A kilidini birakti
+[  2205.518 ms] TUKET  C2, A tamponundan 1000141 aldi (0/6)
+[  2205.520 ms] KILIT  C2, A kilidini birakti
+[  2205.524 ms] KILIT  P2, A kilidini aldi
+[  2205.526 ms] URET   P2, A tamponuna 2000141 ekledi (1/6)
+[  2205.527 ms] KILIT  P2, A kilidini birakti
+[  2205.533 ms] KILIT  C1, A kilidini aldi
+[  2205.535 ms] TUKET  C1, A tamponundan 2000141 aldi (0/6)
+[  2205.537 ms] KILIT  C1, A kilidini birakti
+[  2226.493 ms] KILIT  C1, A kilidini aldi
+[  2226.515 ms] KILIT  C2, A kilidini bekliyor
+[  2226.520 ms] KILIT  P1, A kilidini bekliyor
+[  2226.524 ms] KILIT  P2, A kilidini bekliyor
+[  2226.530 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2226.542 ms] KILIT  C2, A kilidini aldi
+[  2226.545 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2226.553 ms] KILIT  P1, A kilidini aldi
+[  2226.558 ms] URET   P1, A tamponuna 1000142 ekledi (1/6)
+[  2226.561 ms] KILIT  P1, A kilidini birakti
+[  2226.564 ms] TUKET  C1, A tamponundan 1000142 aldi (0/6)
+[  2226.567 ms] KILIT  C1, A kilidini birakti
+[  2226.580 ms] KILIT  P2, A kilidini aldi
+[  2226.591 ms] URET   P2, A tamponuna 2000142 ekledi (1/6)
+[  2226.593 ms] KILIT  P2, A kilidini birakti
+[  2226.602 ms] TUKET  C2, A tamponundan 2000142 aldi (0/6)
+[  2226.603 ms] KILIT  C2, A kilidini birakti
+[  2236.939 ms] KILIT  P2, A kilidini aldi
+[  2236.944 ms] KILIT  P1, A kilidini bekliyor
+[  2236.948 ms] KILIT  C2, A kilidini bekliyor
+[  2236.953 ms] KILIT  C1, A kilidini bekliyor
+[  2236.975 ms] URET   P2, A tamponuna 2000143 ekledi (1/6)
+[  2236.977 ms] KILIT  P2, A kilidini birakti
+[  2236.983 ms] KILIT  P1, A kilidini aldi
+[  2237.025 ms] URET   P1, A tamponuna 1000143 ekledi (2/6)
+[  2237.027 ms] KILIT  P1, A kilidini birakti
+[  2237.038 ms] KILIT  C2, A kilidini aldi
+[  2237.042 ms] TUKET  C2, A tamponundan 2000143 aldi (1/6)
+[  2237.044 ms] KILIT  C2, A kilidini birakti
+[  2237.053 ms] KILIT  C1, A kilidini aldi
+[  2237.056 ms] TUKET  C1, A tamponundan 1000143 aldi (0/6)
+[  2237.058 ms] KILIT  C1, A kilidini birakti
+[  2257.981 ms] KILIT  C1, A kilidini aldi
+[  2258.000 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2258.007 ms] KILIT  P2, A kilidini aldi
+[  2258.011 ms] KILIT  P1, A kilidini bekliyor
+[  2258.016 ms] KILIT  C2, A kilidini bekliyor
+[  2258.024 ms] URET   P2, A tamponuna 2000144 ekledi (1/6)
+[  2258.028 ms] KILIT  P2, A kilidini birakti
+[  2258.036 ms] KILIT  P1, A kilidini aldi
+[  2258.041 ms] URET   P1, A tamponuna 1000144 ekledi (2/6)
+[  2258.043 ms] KILIT  P1, A kilidini birakti
+[  2258.051 ms] KILIT  C2, A kilidini aldi
+[  2258.053 ms] TUKET  C2, A tamponundan 2000144 aldi (1/6)
+[  2258.055 ms] KILIT  C2, A kilidini birakti
+[  2258.064 ms] TUKET  C1, A tamponundan 1000144 aldi (0/6)
+[  2258.067 ms] KILIT  C1, A kilidini birakti
+[  2267.938 ms] KILIT  C2, A kilidini aldi
+[  2267.943 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2267.959 ms] KILIT  P2, A kilidini aldi
+[  2267.974 ms] KILIT  P1, A kilidini bekliyor
+[  2267.980 ms] KILIT  C1, A kilidini bekliyor
+[  2267.984 ms] URET   P2, A tamponuna 2000145 ekledi (1/6)
+[  2267.987 ms] KILIT  P2, A kilidini birakti
+[  2267.993 ms] TUKET  C2, A tamponundan 2000145 aldi (0/6)
+[  2267.995 ms] KILIT  C2, A kilidini birakti
+[  2267.999 ms] KILIT  P1, A kilidini aldi
+[  2268.000 ms] URET   P1, A tamponuna 1000145 ekledi (1/6)
+[  2268.002 ms] KILIT  P1, A kilidini birakti
+[  2268.008 ms] KILIT  C1, A kilidini aldi
+[  2268.010 ms] TUKET  C1, A tamponundan 1000145 aldi (0/6)
+[  2268.012 ms] KILIT  C1, A kilidini birakti
+[  2288.952 ms] KILIT  C2, A kilidini aldi
+[  2288.956 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2288.961 ms] KILIT  C1, A kilidini bekliyor
+[  2288.991 ms] KILIT  C1, A kilidini aldi
+[  2288.993 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2288.997 ms] KILIT  P2, A kilidini bekliyor
+[  2289.002 ms] KILIT  P2, A kilidini aldi
+[  2289.006 ms] KILIT  P1, A kilidini bekliyor
+[  2289.012 ms] URET   P2, A tamponuna 2000146 ekledi (1/6)
+[  2289.014 ms] KILIT  P2, A kilidini birakti
+[  2289.024 ms] TUKET  C2, A tamponundan 2000146 aldi (0/6)
+[  2289.027 ms] KILIT  C2, A kilidini birakti
+[  2289.034 ms] KILIT  P1, A kilidini aldi
+[  2289.039 ms] URET   P1, A tamponuna 1000146 ekledi (1/6)
+[  2289.041 ms] KILIT  P1, A kilidini birakti
+[  2289.046 ms] TUKET  C1, A tamponundan 1000146 aldi (0/6)
+[  2289.048 ms] KILIT  C1, A kilidini birakti
+[  2299.931 ms] KILIT  C2, A kilidini aldi
+[  2299.936 ms] KILIT  C1, A kilidini bekliyor
+[  2299.940 ms] KILIT  P2, A kilidini bekliyor
+[  2299.965 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2299.972 ms] KILIT  P1, A kilidini bekliyor
+[  2299.976 ms] KILIT  P1, A kilidini aldi
+[  2299.981 ms] URET   P1, A tamponuna 1000147 ekledi (1/6)
+[  2299.983 ms] KILIT  P1, A kilidini birakti
+[  2299.990 ms] KILIT  P2, A kilidini aldi
+[  2299.993 ms] URET   P2, A tamponuna 2000147 ekledi (2/6)
+[  2299.996 ms] KILIT  P2, A kilidini birakti
+[  2300.002 ms] KILIT  C1, A kilidini aldi
+[  2300.005 ms] TUKET  C1, A tamponundan 1000147 aldi (1/6)
+[  2300.007 ms] KILIT  C1, A kilidini birakti
+[  2300.014 ms] TUKET  C2, A tamponundan 2000147 aldi (0/6)
+[  2300.016 ms] KILIT  C2, A kilidini birakti
+[  2320.464 ms] KILIT  C2, A kilidini aldi
+[  2320.473 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2320.476 ms] KILIT  P1, A kilidini bekliyor
+[  2320.482 ms] KILIT  P2, A kilidini aldi
+[  2320.509 ms] KILIT  C1, A kilidini bekliyor
+[  2320.517 ms] URET   P2, A tamponuna 2000148 ekledi (1/6)
+[  2320.521 ms] KILIT  P2, A kilidini birakti
+[  2320.527 ms] KILIT  P1, A kilidini aldi
+[  2320.530 ms] URET   P1, A tamponuna 1000148 ekledi (2/6)
+[  2320.533 ms] KILIT  P1, A kilidini birakti
+[  2320.578 ms] TUKET  C2, A tamponundan 2000148 aldi (1/6)
+[  2320.581 ms] KILIT  C2, A kilidini birakti
+[  2320.587 ms] KILIT  C1, A kilidini aldi
+[  2320.589 ms] TUKET  C1, A tamponundan 1000148 aldi (0/6)
+[  2320.591 ms] KILIT  C1, A kilidini birakti
+[  2331.445 ms] KILIT  P2, A kilidini aldi
+[  2331.448 ms] URET   P2, A tamponuna 2000149 ekledi (1/6)
+[  2331.450 ms] KILIT  P2, A kilidini birakti
+[  2331.468 ms] KILIT  C2, A kilidini aldi
+[  2331.503 ms] TUKET  C2, A tamponundan 2000149 aldi (0/6)
+[  2331.509 ms] KILIT  C2, A kilidini birakti
+[  2331.515 ms] KILIT  C1, A kilidini bekliyor
+[  2331.519 ms] KILIT  C1, A kilidini aldi
+[  2331.520 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2331.523 ms] KILIT  P1, A kilidini bekliyor
+[  2331.529 ms] KILIT  P1, A kilidini aldi
+[  2331.532 ms] URET   P1, A tamponuna 1000149 ekledi (1/6)
+[  2331.534 ms] KILIT  P1, A kilidini birakti
+[  2331.536 ms] TUKET  C1, A tamponundan 1000149 aldi (0/6)
+[  2331.538 ms] KILIT  C1, A kilidini birakti
+[  2351.813 ms] KILIT  C1, A kilidini aldi
+[  2351.823 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2351.831 ms] KILIT  P1, A kilidini bekliyor
+[  2351.851 ms] KILIT  P1, A kilidini aldi
+[  2351.858 ms] KILIT  P2, A kilidini bekliyor
+[  2351.867 ms] URET   P1, A tamponuna 1000150 ekledi (1/6)
+[  2351.871 ms] KILIT  P1, A kilidini birakti
+[  2351.880 ms] KILIT  C2, A kilidini bekliyor
+[  2351.887 ms] TUKET  C1, A tamponundan 1000150 aldi (0/6)
+[  2351.892 ms] KILIT  C1, A kilidini birakti
+[  2351.901 ms] KILIT  P2, A kilidini aldi
+[  2351.903 ms] URET   P2, A tamponuna 2000150 ekledi (1/6)
+[  2351.904 ms] KILIT  P2, A kilidini birakti
+[  2351.910 ms] KILIT  C2, A kilidini aldi
+[  2351.911 ms] TUKET  C2, A tamponundan 2000150 aldi (0/6)
+[  2351.913 ms] KILIT  C2, A kilidini birakti
+[  2361.819 ms] KILIT  P1, A kilidini aldi
+[  2361.821 ms] URET   P1, A tamponuna 1000151 ekledi (1/6)
+[  2361.823 ms] KILIT  P1, A kilidini birakti
+[  2361.826 ms] KILIT  C2, A kilidini aldi
+[  2361.829 ms] TUKET  C2, A tamponundan 1000151 aldi (0/6)
+[  2361.832 ms] KILIT  C2, A kilidini birakti
+[  2361.836 ms] KILIT  P2, A kilidini aldi
+[  2361.841 ms] URET   P2, A tamponuna 2000151 ekledi (1/6)
+[  2361.849 ms] KILIT  P2, A kilidini birakti
+[  2361.860 ms] KILIT  C1, A kilidini aldi
+[  2361.865 ms] TUKET  C1, A tamponundan 2000151 aldi (0/6)
+[  2361.867 ms] KILIT  C1, A kilidini birakti
+[  2382.852 ms] KILIT  P2, A kilidini aldi
+[  2382.859 ms] KILIT  C2, A kilidini bekliyor
+[  2382.867 ms] KILIT  C1, A kilidini bekliyor
+[  2382.874 ms] KILIT  P1, A kilidini bekliyor
+[  2382.879 ms] URET   P2, A tamponuna 2000152 ekledi (1/6)
+[  2382.881 ms] KILIT  P2, A kilidini birakti
+[  2382.888 ms] KILIT  C2, A kilidini aldi
+[  2382.890 ms] TUKET  C2, A tamponundan 2000152 aldi (0/6)
+[  2382.891 ms] KILIT  C2, A kilidini birakti
+[  2382.897 ms] KILIT  C1, A kilidini aldi
+[  2382.899 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2382.910 ms] KILIT  P1, A kilidini aldi
+[  2382.919 ms] URET   P1, A tamponuna 1000152 ekledi (1/6)
+[  2382.921 ms] KILIT  P1, A kilidini birakti
+[  2382.924 ms] TUKET  C1, A tamponundan 1000152 aldi (0/6)
+[  2382.927 ms] KILIT  C1, A kilidini birakti
+[  2392.807 ms] KILIT  C2, A kilidini aldi
+[  2392.812 ms] KILIT  P2, A kilidini bekliyor
+[  2392.823 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2392.844 ms] KILIT  C1, A kilidini bekliyor
+[  2392.849 ms] KILIT  C1, A kilidini aldi
+[  2392.851 ms] KILIT  P1, A kilidini bekliyor
+[  2392.863 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2392.872 ms] KILIT  P2, A kilidini aldi
+[  2392.875 ms] URET   P2, A tamponuna 2000153 ekledi (1/6)
+[  2392.878 ms] KILIT  P2, A kilidini birakti
+[  2392.885 ms] KILIT  P1, A kilidini aldi
+[  2392.889 ms] URET   P1, A tamponuna 1000153 ekledi (2/6)
+[  2392.892 ms] KILIT  P1, A kilidini birakti
+[  2392.898 ms] TUKET  C2, A tamponundan 2000153 aldi (1/6)
+[  2392.900 ms] KILIT  C2, A kilidini birakti
+[  2392.907 ms] TUKET  C1, A tamponundan 1000153 aldi (0/6)
+[  2392.910 ms] KILIT  C1, A kilidini birakti
+[  2413.803 ms] KILIT  C2, A kilidini aldi
+[  2413.862 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2413.867 ms] KILIT  P2, A kilidini bekliyor
+[  2413.871 ms] KILIT  P2, A kilidini aldi
+[  2413.876 ms] KILIT  C1, A kilidini bekliyor
+[  2413.880 ms] KILIT  P1, A kilidini bekliyor
+[  2413.885 ms] URET   P2, A tamponuna 2000154 ekledi (1/6)
+[  2413.889 ms] KILIT  P2, A kilidini birakti
+[  2413.899 ms] KILIT  C1, A kilidini aldi
+[  2413.904 ms] TUKET  C1, A tamponundan 2000154 aldi (0/6)
+[  2413.907 ms] KILIT  C1, A kilidini birakti
+[  2413.925 ms] KILIT  P1, A kilidini aldi
+[  2413.930 ms] URET   P1, A tamponuna 1000154 ekledi (1/6)
+[  2413.933 ms] KILIT  P1, A kilidini birakti
+[  2413.946 ms] TUKET  C2, A tamponundan 1000154 aldi (0/6)
+[  2413.949 ms] KILIT  C2, A kilidini birakti
+[  2423.818 ms] KILIT  C2, A kilidini aldi
+[  2423.824 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2423.857 ms] KILIT  P1, A kilidini bekliyor
+[  2423.861 ms] KILIT  P1, A kilidini aldi
+[  2423.866 ms] URET   P1, A tamponuna 1000155 ekledi (1/6)
+[  2423.869 ms] KILIT  P1, A kilidini birakti
+[  2423.877 ms] KILIT  C1, A kilidini aldi
+[  2423.879 ms] KILIT  P2, A kilidini bekliyor
+[  2423.888 ms] TUKET  C1, A tamponundan 1000155 aldi (0/6)
+[  2423.892 ms] KILIT  C1, A kilidini birakti
+[  2423.909 ms] KILIT  P2, A kilidini aldi
+[  2423.914 ms] URET   P2, A tamponuna 2000155 ekledi (1/6)
+[  2423.917 ms] KILIT  P2, A kilidini birakti
+[  2423.924 ms] TUKET  C2, A tamponundan 2000155 aldi (0/6)
+[  2423.929 ms] KILIT  C2, A kilidini birakti
+[  2444.871 ms] KILIT  C2, A kilidini aldi
+[  2444.875 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2444.879 ms] KILIT  P1, A kilidini bekliyor
+[  2444.889 ms] KILIT  P1, A kilidini aldi
+[  2444.902 ms] URET   P1, A tamponuna 1000156 ekledi (1/6)
+[  2444.905 ms] KILIT  P1, A kilidini birakti
+[  2444.917 ms] TUKET  C2, A tamponundan 1000156 aldi (0/6)
+[  2444.922 ms] KILIT  C2, A kilidini birakti
+[  2444.927 ms] KILIT  C1, A kilidini bekliyor
+[  2444.931 ms] KILIT  C1, A kilidini aldi
+[  2444.933 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2444.938 ms] KILIT  P2, A kilidini bekliyor
+[  2444.942 ms] KILIT  P2, A kilidini aldi
+[  2444.946 ms] URET   P2, A tamponuna 2000156 ekledi (1/6)
+[  2444.948 ms] KILIT  P2, A kilidini birakti
+[  2444.955 ms] TUKET  C1, A tamponundan 2000156 aldi (0/6)
+[  2444.958 ms] KILIT  C1, A kilidini birakti
+[  2455.811 ms] KILIT  C2, A kilidini aldi
+[  2455.815 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2455.845 ms] KILIT  P1, A kilidini aldi
+[  2455.854 ms] KILIT  C1, A kilidini bekliyor
+[  2455.859 ms] KILIT  P2, A kilidini bekliyor
+[  2455.863 ms] URET   P1, A tamponuna 1000157 ekledi (1/6)
+[  2455.866 ms] KILIT  P1, A kilidini birakti
+[  2455.876 ms] KILIT  C1, A kilidini aldi
+[  2455.878 ms] TUKET  C1, A tamponundan 1000157 aldi (0/6)
+[  2455.881 ms] KILIT  C1, A kilidini birakti
+[  2455.896 ms] KILIT  P2, A kilidini aldi
+[  2455.900 ms] URET   P2, A tamponuna 2000157 ekledi (1/6)
+[  2455.903 ms] KILIT  P2, A kilidini birakti
+[  2455.907 ms] TUKET  C2, A tamponundan 2000157 aldi (0/6)
+[  2455.912 ms] KILIT  C2, A kilidini birakti
+[  2476.836 ms] KILIT  C1, A kilidini aldi
+[  2476.845 ms] KILIT  P2, A kilidini bekliyor
+[  2476.871 ms] KILIT  C2, A kilidini bekliyor
+[  2476.877 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2476.883 ms] KILIT  P1, A kilidini bekliyor
+[  2476.895 ms] KILIT  C2, A kilidini aldi
+[  2476.897 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2476.908 ms] KILIT  P2, A kilidini aldi
+[  2476.913 ms] URET   P2, A tamponuna 2000158 ekledi (1/6)
+[  2476.916 ms] KILIT  P2, A kilidini birakti
+[  2476.923 ms] TUKET  C1, A tamponundan 2000158 aldi (0/6)
+[  2476.926 ms] KILIT  C1, A kilidini birakti
+[  2476.930 ms] KILIT  P1, A kilidini aldi
+[  2476.935 ms] URET   P1, A tamponuna 1000158 ekledi (1/6)
+[  2476.937 ms] KILIT  P1, A kilidini birakti
+[  2476.951 ms] TUKET  C2, A tamponundan 1000158 aldi (0/6)
+[  2476.953 ms] KILIT  C2, A kilidini birakti
+[  2486.833 ms] KILIT  P2, A kilidini aldi
+[  2486.839 ms] URET   P2, A tamponuna 2000159 ekledi (1/6)
+[  2486.907 ms] KILIT  P2, A kilidini birakti
+[  2486.912 ms] KILIT  P1, A kilidini bekliyor
+[  2486.917 ms] KILIT  P1, A kilidini aldi
+[  2486.919 ms] URET   P1, A tamponuna 1000159 ekledi (2/6)
+[  2486.923 ms] KILIT  P1, A kilidini birakti
+[  2486.927 ms] KILIT  C1, A kilidini bekliyor
+[  2486.934 ms] KILIT  C1, A kilidini aldi
+[  2486.938 ms] TUKET  C1, A tamponundan 2000159 aldi (1/6)
+[  2486.941 ms] KILIT  C1, A kilidini birakti
+[  2486.945 ms] KILIT  C2, A kilidini bekliyor
+[  2486.951 ms] KILIT  C2, A kilidini aldi
+[  2486.954 ms] TUKET  C2, A tamponundan 1000159 aldi (0/6)
+[  2486.956 ms] KILIT  C2, A kilidini birakti
+[  2508.806 ms] KILIT  C2, A kilidini aldi
+[  2508.810 ms] BEKLE  C2, A tamponu bos oldugu icin bekliyor
+[  2508.830 ms] KILIT  C1, A kilidini bekliyor
+[  2508.843 ms] KILIT  P2, A kilidini aldi
+[  2508.853 ms] KILIT  P1, A kilidini bekliyor
+[  2508.860 ms] URET   P2, A tamponuna 2000160 ekledi (1/6)
+[  2508.863 ms] KILIT  P2, A kilidini birakti
+[  2508.869 ms] KILIT  C1, A kilidini aldi
+[  2508.871 ms] TUKET  C1, A tamponundan 2000160 aldi (0/6)
+[  2508.873 ms] KILIT  C1, A kilidini birakti
+[  2508.883 ms] KILIT  P1, A kilidini aldi
+[  2508.887 ms] URET   P1, A tamponuna 1000160 ekledi (1/6)
+[  2508.888 ms] KILIT  P1, A kilidini birakti
+[  2508.900 ms] TUKET  C2, A tamponundan 1000160 aldi (0/6)
+[  2508.904 ms] KILIT  C2, A kilidini birakti
+[  2518.893 ms] KILIT  P1, A kilidini aldi
+[  2518.898 ms] URET   P1, A tamponuna 1000161 ekledi (1/6)
+[  2518.908 ms] KILIT  C2, A kilidini bekliyor
+[  2518.925 ms] KILIT  P1, A kilidini birakti
+[  2518.930 ms] KILIT  C1, A kilidini bekliyor
+[  2518.943 ms] KILIT  P2, A kilidini bekliyor
+[  2518.948 ms] KILIT  C2, A kilidini aldi
+[  2518.951 ms] TUKET  C2, A tamponundan 1000161 aldi (0/6)
+[  2518.953 ms] KILIT  C2, A kilidini birakti
+[  2518.958 ms] KILIT  C1, A kilidini aldi
+[  2518.959 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[  2518.965 ms] KILIT  P2, A kilidini aldi
+[  2518.968 ms] URET   P2, A tamponuna 2000161 ekledi (1/6)
+[  2518.969 ms] KILIT  P2, A kilidini birakti
+[  2518.975 ms] TUKET  C1, A tamponundan 2000161 aldi (0/6)
+[  2518.976 ms] KILIT  C1, A kilidini birakti
+[  2540.071 ms] KILIT  P1, A kilidini aldi
+[  2540.080 ms] KILIT  P2, A kilidini bekliyor
+[  2540.087 ms] URET   P1, A tamponuna 1000162 ekledi (1/6)
+[  2540.113 ms] KILIT  P1, A kilidini birakti
+[  2540.123 ms] KILIT  C2, A kilidini bekliyor
+[  2540.131 ms] KILIT  C1, A kilidini bekliyor
+[  2540.139 ms] KILIT  P2, A kilidini aldi
+[  2540.142 ms] URET   P2, A tamponuna 2000162 ekledi (2/6)
+[  2540.144 ms] KILIT  P2, A kilidini birakti
+[  2540.150 ms] KILIT  C2, A kilidini aldi
+... (52780 satir kisaltildi) ...
+[ 59445.648 ms] KILIT  C1, A kilidini aldi
+[ 59445.702 ms] TUKET  C1, A tamponundan 2003802 aldi (2/6)
+[ 59445.719 ms] KILIT  C1, A kilidini birakti
+[ 59445.734 ms] KILIT  C2, A kilidini bekliyor
+[ 59445.762 ms] KILIT  C2, A kilidini aldi
+[ 59445.777 ms] TUKET  C2, A tamponundan 1003803 aldi (1/6)
+[ 59445.791 ms] KILIT  C2, A kilidini birakti
+[ 59454.159 ms] KILIT  P2, A kilidini aldi
+[ 59454.183 ms] KILIT  P1, A kilidini bekliyor
+[ 59454.198 ms] URET   P2, A tamponuna 2003804 ekledi (2/6)
+[ 59454.200 ms] KILIT  P2, A kilidini birakti
+[ 59454.206 ms] KILIT  P1, A kilidini aldi
+[ 59454.208 ms] URET   P1, A tamponuna 1003804 ekledi (3/6)
+[ 59454.210 ms] KILIT  P1, A kilidini birakti
+[ 59456.193 ms] KILIT  C2, A kilidini aldi
+[ 59456.242 ms] TUKET  C2, A tamponundan 2003803 aldi (2/6)
+[ 59456.267 ms] KILIT  C2, A kilidini birakti
+[ 59456.318 ms] KILIT  C1, A kilidini bekliyor
+[ 59456.336 ms] KILIT  C1, A kilidini aldi
+[ 59456.350 ms] TUKET  C1, A tamponundan 2003804 aldi (1/6)
+[ 59456.366 ms] KILIT  C1, A kilidini birakti
+[ 59476.255 ms] KILIT  P1, A kilidini aldi
+[ 59476.303 ms] URET   P1, A tamponuna 1003805 ekledi (2/6)
+[ 59476.457 ms] KILIT  P1, A kilidini birakti
+[ 59476.482 ms] KILIT  P2, A kilidini bekliyor
+[ 59476.502 ms] KILIT  P2, A kilidini aldi
+[ 59476.516 ms] URET   P2, A tamponuna 2003805 ekledi (3/6)
+[ 59476.529 ms] KILIT  P2, A kilidini birakti
+[ 59477.219 ms] KILIT  C1, A kilidini aldi
+[ 59477.258 ms] TUKET  C1, A tamponundan 1003804 aldi (2/6)
+[ 59477.267 ms] KILIT  C1, A kilidini birakti
+[ 59477.291 ms] KILIT  C2, A kilidini bekliyor
+[ 59477.317 ms] KILIT  C2, A kilidini aldi
+[ 59477.331 ms] TUKET  C2, A tamponundan 1003805 aldi (1/6)
+[ 59477.345 ms] KILIT  C2, A kilidini birakti
+[ 59486.381 ms] KILIT  P1, A kilidini aldi
+[ 59486.398 ms] URET   P1, A tamponuna 1003806 ekledi (2/6)
+[ 59486.437 ms] KILIT  P1, A kilidini birakti
+[ 59486.463 ms] KILIT  P2, A kilidini bekliyor
+[ 59486.478 ms] KILIT  P2, A kilidini aldi
+[ 59486.491 ms] URET   P2, A tamponuna 2003806 ekledi (3/6)
+[ 59486.505 ms] KILIT  P2, A kilidini birakti
+[ 59487.472 ms] KILIT  C1, A kilidini aldi
+[ 59487.526 ms] TUKET  C1, A tamponundan 2003805 aldi (2/6)
+[ 59487.543 ms] KILIT  C1, A kilidini birakti
+[ 59487.568 ms] KILIT  C2, A kilidini bekliyor
+[ 59487.601 ms] KILIT  C2, A kilidini aldi
+[ 59487.619 ms] TUKET  C2, A tamponundan 1003806 aldi (1/6)
+[ 59487.628 ms] KILIT  C2, A kilidini birakti
+[ 59506.549 ms] KILIT  P2, A kilidini aldi
+[ 59506.576 ms] URET   P2, A tamponuna 2003807 ekledi (2/6)
+[ 59506.589 ms] KILIT  P2, A kilidini birakti
+[ 59506.608 ms] KILIT  P1, A kilidini bekliyor
+[ 59506.641 ms] KILIT  P1, A kilidini aldi
+[ 59506.658 ms] URET   P1, A tamponuna 1003807 ekledi (3/6)
+[ 59506.666 ms] KILIT  P1, A kilidini birakti
+[ 59507.499 ms] KILIT  C1, A kilidini aldi
+[ 59507.554 ms] TUKET  C1, A tamponundan 2003806 aldi (2/6)
+[ 59507.572 ms] KILIT  C1, A kilidini birakti
+[ 59507.616 ms] KILIT  C2, A kilidini bekliyor
+[ 59507.635 ms] KILIT  C2, A kilidini aldi
+[ 59507.649 ms] TUKET  C2, A tamponundan 2003807 aldi (1/6)
+[ 59507.663 ms] KILIT  C2, A kilidini birakti
+[ 59517.301 ms] KILIT  P1, A kilidini aldi
+[ 59517.304 ms] URET   P1, A tamponuna 1003808 ekledi (2/6)
+[ 59517.307 ms] KILIT  P1, A kilidini birakti
+[ 59517.313 ms] KILIT  P2, A kilidini aldi
+[ 59517.316 ms] URET   P2, A tamponuna 2003808 ekledi (3/6)
+[ 59517.318 ms] KILIT  P2, A kilidini birakti
+[ 59518.285 ms] KILIT  C2, A kilidini aldi
+[ 59518.288 ms] TUKET  C2, A tamponundan 1003807 aldi (2/6)
+[ 59518.290 ms] KILIT  C2, A kilidini birakti
+[ 59518.296 ms] KILIT  C1, A kilidini aldi
+[ 59518.299 ms] TUKET  C1, A tamponundan 1003808 aldi (1/6)
+[ 59518.302 ms] KILIT  C1, A kilidini birakti
+[ 59538.517 ms] KILIT  P2, A kilidini aldi
+[ 59538.522 ms] URET   P2, A tamponuna 2003809 ekledi (2/6)
+[ 59538.525 ms] KILIT  P2, A kilidini birakti
+[ 59538.537 ms] KILIT  P1, A kilidini aldi
+[ 59538.551 ms] URET   P1, A tamponuna 1003809 ekledi (3/6)
+[ 59538.558 ms] KILIT  P1, A kilidini birakti
+[ 59539.580 ms] KILIT  C2, A kilidini aldi
+[ 59539.585 ms] TUKET  C2, A tamponundan 2003808 aldi (2/6)
+[ 59539.588 ms] KILIT  C2, A kilidini birakti
+[ 59539.604 ms] KILIT  C1, A kilidini bekliyor
+[ 59539.609 ms] KILIT  C1, A kilidini aldi
+[ 59539.611 ms] TUKET  C1, A tamponundan 2003809 aldi (1/6)
+[ 59539.614 ms] KILIT  C1, A kilidini birakti
+[ 59548.880 ms] KILIT  P1, A kilidini aldi
+[ 59548.915 ms] URET   P1, A tamponuna 1003810 ekledi (2/6)
+[ 59548.932 ms] KILIT  P1, A kilidini birakti
+[ 59548.946 ms] KILIT  P2, A kilidini bekliyor
+[ 59548.976 ms] KILIT  P2, A kilidini aldi
+[ 59548.987 ms] URET   P2, A tamponuna 2003810 ekledi (3/6)
+[ 59548.995 ms] KILIT  P2, A kilidini birakti
+[ 59549.905 ms] KILIT  C2, A kilidini aldi
+[ 59549.946 ms] TUKET  C2, A tamponundan 1003809 aldi (2/6)
+[ 59549.961 ms] KILIT  C2, A kilidini birakti
+[ 59550.002 ms] KILIT  C1, A kilidini bekliyor
+[ 59550.017 ms] KILIT  C1, A kilidini aldi
+[ 59550.025 ms] TUKET  C1, A tamponundan 1003810 aldi (1/6)
+[ 59550.034 ms] KILIT  C1, A kilidini birakti
+[ 59569.795 ms] KILIT  P1, A kilidini aldi
+[ 59569.813 ms] URET   P1, A tamponuna 1003811 ekledi (2/6)
+[ 59569.814 ms] KILIT  P1, A kilidini birakti
+[ 59570.043 ms] KILIT  P2, A kilidini bekliyor
+[ 59570.069 ms] KILIT  P2, A kilidini aldi
+[ 59570.084 ms] URET   P2, A tamponuna 2003811 ekledi (3/6)
+[ 59570.098 ms] KILIT  P2, A kilidini birakti
+[ 59570.721 ms] KILIT  C1, A kilidini aldi
+[ 59570.724 ms] TUKET  C1, A tamponundan 2003810 aldi (2/6)
+[ 59570.726 ms] KILIT  C1, A kilidini birakti
+[ 59570.734 ms] KILIT  C2, A kilidini aldi
+[ 59570.738 ms] TUKET  C2, A tamponundan 1003811 aldi (1/6)
+[ 59570.741 ms] KILIT  C2, A kilidini birakti
+[ 59580.722 ms] KILIT  P2, A kilidini aldi
+[ 59580.725 ms] URET   P2, A tamponuna 2003812 ekledi (2/6)
+[ 59580.727 ms] KILIT  P2, A kilidini birakti
+[ 59580.754 ms] KILIT  P1, A kilidini aldi
+[ 59580.756 ms] URET   P1, A tamponuna 1003812 ekledi (3/6)
+[ 59580.758 ms] KILIT  P1, A kilidini birakti
+[ 59581.729 ms] KILIT  C2, A kilidini aldi
+[ 59581.731 ms] TUKET  C2, A tamponundan 2003811 aldi (2/6)
+[ 59581.734 ms] KILIT  C2, A kilidini birakti
+[ 59581.738 ms] KILIT  C1, A kilidini aldi
+[ 59581.741 ms] TUKET  C1, A tamponundan 2003812 aldi (1/6)
+[ 59581.744 ms] KILIT  C1, A kilidini birakti
+[ 59601.717 ms] KILIT  P2, A kilidini aldi
+[ 59601.720 ms] URET   P2, A tamponuna 2003813 ekledi (2/6)
+[ 59601.722 ms] KILIT  P2, A kilidini birakti
+[ 59601.735 ms] KILIT  P1, A kilidini aldi
+[ 59601.738 ms] URET   P1, A tamponuna 1003813 ekledi (3/6)
+[ 59601.741 ms] KILIT  P1, A kilidini birakti
+[ 59602.726 ms] KILIT  C1, A kilidini aldi
+[ 59602.728 ms] TUKET  C1, A tamponundan 1003812 aldi (2/6)
+[ 59602.731 ms] KILIT  C1, A kilidini birakti
+[ 59602.749 ms] KILIT  C2, A kilidini aldi
+[ 59602.751 ms] TUKET  C2, A tamponundan 2003813 aldi (1/6)
+[ 59602.753 ms] KILIT  C2, A kilidini birakti
+[ 59612.723 ms] KILIT  P2, A kilidini aldi
+[ 59612.726 ms] URET   P2, A tamponuna 2003814 ekledi (2/6)
+[ 59612.729 ms] KILIT  P2, A kilidini birakti
+[ 59612.741 ms] KILIT  P1, A kilidini bekliyor
+[ 59612.745 ms] KILIT  P1, A kilidini aldi
+[ 59612.748 ms] URET   P1, A tamponuna 1003814 ekledi (3/6)
+[ 59612.750 ms] KILIT  P1, A kilidini birakti
+[ 59613.738 ms] KILIT  C1, A kilidini aldi
+[ 59613.740 ms] TUKET  C1, A tamponundan 1003813 aldi (2/6)
+[ 59613.744 ms] KILIT  C1, A kilidini birakti
+[ 59613.763 ms] KILIT  C2, A kilidini aldi
+[ 59613.765 ms] TUKET  C2, A tamponundan 2003814 aldi (1/6)
+[ 59613.768 ms] KILIT  C2, A kilidini birakti
+[ 59632.987 ms] KILIT  P2, A kilidini aldi
+[ 59632.993 ms] URET   P2, A tamponuna 2003815 ekledi (2/6)
+[ 59632.997 ms] KILIT  P2, A kilidini birakti
+[ 59633.005 ms] KILIT  P1, A kilidini aldi
+[ 59633.022 ms] URET   P1, A tamponuna 1003815 ekledi (3/6)
+[ 59633.024 ms] KILIT  P1, A kilidini birakti
+[ 59634.123 ms] KILIT  C1, A kilidini aldi
+[ 59634.128 ms] TUKET  C1, A tamponundan 1003814 aldi (2/6)
+[ 59634.130 ms] KILIT  C1, A kilidini birakti
+[ 59634.143 ms] KILIT  C2, A kilidini aldi
+[ 59634.146 ms] TUKET  C2, A tamponundan 2003815 aldi (1/6)
+[ 59634.148 ms] KILIT  C2, A kilidini birakti
+[ 59643.256 ms] KILIT  P2, A kilidini aldi
+[ 59643.272 ms] URET   P2, A tamponuna 2003816 ekledi (2/6)
+[ 59643.289 ms] KILIT  P2, A kilidini birakti
+[ 59643.301 ms] KILIT  P1, A kilidini bekliyor
+[ 59643.308 ms] KILIT  P1, A kilidini aldi
+[ 59643.314 ms] URET   P1, A tamponuna 1003816 ekledi (3/6)
+[ 59643.319 ms] KILIT  P1, A kilidini birakti
+[ 59644.214 ms] KILIT  C2, A kilidini aldi
+[ 59644.246 ms] TUKET  C2, A tamponundan 1003815 aldi (2/6)
+[ 59644.263 ms] KILIT  C2, A kilidini birakti
+[ 59644.301 ms] KILIT  C1, A kilidini bekliyor
+[ 59644.310 ms] KILIT  C1, A kilidini aldi
+[ 59644.316 ms] TUKET  C1, A tamponundan 2003816 aldi (1/6)
+[ 59644.322 ms] KILIT  C1, A kilidini birakti
+[ 59665.071 ms] KILIT  P1, A kilidini aldi
+[ 59665.096 ms] URET   P1, A tamponuna 1003817 ekledi (2/6)
+[ 59665.098 ms] KILIT  P1, A kilidini birakti
+[ 59665.143 ms] KILIT  P2, A kilidini aldi
+[ 59665.146 ms] URET   P2, A tamponuna 2003817 ekledi (3/6)
+[ 59665.149 ms] KILIT  P2, A kilidini birakti
+[ 59666.059 ms] KILIT  C2, A kilidini aldi
+[ 59666.067 ms] TUKET  C2, A tamponundan 1003816 aldi (2/6)
+[ 59666.070 ms] KILIT  C2, A kilidini birakti
+[ 59666.080 ms] KILIT  C1, A kilidini bekliyor
+[ 59666.140 ms] KILIT  C1, A kilidini aldi
+[ 59666.143 ms] TUKET  C1, A tamponundan 1003817 aldi (1/6)
+[ 59666.145 ms] KILIT  C1, A kilidini birakti
+[ 59675.104 ms] KILIT  P2, A kilidini aldi
+[ 59675.112 ms] URET   P2, A tamponuna 2003818 ekledi (2/6)
+[ 59675.115 ms] KILIT  P2, A kilidini birakti
+[ 59675.121 ms] KILIT  P1, A kilidini aldi
+[ 59675.139 ms] URET   P1, A tamponuna 1003818 ekledi (3/6)
+[ 59675.141 ms] KILIT  P1, A kilidini birakti
+[ 59676.139 ms] KILIT  C1, A kilidini aldi
+[ 59676.145 ms] TUKET  C1, A tamponundan 2003817 aldi (2/6)
+[ 59676.148 ms] KILIT  C1, A kilidini birakti
+[ 59676.158 ms] KILIT  C2, A kilidini bekliyor
+[ 59676.161 ms] KILIT  C2, A kilidini aldi
+[ 59676.164 ms] TUKET  C2, A tamponundan 2003818 aldi (1/6)
+[ 59676.167 ms] KILIT  C2, A kilidini birakti
+[ 59696.093 ms] KILIT  P1, A kilidini aldi
+[ 59696.100 ms] KILIT  P2, A kilidini bekliyor
+[ 59696.125 ms] URET   P1, A tamponuna 1003819 ekledi (2/6)
+[ 59696.128 ms] KILIT  P1, A kilidini birakti
+[ 59696.134 ms] KILIT  P2, A kilidini aldi
+[ 59696.137 ms] URET   P2, A tamponuna 2003819 ekledi (3/6)
+[ 59696.139 ms] KILIT  P2, A kilidini birakti
+[ 59697.069 ms] KILIT  C2, A kilidini aldi
+[ 59697.074 ms] TUKET  C2, A tamponundan 1003818 aldi (2/6)
+[ 59697.094 ms] KILIT  C2, A kilidini birakti
+[ 59697.100 ms] KILIT  C1, A kilidini bekliyor
+[ 59697.104 ms] KILIT  C1, A kilidini aldi
+[ 59697.107 ms] TUKET  C1, A tamponundan 1003819 aldi (1/6)
+[ 59697.109 ms] KILIT  C1, A kilidini birakti
+[ 59706.679 ms] KILIT  P1, A kilidini aldi
+[ 59706.682 ms] URET   P1, A tamponuna 1003820 ekledi (2/6)
+[ 59706.684 ms] KILIT  P1, A kilidini birakti
+[ 59706.720 ms] KILIT  P2, A kilidini aldi
+[ 59706.723 ms] URET   P2, A tamponuna 2003820 ekledi (3/6)
+[ 59706.725 ms] KILIT  P2, A kilidini birakti
+[ 59707.593 ms] KILIT  C2, A kilidini aldi
+[ 59707.602 ms] TUKET  C2, A tamponundan 2003819 aldi (2/6)
+[ 59707.605 ms] KILIT  C2, A kilidini birakti
+[ 59707.619 ms] KILIT  C1, A kilidini bekliyor
+[ 59707.631 ms] KILIT  C1, A kilidini aldi
+[ 59707.633 ms] TUKET  C1, A tamponundan 1003820 aldi (1/6)
+[ 59707.636 ms] KILIT  C1, A kilidini birakti
+[ 59729.102 ms] KILIT  P1, A kilidini aldi
+[ 59729.108 ms] URET   P1, A tamponuna 1003821 ekledi (2/6)
+[ 59729.111 ms] KILIT  P1, A kilidini birakti
+[ 59729.142 ms] KILIT  C2, A kilidini aldi
+[ 59729.162 ms] TUKET  C2, A tamponundan 2003820 aldi (1/6)
+[ 59729.166 ms] KILIT  C1, A kilidini bekliyor
+[ 59729.169 ms] KILIT  P2, A kilidini bekliyor
+[ 59729.174 ms] KILIT  C2, A kilidini birakti
+[ 59729.185 ms] KILIT  C1, A kilidini aldi
+[ 59729.188 ms] TUKET  C1, A tamponundan 1003821 aldi (0/6)
+[ 59729.190 ms] KILIT  C1, A kilidini birakti
+[ 59729.196 ms] KILIT  P2, A kilidini aldi
+[ 59729.199 ms] URET   P2, A tamponuna 2003821 ekledi (1/6)
+[ 59729.202 ms] KILIT  P2, A kilidini birakti
+[ 59739.108 ms] KILIT  C2, A kilidini aldi
+[ 59739.116 ms] TUKET  C2, A tamponundan 2003821 aldi (0/6)
+[ 59739.118 ms] KILIT  C2, A kilidini birakti
+[ 59739.126 ms] KILIT  P1, A kilidini bekliyor
+[ 59739.132 ms] KILIT  P1, A kilidini aldi
+[ 59739.142 ms] URET   P1, A tamponuna 1003822 ekledi (1/6)
+[ 59739.145 ms] KILIT  P1, A kilidini birakti
+[ 59739.174 ms] KILIT  P2, A kilidini aldi
+[ 59739.178 ms] URET   P2, A tamponuna 2003822 ekledi (2/6)
+[ 59739.181 ms] KILIT  P2, A kilidini birakti
+[ 59739.190 ms] KILIT  C1, A kilidini bekliyor
+[ 59739.193 ms] KILIT  C1, A kilidini aldi
+[ 59739.195 ms] TUKET  C1, A tamponundan 1003822 aldi (1/6)
+[ 59739.198 ms] KILIT  C1, A kilidini birakti
+[ 59759.668 ms] KILIT  P1, A kilidini aldi
+[ 59759.677 ms] KILIT  C2, A kilidini bekliyor
+[ 59759.711 ms] URET   P1, A tamponuna 1003823 ekledi (2/6)
+[ 59759.718 ms] KILIT  P1, A kilidini birakti
+[ 59759.731 ms] KILIT  C2, A kilidini aldi
+[ 59759.736 ms] TUKET  C2, A tamponundan 2003822 aldi (1/6)
+[ 59759.739 ms] KILIT  C2, A kilidini birakti
+[ 59759.742 ms] KILIT  C1, A kilidini bekliyor
+[ 59759.748 ms] KILIT  C1, A kilidini aldi
+[ 59759.752 ms] KILIT  P2, A kilidini bekliyor
+[ 59759.762 ms] TUKET  C1, A tamponundan 1003823 aldi (0/6)
+[ 59759.766 ms] KILIT  C1, A kilidini birakti
+[ 59759.819 ms] KILIT  P2, A kilidini aldi
+[ 59759.822 ms] URET   P2, A tamponuna 2003823 ekledi (1/6)
+[ 59759.824 ms] KILIT  P2, A kilidini birakti
+[ 59770.644 ms] KILIT  P1, A kilidini aldi
+[ 59770.669 ms] URET   P1, A tamponuna 1003824 ekledi (2/6)
+[ 59770.672 ms] KILIT  C1, A kilidini bekliyor
+[ 59770.678 ms] KILIT  P1, A kilidini birakti
+[ 59770.681 ms] KILIT  C2, A kilidini bekliyor
+[ 59770.685 ms] KILIT  C2, A kilidini aldi
+[ 59770.691 ms] TUKET  C2, A tamponundan 2003823 aldi (1/6)
+[ 59770.693 ms] KILIT  C2, A kilidini birakti
+[ 59770.714 ms] KILIT  P2, A kilidini bekliyor
+[ 59770.718 ms] KILIT  C1, A kilidini aldi
+[ 59770.732 ms] TUKET  C1, A tamponundan 1003824 aldi (0/6)
+[ 59770.741 ms] KILIT  C1, A kilidini birakti
+[ 59770.761 ms] KILIT  P2, A kilidini aldi
+[ 59770.765 ms] URET   P2, A tamponuna 2003824 ekledi (1/6)
+[ 59770.767 ms] KILIT  P2, A kilidini birakti
+[ 59781.654 ms] KILIT  P2, A kilidini aldi
+[ 59781.658 ms] KILIT  C1, A kilidini bekliyor
+[ 59781.671 ms] KILIT  P1, A kilidini bekliyor
+[ 59781.680 ms] URET   P2, A tamponuna 2003825 ekledi (2/6)
+[ 59781.684 ms] KILIT  P2, A kilidini birakti
+[ 59781.688 ms] KILIT  C2, A kilidini bekliyor
+[ 59781.725 ms] KILIT  C1, A kilidini aldi
+[ 59781.730 ms] TUKET  C1, A tamponundan 2003824 aldi (1/6)
+[ 59781.733 ms] KILIT  C1, A kilidini birakti
+[ 59781.743 ms] KILIT  P1, A kilidini aldi
+[ 59781.746 ms] URET   P1, A tamponuna 1003825 ekledi (2/6)
+[ 59781.748 ms] KILIT  P1, A kilidini birakti
+[ 59781.755 ms] KILIT  C2, A kilidini aldi
+[ 59781.758 ms] TUKET  C2, A tamponundan 2003825 aldi (1/6)
+[ 59781.760 ms] KILIT  C2, A kilidini birakti
+[ 59803.626 ms] KILIT  P2, A kilidini aldi
+[ 59803.634 ms] URET   P2, A tamponuna 2003826 ekledi (2/6)
+[ 59803.637 ms] KILIT  P2, A kilidini birakti
+[ 59803.642 ms] KILIT  C1, A kilidini bekliyor
+[ 59803.645 ms] KILIT  C1, A kilidini aldi
+[ 59803.648 ms] TUKET  C1, A tamponundan 1003825 aldi (1/6)
+[ 59803.650 ms] KILIT  C1, A kilidini birakti
+[ 59803.691 ms] KILIT  C2, A kilidini aldi
+[ 59803.694 ms] TUKET  C2, A tamponundan 2003826 aldi (0/6)
+[ 59803.697 ms] KILIT  C2, A kilidini birakti
+[ 59803.712 ms] KILIT  P1, A kilidini aldi
+[ 59803.715 ms] URET   P1, A tamponuna 1003826 ekledi (1/6)
+[ 59803.718 ms] KILIT  P1, A kilidini birakti
+[ 59814.635 ms] KILIT  P1, A kilidini aldi
+[ 59814.646 ms] URET   P1, A tamponuna 1003827 ekledi (2/6)
+[ 59814.652 ms] KILIT  P1, A kilidini birakti
+[ 59814.657 ms] KILIT  C1, A kilidini bekliyor
+[ 59814.677 ms] KILIT  P2, A kilidini bekliyor
+[ 59814.684 ms] KILIT  C2, A kilidini bekliyor
+[ 59814.689 ms] KILIT  C1, A kilidini aldi
+[ 59814.691 ms] TUKET  C1, A tamponundan 1003826 aldi (1/6)
+[ 59814.693 ms] KILIT  C1, A kilidini birakti
+[ 59814.699 ms] KILIT  P2, A kilidini aldi
+[ 59814.701 ms] URET   P2, A tamponuna 2003827 ekledi (2/6)
+[ 59814.703 ms] KILIT  P2, A kilidini birakti
+[ 59814.711 ms] KILIT  C2, A kilidini aldi
+[ 59814.712 ms] TUKET  C2, A tamponundan 1003827 aldi (1/6)
+[ 59814.714 ms] KILIT  C2, A kilidini birakti
+[ 59836.073 ms] KILIT  P2, A kilidini aldi
+[ 59836.078 ms] KILIT  P1, A kilidini bekliyor
+[ 59836.082 ms] KILIT  C1, A kilidini bekliyor
+[ 59836.087 ms] URET   P2, A tamponuna 2003828 ekledi (2/6)
+[ 59836.089 ms] KILIT  P2, A kilidini birakti
+[ 59836.101 ms] KILIT  P1, A kilidini aldi
+[ 59836.110 ms] URET   P1, A tamponuna 1003828 ekledi (3/6)
+[ 59836.119 ms] KILIT  P1, A kilidini birakti
+[ 59836.138 ms] KILIT  C2, A kilidini aldi
+[ 59836.141 ms] TUKET  C2, A tamponundan 2003827 aldi (2/6)
+[ 59836.143 ms] KILIT  C2, A kilidini birakti
+[ 59836.149 ms] KILIT  C1, A kilidini aldi
+[ 59836.152 ms] TUKET  C1, A tamponundan 2003828 aldi (1/6)
+[ 59836.154 ms] KILIT  C1, A kilidini birakti
+[ 59846.085 ms] KILIT  P1, A kilidini aldi
+[ 59846.088 ms] URET   P1, A tamponuna 1003829 ekledi (2/6)
+[ 59846.093 ms] KILIT  P1, A kilidini birakti
+[ 59846.097 ms] KILIT  C1, A kilidini bekliyor
+[ 59846.107 ms] KILIT  P2, A kilidini bekliyor
+[ 59846.111 ms] KILIT  P2, A kilidini aldi
+[ 59846.113 ms] URET   P2, A tamponuna 2003829 ekledi (3/6)
+[ 59846.116 ms] KILIT  P2, A kilidini birakti
+[ 59846.145 ms] KILIT  C1, A kilidini aldi
+[ 59846.148 ms] KILIT  C2, A kilidini bekliyor
+[ 59846.160 ms] TUKET  C1, A tamponundan 1003828 aldi (2/6)
+[ 59846.164 ms] KILIT  C1, A kilidini birakti
+[ 59846.173 ms] KILIT  C2, A kilidini aldi
+[ 59846.176 ms] TUKET  C2, A tamponundan 1003829 aldi (1/6)
+[ 59846.179 ms] KILIT  C2, A kilidini birakti
+[ 59866.638 ms] KILIT  P1, A kilidini aldi
+[ 59866.643 ms] KILIT  C1, A kilidini bekliyor
+[ 59866.649 ms] KILIT  P2, A kilidini bekliyor
+[ 59866.680 ms] URET   P1, A tamponuna 1003830 ekledi (2/6)
+[ 59866.684 ms] KILIT  P1, A kilidini birakti
+[ 59866.691 ms] KILIT  C1, A kilidini aldi
+[ 59866.694 ms] TUKET  C1, A tamponundan 2003829 aldi (1/6)
+[ 59866.696 ms] KILIT  C1, A kilidini birakti
+[ 59866.704 ms] KILIT  P2, A kilidini aldi
+[ 59866.707 ms] KILIT  C2, A kilidini bekliyor
+[ 59866.718 ms] URET   P2, A tamponuna 2003830 ekledi (2/6)
+[ 59866.721 ms] KILIT  P2, A kilidini birakti
+[ 59866.731 ms] KILIT  C2, A kilidini aldi
+[ 59866.734 ms] TUKET  C2, A tamponundan 1003830 aldi (1/6)
+[ 59866.736 ms] KILIT  C2, A kilidini birakti
+[ 59877.245 ms] KILIT  C2, A kilidini aldi
+[ 59877.267 ms] KILIT  P1, A kilidini bekliyor
+[ 59877.279 ms] KILIT  P2, A kilidini bekliyor
+[ 59877.284 ms] TUKET  C2, A tamponundan 2003830 aldi (0/6)
+[ 59877.314 ms] KILIT  C1, A kilidini bekliyor
+[ 59877.326 ms] KILIT  C2, A kilidini birakti
+[ 59877.363 ms] KILIT  P1, A kilidini aldi
+[ 59877.386 ms] URET   P1, A tamponuna 1003831 ekledi (1/6)
+[ 59877.399 ms] KILIT  P1, A kilidini birakti
+[ 59877.439 ms] KILIT  P2, A kilidini aldi
+[ 59877.452 ms] URET   P2, A tamponuna 2003831 ekledi (2/6)
+[ 59877.463 ms] KILIT  P2, A kilidini birakti
+[ 59877.483 ms] KILIT  C1, A kilidini aldi
+[ 59877.486 ms] TUKET  C1, A tamponundan 1003831 aldi (1/6)
+[ 59877.489 ms] KILIT  C1, A kilidini birakti
+[ 59898.282 ms] KILIT  C2, A kilidini aldi
+[ 59898.292 ms] KILIT  C1, A kilidini bekliyor
+[ 59898.297 ms] KILIT  P2, A kilidini bekliyor
+[ 59898.306 ms] KILIT  P1, A kilidini bekliyor
+[ 59898.314 ms] TUKET  C2, A tamponundan 2003831 aldi (0/6)
+[ 59898.320 ms] KILIT  C2, A kilidini birakti
+[ 59898.328 ms] KILIT  C1, A kilidini aldi
+[ 59898.330 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[ 59898.339 ms] KILIT  P2, A kilidini aldi
+[ 59898.345 ms] URET   P2, A tamponuna 2003832 ekledi (1/6)
+[ 59898.348 ms] KILIT  P2, A kilidini birakti
+[ 59898.363 ms] TUKET  C1, A tamponundan 2003832 aldi (0/6)
+[ 59898.368 ms] KILIT  C1, A kilidini birakti
+[ 59898.375 ms] KILIT  P1, A kilidini aldi
+[ 59898.379 ms] URET   P1, A tamponuna 1003832 ekledi (1/6)
+[ 59898.381 ms] KILIT  P1, A kilidini birakti
+[ 59908.269 ms] KILIT  C2, A kilidini aldi
+[ 59908.275 ms] TUKET  C2, A tamponundan 1003832 aldi (0/6)
+[ 59908.286 ms] KILIT  C2, A kilidini birakti
+[ 59908.297 ms] KILIT  C1, A kilidini aldi
+[ 59908.305 ms] KILIT  P2, A kilidini bekliyor
+[ 59908.310 ms] KILIT  P1, A kilidini bekliyor
+[ 59908.324 ms] BEKLE  C1, A tamponu bos oldugu icin bekliyor
+[ 59908.334 ms] KILIT  P2, A kilidini aldi
+[ 59908.338 ms] URET   P2, A tamponuna 2003833 ekledi (1/6)
+[ 59908.341 ms] KILIT  P2, A kilidini birakti
+[ 59908.348 ms] KILIT  P1, A kilidini aldi
+[ 59908.351 ms] URET   P1, A tamponuna 1003833 ekledi (2/6)
+[ 59908.353 ms] KILIT  P1, A kilidini birakti
+[ 59908.363 ms] TUKET  C1, A tamponundan 2003833 aldi (1/6)
+[ 59908.366 ms] KILIT  C1, A kilidini birakti
+[ 59930.293 ms] KILIT  P1, A kilidini aldi
+[ 59930.301 ms] URET   P1, A tamponuna 1003834 ekledi (2/6)
+[ 59930.304 ms] KILIT  P1, A kilidini birakti
+[ 59930.317 ms] KILIT  P2, A kilidini bekliyor
+[ 59930.326 ms] KILIT  C1, A kilidini aldi
+[ 59930.336 ms] TUKET  C1, A tamponundan 1003833 aldi (1/6)
+[ 59930.339 ms] KILIT  C1, A kilidini birakti
+[ 59930.348 ms] KILIT  C2, A kilidini bekliyor
+[ 59930.351 ms] KILIT  C2, A kilidini aldi
+[ 59930.353 ms] TUKET  C2, A tamponundan 1003834 aldi (0/6)
+[ 59930.354 ms] KILIT  C2, A kilidini birakti
+[ 59930.361 ms] KILIT  P2, A kilidini aldi
+[ 59930.363 ms] URET   P2, A tamponuna 2003834 ekledi (1/6)
+[ 59930.364 ms] KILIT  P2, A kilidini birakti
+[ 59940.283 ms] KILIT  C2, A kilidini aldi
+[ 59940.323 ms] TUKET  C2, A tamponundan 2003834 aldi (0/6)
+[ 59940.325 ms] KILIT  C2, A kilidini birakti
+[ 59940.331 ms] KILIT  P1, A kilidini bekliyor
+[ 59940.339 ms] KILIT  P1, A kilidini aldi
+[ 59940.341 ms] URET   P1, A tamponuna 1003835 ekledi (1/6)
+[ 59940.342 ms] KILIT  P1, A kilidini birakti
+[ 59940.349 ms] KILIT  C1, A kilidini bekliyor
+[ 59940.355 ms] KILIT  C1, A kilidini aldi
+[ 59940.357 ms] TUKET  C1, A tamponundan 1003835 aldi (0/6)
+[ 59940.362 ms] KILIT  C1, A kilidini birakti
+[ 59940.366 ms] KILIT  P2, A kilidini bekliyor
+[ 59940.369 ms] KILIT  P2, A kilidini aldi
+[ 59940.372 ms] URET   P2, A tamponuna 2003835 ekledi (1/6)
+[ 59940.375 ms] KILIT  P2, A kilidini birakti
+[ 59961.308 ms] KILIT  C1, A kilidini aldi
+[ 59961.323 ms] TUKET  C1, A tamponundan 2003835 aldi (0/6)
+[ 59961.329 ms] KILIT  C1, A kilidini birakti
+[ 59961.334 ms] KILIT  P1, A kilidini bekliyor
+[ 59961.342 ms] KILIT  P1, A kilidini aldi
+[ 59961.345 ms] URET   P1, A tamponuna 1003836 ekledi (1/6)
+[ 59961.350 ms] KILIT  P1, A kilidini birakti
+[ 59961.353 ms] KILIT  C2, A kilidini bekliyor
+[ 59961.359 ms] KILIT  C2, A kilidini aldi
+[ 59961.363 ms] TUKET  C2, A tamponundan 1003836 aldi (0/6)
+[ 59961.366 ms] KILIT  C2, A kilidini birakti
+[ 59961.384 ms] KILIT  P2, A kilidini bekliyor
+[ 59961.388 ms] KILIT  P2, A kilidini aldi
+[ 59961.391 ms] URET   P2, A tamponuna 2003836 ekledi (1/6)
+[ 59961.394 ms] KILIT  P2, A kilidini birakti
+[ 59972.266 ms] KILIT  P2, A kilidini aldi
+[ 59972.273 ms] URET   P2, A tamponuna 2003837 ekledi (2/6)
+[ 59972.276 ms] KILIT  P2, A kilidini birakti
+[ 59972.303 ms] KILIT  C2, A kilidini aldi
+[ 59972.308 ms] KILIT  C1, A kilidini bekliyor
+[ 59972.332 ms] TUKET  C2, A tamponundan 2003836 aldi (1/6)
+[ 59972.339 ms] KILIT  C2, A kilidini birakti
+[ 59972.344 ms] KILIT  P1, A kilidini bekliyor
+[ 59972.353 ms] KILIT  C1, A kilidini aldi
+[ 59972.356 ms] TUKET  C1, A tamponundan 2003837 aldi (0/6)
+[ 59972.359 ms] KILIT  C1, A kilidini birakti
+[ 59972.365 ms] KILIT  P1, A kilidini aldi
+[ 59972.368 ms] URET   P1, A tamponuna 1003837 ekledi (1/6)
+[ 59972.370 ms] KILIT  P1, A kilidini birakti
+[ 59992.466 ms] KILIT  P1, A kilidini aldi
+[ 59992.473 ms] URET   P1, A tamponuna 1003838 ekledi (2/6)
+[ 59992.476 ms] KILIT  P1, A kilidini birakti
+[ 59992.479 ms] KILIT  C1, A kilidini bekliyor
+[ 59992.486 ms] KILIT  C1, A kilidini aldi
+[ 59992.489 ms] KILIT  P2, A kilidini bekliyor
+[ 59992.501 ms] KILIT  C2, A kilidini bekliyor
+[ 59992.512 ms] TUKET  C1, A tamponundan 1003837 aldi (1/6)
+[ 59992.515 ms] KILIT  C1, A kilidini birakti
+[ 59992.524 ms] KILIT  P2, A kilidini aldi
+[ 59992.527 ms] URET   P2, A tamponuna 2003838 ekledi (2/6)
+[ 59992.530 ms] KILIT  P2, A kilidini birakti
+[ 59992.540 ms] KILIT  C2, A kilidini aldi
+[ 59992.542 ms] TUKET  C2, A tamponundan 1003838 aldi (1/6)
+[ 59992.544 ms] KILIT  C2, A kilidini birakti
+[ 60003.406 ms] KILIT  P1, A kilidini aldi
+[ 60003.409 ms] KILIT  P1, A kilidini birakti
+[ 60003.429 ms] KILIT  P2, A kilidini aldi
+[ 60003.443 ms] KILIT  P2, A kilidini birakti
+[ 60003.576 ms] Tum is parcaciklari sonlandi

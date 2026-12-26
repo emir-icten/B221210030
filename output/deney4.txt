@@ -1,0 +1,34 @@
+[     0.033 ms] Basladi: 14 is parcacigi, 1 tampon, 60 sn
+[ 60058.658 ms] Tum is parcaciklari sonlandi
+
+IP      uretilen tuketilen    kilit(ms)    tampon(ms)
+P1           960         0        129.0           0.0
+P2           960         0        125.3           0.0
+P3           960         0        118.8           0.0
+P4           960         0        115.8           0.0
+C1             0       309         21.5       53627.5
+C2             0       372         22.6       52323.8
+C3             0       416         28.3       51395.4
+C4             0       253         17.3       54764.1
+C5             0       455         54.6       50549.8
+C6             0       365         23.4       52452.4
+C7             0       421         29.1       51309.3
+C8             0       433         26.3       51038.6
+C9             0       437         48.5       50950.5
+C10            0       379         46.5       52148.0
+Tampon A[5]: eklenen=3840 cikan=3840 kalan=0 cekisme=4461 -> TUTARLI
+
+sure_sn=60.00
+verim_oge_sn=64.00
+islem_sn=128.00
+ort_bekleme_ms=67.886
+ort_tamponda_kalis_ms=0.075
+kilit_bloke_ms=807.0
+tampon_bloke_ms=520559.3
+bloke_orani_yuzde=62.07
+cpu_yuzde=0.68
+kilitlenme=0
+kilitlenme_dk=0.00
+geri_alma=0
+dusen=0
+dogruluk=BASARILI

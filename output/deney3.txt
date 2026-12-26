@@ -1,0 +1,969 @@
+[     0.030 ms] Basladi: 9 is parcacigi, 2 tampon, 60 sn (yapay kilitlenme modu)
+[   125.421 ms] *** KILITLENME #1: 6 is parcacigi bloke ***
+[   125.493 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[   125.504 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[   250.517 ms] *** KILITLENME #2: 7 is parcacigi bloke ***
+[   250.584 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[   250.594 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[   375.005 ms] *** KILITLENME #3: 8 is parcacigi bloke ***
+[   375.239 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[   375.260 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[   501.928 ms] *** KILITLENME #4: 9 is parcacigi bloke ***
+[   505.932 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[   505.941 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[   625.448 ms] *** KILITLENME #5: 8 is parcacigi bloke ***
+[   625.485 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[   625.496 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[   812.726 ms] *** KILITLENME #6: 7 is parcacigi bloke ***
+[   812.757 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[   812.762 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[  1060.713 ms] *** KILITLENME #7: 4 is parcacigi bloke ***
+[  1060.743 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[  1060.749 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[  1188.412 ms] *** KILITLENME #8: 7 is parcacigi bloke ***
+[  1188.454 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[  1188.459 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[  1310.748 ms] *** KILITLENME #9: 7 is parcacigi bloke ***
+[  1310.810 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  1310.819 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  1501.380 ms] *** KILITLENME #10: 6 is parcacigi bloke ***
+[  1501.409 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  1501.414 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  1688.365 ms] *** KILITLENME #11: 9 is parcacigi bloke ***
+[  1688.404 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  1688.409 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  1811.938 ms] *** KILITLENME #12: 7 is parcacigi bloke ***
+[  1811.990 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  1811.996 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  2002.130 ms] *** KILITLENME #13: 9 is parcacigi bloke ***
+[  2002.178 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  2002.186 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  2374.215 ms] *** KILITLENME #14: 6 is parcacigi bloke ***
+[  2374.257 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  2374.263 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  2624.516 ms] *** KILITLENME #15: 7 is parcacigi bloke ***
+[  2624.581 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[  2624.586 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[  2748.544 ms] *** KILITLENME #16: 7 is parcacigi bloke ***
+[  2748.596 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[  2748.601 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[  2876.567 ms] *** KILITLENME #17: 9 is parcacigi bloke ***
+[  2876.623 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  2876.632 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  3062.599 ms] *** KILITLENME #18: 9 is parcacigi bloke ***
+[  3062.631 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  3062.636 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  3249.176 ms] *** KILITLENME #19: 7 is parcacigi bloke ***
+[  3249.245 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[  3249.254 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[  3375.691 ms] *** KILITLENME #20: 6 is parcacigi bloke ***
+[  3375.742 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  3375.748 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  3498.777 ms] *** KILITLENME #21: 6 is parcacigi bloke ***
+[  3498.876 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[  3498.889 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[  3624.315 ms] *** KILITLENME #22: 8 is parcacigi bloke ***
+[  3624.341 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  3624.346 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  4250.002 ms] *** KILITLENME #23: 9 is parcacigi bloke ***
+[  4250.041 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  4250.050 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  4435.775 ms] *** KILITLENME #24: 8 is parcacigi bloke ***
+[  4435.822 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  4435.831 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  4561.738 ms] *** KILITLENME #25: 6 is parcacigi bloke ***
+[  4561.772 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  4561.777 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  4687.365 ms] *** KILITLENME #26: 6 is parcacigi bloke ***
+[  4687.398 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  4687.403 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  4875.221 ms] *** KILITLENME #27: 8 is parcacigi bloke ***
+[  4875.283 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  4875.289 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  5001.137 ms] *** KILITLENME #28: 7 is parcacigi bloke ***
+[  5001.216 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  5001.233 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  5123.961 ms] *** KILITLENME #29: 7 is parcacigi bloke ***
+[  5124.005 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[  5124.014 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[  5373.145 ms] *** KILITLENME #30: 9 is parcacigi bloke ***
+[  5373.190 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  5373.200 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  5561.333 ms] *** KILITLENME #31: 7 is parcacigi bloke ***
+[  5561.493 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[  5561.523 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[  5687.789 ms] *** KILITLENME #32: 9 is parcacigi bloke ***
+[  5687.871 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  5687.880 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  5811.373 ms] *** KILITLENME #33: 5 is parcacigi bloke ***
+[  5811.457 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  5811.480 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  5938.053 ms] *** KILITLENME #34: 5 is parcacigi bloke ***
+[  5938.085 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  5938.094 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  6063.451 ms] *** KILITLENME #35: 6 is parcacigi bloke ***
+[  6063.488 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  6063.493 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  6250.443 ms] *** KILITLENME #36: 9 is parcacigi bloke ***
+[  6250.500 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  6250.505 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  6438.216 ms] *** KILITLENME #37: 7 is parcacigi bloke ***
+[  6438.246 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[  6438.253 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[  6563.639 ms] *** KILITLENME #38: 4 is parcacigi bloke ***
+[  6563.779 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[  6563.810 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[  6749.456 ms] *** KILITLENME #39: 7 is parcacigi bloke ***
+[  6749.502 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[  6749.526 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[  6873.374 ms] *** KILITLENME #40: 7 is parcacigi bloke ***
+[  6873.419 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[  6873.424 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[  6999.945 ms] *** KILITLENME #41: 6 is parcacigi bloke ***
+[  6999.973 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  6999.979 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  7249.563 ms] *** KILITLENME #42: 6 is parcacigi bloke ***
+[  7249.688 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  7249.715 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  7626.141 ms] *** KILITLENME #43: 6 is parcacigi bloke ***
+[  7626.179 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  7626.189 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[  7812.104 ms] *** KILITLENME #44: 7 is parcacigi bloke ***
+[  7812.165 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[  7812.174 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[  7939.341 ms] *** KILITLENME #45: 5 is parcacigi bloke ***
+[  7939.398 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  7939.407 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  8187.701 ms] *** KILITLENME #46: 5 is parcacigi bloke ***
+[  8187.725 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  8187.730 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  8500.912 ms] *** KILITLENME #47: 7 is parcacigi bloke ***
+[  8500.960 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[  8500.965 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[  8689.206 ms] *** KILITLENME #48: 9 is parcacigi bloke ***
+[  8689.251 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  8689.260 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  8873.229 ms] *** KILITLENME #49: 9 is parcacigi bloke ***
+[  8873.477 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  8873.524 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  8998.849 ms] *** KILITLENME #50: 8 is parcacigi bloke ***
+[  8998.891 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  8998.900 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  9373.398 ms] *** KILITLENME #51: 4 is parcacigi bloke ***
+[  9373.443 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  9373.449 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  9563.476 ms] *** KILITLENME #52: 9 is parcacigi bloke ***
+[  9563.526 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  9563.535 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  9813.552 ms] *** KILITLENME #53: 8 is parcacigi bloke ***
+[  9813.658 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[  9813.664 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[  9939.090 ms] *** KILITLENME #54: 6 is parcacigi bloke ***
+[  9939.117 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[  9939.122 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 10063.133 ms] *** KILITLENME #55: 7 is parcacigi bloke ***
+[ 10063.288 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 10063.317 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 10189.500 ms] *** KILITLENME #56: 7 is parcacigi bloke ***
+[ 10189.672 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 10189.702 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 10314.125 ms] *** KILITLENME #57: 7 is parcacigi bloke ***
+[ 10314.287 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 10314.317 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 10436.144 ms] *** KILITLENME #58: 7 is parcacigi bloke ***
+[ 10436.305 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 10436.336 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 10623.156 ms] *** KILITLENME #59: 9 is parcacigi bloke ***
+[ 10623.203 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 10623.208 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 10937.332 ms] *** KILITLENME #60: 6 is parcacigi bloke ***
+[ 10937.405 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 10937.414 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 11061.230 ms] *** KILITLENME #61: 7 is parcacigi bloke ***
+[ 11061.294 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 11061.302 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 11188.701 ms] *** KILITLENME #62: 9 is parcacigi bloke ***
+[ 11188.740 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 11188.749 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 11374.128 ms] *** KILITLENME #63: 9 is parcacigi bloke ***
+[ 11374.183 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 11374.188 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 11499.218 ms] *** KILITLENME #64: 7 is parcacigi bloke ***
+[ 11499.255 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 11499.264 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 11686.830 ms] *** KILITLENME #65: 6 is parcacigi bloke ***
+[ 11686.960 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 11686.988 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 11813.356 ms] *** KILITLENME #66: 7 is parcacigi bloke ***
+[ 11813.517 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 11813.548 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 11937.355 ms] *** KILITLENME #67: 7 is parcacigi bloke ***
+[ 11937.396 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 11937.404 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 12061.876 ms] *** KILITLENME #68: 5 is parcacigi bloke ***
+[ 12062.006 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 12062.034 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 12250.347 ms] *** KILITLENME #69: 9 is parcacigi bloke ***
+[ 12250.498 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 12250.525 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 12373.379 ms] *** KILITLENME #70: 9 is parcacigi bloke ***
+[ 12373.438 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 12373.448 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 12686.135 ms] *** KILITLENME #71: 7 is parcacigi bloke ***
+[ 12686.292 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 12686.321 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 12999.350 ms] *** KILITLENME #72: 9 is parcacigi bloke ***
+[ 12999.398 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 12999.403 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 13311.318 ms] *** KILITLENME #73: 5 is parcacigi bloke ***
+[ 13311.344 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 13311.349 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 13811.155 ms] *** KILITLENME #74: 9 is parcacigi bloke ***
+[ 13811.386 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 13811.437 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 13938.207 ms] *** KILITLENME #75: 6 is parcacigi bloke ***
+[ 13938.244 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 13938.252 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 14248.946 ms] *** KILITLENME #76: 4 is parcacigi bloke ***
+[ 14248.977 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 14248.982 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 14377.054 ms] *** KILITLENME #77: 5 is parcacigi bloke ***
+[ 14377.103 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[ 14377.107 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 14562.199 ms] *** KILITLENME #78: 7 is parcacigi bloke ***
+[ 14569.994 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[ 14570.091 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 14938.886 ms] *** KILITLENME #79: 8 is parcacigi bloke ***
+[ 14938.915 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 14938.919 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 15374.909 ms] *** KILITLENME #80: 9 is parcacigi bloke ***
+[ 15375.147 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 15375.200 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 15748.849 ms] *** KILITLENME #81: 9 is parcacigi bloke ***
+[ 15749.053 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 15749.085 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 15874.791 ms] *** KILITLENME #82: 6 is parcacigi bloke ***
+[ 15874.998 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 15875.026 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 16061.789 ms] *** KILITLENME #83: 9 is parcacigi bloke ***
+[ 16061.972 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 16062.001 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 16187.033 ms] *** KILITLENME #84: 8 is parcacigi bloke ***
+[ 16187.094 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 16187.106 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 16310.988 ms] *** KILITLENME #85: 6 is parcacigi bloke ***
+[ 16311.167 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 16311.214 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 16437.145 ms] *** KILITLENME #86: 5 is parcacigi bloke ***
+[ 16437.284 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 16437.312 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 16562.167 ms] *** KILITLENME #87: 7 is parcacigi bloke ***
+[ 16562.385 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 16562.413 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 16686.216 ms] *** KILITLENME #88: 7 is parcacigi bloke ***
+[ 16686.262 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 16686.271 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 16812.012 ms] *** KILITLENME #89: 7 is parcacigi bloke ***
+[ 16812.220 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 16812.268 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 17063.090 ms] *** KILITLENME #90: 9 is parcacigi bloke ***
+[ 17063.131 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 17063.205 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 17188.194 ms] *** KILITLENME #91: 6 is parcacigi bloke ***
+[ 17188.248 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 17188.257 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 17437.692 ms] *** KILITLENME #92: 6 is parcacigi bloke ***
+[ 17437.735 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 17437.753 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 17626.099 ms] *** KILITLENME #93: 6 is parcacigi bloke ***
+[ 17626.288 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 17626.339 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 17812.099 ms] *** KILITLENME #94: 9 is parcacigi bloke ***
+[ 17812.140 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 17812.146 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 17936.316 ms] *** KILITLENME #95: 9 is parcacigi bloke ***
+[ 17936.357 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 17936.365 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 18063.470 ms] *** KILITLENME #96: 9 is parcacigi bloke ***
+[ 18063.721 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 18063.764 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 18251.793 ms] *** KILITLENME #97: 5 is parcacigi bloke ***
+[ 18251.827 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[ 18251.844 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 18374.864 ms] *** KILITLENME #98: 7 is parcacigi bloke ***
+[ 18375.014 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 18375.041 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 18499.658 ms] *** KILITLENME #99: 7 is parcacigi bloke ***
+[ 18499.854 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 18499.905 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 18873.235 ms] *** KILITLENME #100: 9 is parcacigi bloke ***
+[ 18873.272 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 18873.278 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 18998.992 ms] *** KILITLENME #101: 9 is parcacigi bloke ***
+[ 18999.035 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 18999.039 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 19312.996 ms] *** KILITLENME #102: 8 is parcacigi bloke ***
+[ 19313.028 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 19313.033 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 19438.679 ms] *** KILITLENME #103: 6 is parcacigi bloke ***
+[ 19438.730 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 19438.741 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 19560.717 ms] *** KILITLENME #104: 8 is parcacigi bloke ***
+[ 19560.769 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 19560.776 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 19873.603 ms] *** KILITLENME #105: 9 is parcacigi bloke ***
+[ 19873.647 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 19873.653 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 20061.326 ms] *** KILITLENME #106: 9 is parcacigi bloke ***
+[ 20061.360 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 20061.365 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 20187.071 ms] *** KILITLENME #107: 6 is parcacigi bloke ***
+[ 20187.104 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 20187.112 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 20500.337 ms] *** KILITLENME #108: 9 is parcacigi bloke ***
+[ 20500.382 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 20500.391 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 20687.651 ms] *** KILITLENME #109: 6 is parcacigi bloke ***
+[ 20687.679 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 20687.685 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 20811.083 ms] *** KILITLENME #110: 4 is parcacigi bloke ***
+[ 20811.248 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 20811.276 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 21125.264 ms] *** KILITLENME #111: 9 is parcacigi bloke ***
+[ 21125.331 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 21125.340 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 21250.456 ms] *** KILITLENME #112: 7 is parcacigi bloke ***
+[ 21250.488 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 21250.493 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 21562.976 ms] *** KILITLENME #113: 8 is parcacigi bloke ***
+[ 21563.178 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 21563.212 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 21687.935 ms] *** KILITLENME #114: 6 is parcacigi bloke ***
+[ 21688.160 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 21688.212 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 21810.711 ms] *** KILITLENME #115: 7 is parcacigi bloke ***
+[ 21810.754 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 21810.762 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 21936.179 ms] *** KILITLENME #116: 7 is parcacigi bloke ***
+[ 21936.338 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 21936.365 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 22064.741 ms] *** KILITLENME #117: 7 is parcacigi bloke ***
+[ 22064.793 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 22064.798 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 22373.601 ms] *** KILITLENME #118: 4 is parcacigi bloke ***
+[ 22373.755 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 22373.782 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 22812.552 ms] *** KILITLENME #119: 5 is parcacigi bloke ***
+[ 22812.583 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 22812.588 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 22937.657 ms] *** KILITLENME #120: 7 is parcacigi bloke ***
+[ 22937.816 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 22937.843 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 23062.557 ms] *** KILITLENME #121: 8 is parcacigi bloke ***
+[ 23062.606 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 23062.611 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 23189.261 ms] *** KILITLENME #122: 8 is parcacigi bloke ***
+[ 23189.449 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 23189.477 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 23562.351 ms] *** KILITLENME #123: 9 is parcacigi bloke ***
+[ 23562.578 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 23562.605 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 23749.194 ms] *** KILITLENME #124: 9 is parcacigi bloke ***
+[ 23749.399 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 23749.437 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 23938.167 ms] *** KILITLENME #125: 5 is parcacigi bloke ***
+[ 23938.218 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 23938.223 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 24188.197 ms] *** KILITLENME #126: 6 is parcacigi bloke ***
+[ 24188.394 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 24188.436 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 24376.637 ms] *** KILITLENME #127: 8 is parcacigi bloke ***
+[ 24376.671 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 24376.676 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 24561.551 ms] *** KILITLENME #128: 5 is parcacigi bloke ***
+[ 24561.709 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 24561.737 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 24812.258 ms] *** KILITLENME #129: 9 is parcacigi bloke ***
+[ 24812.316 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 24812.323 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 25123.389 ms] *** KILITLENME #130: 4 is parcacigi bloke ***
+[ 25123.428 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 25123.435 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 25311.075 ms] *** KILITLENME #131: 8 is parcacigi bloke ***
+[ 25311.216 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 25311.243 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 25436.589 ms] *** KILITLENME #132: 8 is parcacigi bloke ***
+[ 25436.731 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 25436.759 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 25623.458 ms] *** KILITLENME #133: 9 is parcacigi bloke ***
+[ 25623.719 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 25623.775 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 25748.812 ms] *** KILITLENME #134: 9 is parcacigi bloke ***
+[ 25749.085 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 25749.127 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 25873.416 ms] *** KILITLENME #135: 9 is parcacigi bloke ***
+[ 25873.617 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 25873.645 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 25998.746 ms] *** KILITLENME #136: 8 is parcacigi bloke ***
+[ 25998.957 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 25998.987 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 26123.635 ms] *** KILITLENME #137: 8 is parcacigi bloke ***
+[ 26123.817 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 26123.845 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 26311.328 ms] *** KILITLENME #138: 9 is parcacigi bloke ***
+[ 26311.364 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 26311.369 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 26623.121 ms] *** KILITLENME #139: 4 is parcacigi bloke ***
+[ 26623.199 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 26623.208 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 26748.863 ms] *** KILITLENME #140: 9 is parcacigi bloke ***
+[ 26748.966 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 26748.973 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 26874.655 ms] *** KILITLENME #141: 8 is parcacigi bloke ***
+[ 26874.690 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 26874.696 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 26999.255 ms] *** KILITLENME #142: 9 is parcacigi bloke ***
+[ 26999.421 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 26999.450 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 27250.011 ms] *** KILITLENME #143: 7 is parcacigi bloke ***
+[ 27250.061 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 27250.066 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 27374.111 ms] *** KILITLENME #144: 6 is parcacigi bloke ***
+[ 27374.152 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 27374.164 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 27498.442 ms] *** KILITLENME #145: 4 is parcacigi bloke ***
+[ 27498.471 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 27498.476 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 27748.459 ms] *** KILITLENME #146: 9 is parcacigi bloke ***
+[ 27748.624 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 27748.651 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 28126.403 ms] *** KILITLENME #147: 4 is parcacigi bloke ***
+[ 28126.431 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 28126.435 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 28313.473 ms] *** KILITLENME #148: 9 is parcacigi bloke ***
+[ 28313.645 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 28313.679 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 28750.520 ms] *** KILITLENME #149: 9 is parcacigi bloke ***
+[ 28750.551 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 28750.556 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 28873.949 ms] *** KILITLENME #150: 6 is parcacigi bloke ***
+[ 28874.093 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 28874.120 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 28999.482 ms] *** KILITLENME #151: 5 is parcacigi bloke ***
+[ 28999.532 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[ 28999.538 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 29186.544 ms] *** KILITLENME #152: 7 is parcacigi bloke ***
+[ 29186.625 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[ 29186.638 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 29313.445 ms] *** KILITLENME #153: 8 is parcacigi bloke ***
+[ 29313.611 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 29313.638 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 29499.852 ms] *** KILITLENME #154: 9 is parcacigi bloke ***
+[ 29499.904 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 29499.918 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 29625.384 ms] *** KILITLENME #155: 6 is parcacigi bloke ***
+[ 29625.432 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 29625.437 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 29812.957 ms] *** KILITLENME #156: 9 is parcacigi bloke ***
+[ 29813.144 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 29813.193 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 29938.422 ms] *** KILITLENME #157: 7 is parcacigi bloke ***
+[ 29938.604 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 29938.647 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 30314.531 ms] *** KILITLENME #158: 6 is parcacigi bloke ***
+[ 30314.595 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 30314.605 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 30436.561 ms] *** KILITLENME #159: 4 is parcacigi bloke ***
+[ 30436.668 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 30436.696 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 30563.453 ms] *** KILITLENME #160: 8 is parcacigi bloke ***
+[ 30563.497 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 30563.503 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 30687.861 ms] *** KILITLENME #161: 9 is parcacigi bloke ***
+[ 30688.122 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 30688.151 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 30813.502 ms] *** KILITLENME #162: 8 is parcacigi bloke ***
+[ 30813.645 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 30813.673 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 30937.413 ms] *** KILITLENME #163: 8 is parcacigi bloke ***
+[ 30937.445 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 30937.450 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 31063.626 ms] *** KILITLENME #164: 6 is parcacigi bloke ***
+[ 31063.814 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[ 31063.841 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 31186.087 ms] *** KILITLENME #165: 7 is parcacigi bloke ***
+[ 31186.248 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[ 31186.276 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 31313.256 ms] *** KILITLENME #166: 7 is parcacigi bloke ***
+[ 31313.406 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[ 31313.433 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 31561.972 ms] *** KILITLENME #167: 9 is parcacigi bloke ***
+[ 31562.162 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 31562.190 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 31686.333 ms] *** KILITLENME #168: 6 is parcacigi bloke ***
+[ 31686.362 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 31686.367 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 32001.745 ms] *** KILITLENME #169: 5 is parcacigi bloke ***
+[ 32001.889 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[ 32001.975 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 32124.986 ms] *** KILITLENME #170: 8 is parcacigi bloke ***
+[ 32125.177 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 32125.208 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 32248.527 ms] *** KILITLENME #171: 6 is parcacigi bloke ***
+[ 32248.739 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 32248.835 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 32373.592 ms] *** KILITLENME #172: 7 is parcacigi bloke ***
+[ 32373.840 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 32373.890 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 32686.324 ms] *** KILITLENME #173: 9 is parcacigi bloke ***
+[ 32686.510 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 32686.537 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 32937.724 ms] *** KILITLENME #174: 9 is parcacigi bloke ***
+[ 32938.059 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 32938.106 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 33061.387 ms] *** KILITLENME #175: 6 is parcacigi bloke ***
+[ 33061.517 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 33061.544 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 33373.958 ms] *** KILITLENME #176: 8 is parcacigi bloke ***
+[ 33374.144 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 33374.175 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 33501.618 ms] *** KILITLENME #177: 8 is parcacigi bloke ***
+[ 33501.852 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 33501.879 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 33624.433 ms] *** KILITLENME #178: 8 is parcacigi bloke ***
+[ 33624.486 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 33624.495 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 33812.484 ms] *** KILITLENME #179: 9 is parcacigi bloke ***
+[ 33812.527 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 33812.536 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 33937.159 ms] *** KILITLENME #180: 5 is parcacigi bloke ***
+[ 33937.327 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 33937.373 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 34061.673 ms] *** KILITLENME #181: 7 is parcacigi bloke ***
+[ 34061.842 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[ 34061.883 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 34187.081 ms] *** KILITLENME #182: 9 is parcacigi bloke ***
+[ 34187.508 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 34187.541 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 34313.784 ms] *** KILITLENME #183: 6 is parcacigi bloke ***
+[ 34313.916 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 34313.944 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 34500.838 ms] *** KILITLENME #184: 7 is parcacigi bloke ***
+[ 34500.880 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 34500.888 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 34688.684 ms] *** KILITLENME #185: 7 is parcacigi bloke ***
+[ 34688.850 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 34688.891 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 34873.908 ms] *** KILITLENME #186: 6 is parcacigi bloke ***
+[ 34874.051 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 34874.078 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 35000.091 ms] *** KILITLENME #187: 6 is parcacigi bloke ***
+[ 35000.259 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 35000.286 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 35126.103 ms] *** KILITLENME #188: 9 is parcacigi bloke ***
+[ 35126.334 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 35126.369 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 35250.304 ms] *** KILITLENME #189: 9 is parcacigi bloke ***
+[ 35250.525 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 35250.558 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 35437.826 ms] *** KILITLENME #190: 9 is parcacigi bloke ***
+[ 35438.031 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 35438.059 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 35625.602 ms] *** KILITLENME #191: 6 is parcacigi bloke ***
+[ 35625.644 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 35625.653 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 35937.315 ms] *** KILITLENME #192: 8 is parcacigi bloke ***
+[ 35937.492 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 35937.520 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 36062.244 ms] *** KILITLENME #193: 9 is parcacigi bloke ***
+[ 36062.486 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 36062.527 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 36375.140 ms] *** KILITLENME #194: 9 is parcacigi bloke ***
+[ 36379.895 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 36380.051 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 36750.938 ms] *** KILITLENME #195: 9 is parcacigi bloke ***
+[ 36751.195 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 36751.222 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 37499.631 ms] *** KILITLENME #196: 4 is parcacigi bloke ***
+[ 37499.700 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 37499.704 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 37623.439 ms] *** KILITLENME #197: 7 is parcacigi bloke ***
+[ 37623.482 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 37623.496 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 37811.000 ms] *** KILITLENME #198: 9 is parcacigi bloke ***
+[ 37811.031 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 37811.036 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 37938.014 ms] *** KILITLENME #199: 6 is parcacigi bloke ***
+[ 37938.295 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 37938.339 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 38063.452 ms] *** KILITLENME #200: 7 is parcacigi bloke ***
+[ 38063.482 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 38063.486 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 38188.257 ms] *** KILITLENME #201: 7 is parcacigi bloke ***
+[ 38188.446 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 38188.474 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 38373.174 ms] *** KILITLENME #202: 5 is parcacigi bloke ***
+[ 38373.352 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 38373.399 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 38560.717 ms] *** KILITLENME #203: 5 is parcacigi bloke ***
+[ 38560.745 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 38560.750 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 38748.452 ms] *** KILITLENME #204: 8 is parcacigi bloke ***
+[ 38748.634 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 38748.662 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 38936.256 ms] *** KILITLENME #205: 5 is parcacigi bloke ***
+[ 38936.285 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 38936.290 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 39186.476 ms] *** KILITLENME #206: 9 is parcacigi bloke ***
+[ 39186.553 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 39186.563 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 39312.215 ms] *** KILITLENME #207: 9 is parcacigi bloke ***
+[ 39312.288 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 39312.298 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 39561.240 ms] *** KILITLENME #208: 8 is parcacigi bloke ***
+[ 39561.277 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 39561.282 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 39686.401 ms] *** KILITLENME #209: 7 is parcacigi bloke ***
+[ 39686.429 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 39686.434 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 39812.843 ms] *** KILITLENME #210: 7 is parcacigi bloke ***
+[ 39812.868 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 39812.873 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 39938.519 ms] *** KILITLENME #211: 7 is parcacigi bloke ***
+[ 39938.571 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 39938.581 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 40062.376 ms] *** KILITLENME #212: 8 is parcacigi bloke ***
+[ 40062.436 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 40062.444 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 40187.973 ms] *** KILITLENME #213: 8 is parcacigi bloke ***
+[ 40188.033 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 40188.042 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 40311.271 ms] *** KILITLENME #214: 8 is parcacigi bloke ***
+[ 40311.412 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 40311.440 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 40435.678 ms] *** KILITLENME #215: 8 is parcacigi bloke ***
+[ 40435.730 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 40435.735 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 40624.326 ms] *** KILITLENME #216: 8 is parcacigi bloke ***
+[ 40624.361 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 40624.366 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 41000.967 ms] *** KILITLENME #217: 9 is parcacigi bloke ***
+[ 41001.185 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 41001.214 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 41123.372 ms] *** KILITLENME #218: 7 is parcacigi bloke ***
+[ 41123.406 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 41123.411 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 41313.940 ms] *** KILITLENME #219: 5 is parcacigi bloke ***
+[ 41313.977 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 41313.985 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 41502.044 ms] *** KILITLENME #220: 9 is parcacigi bloke ***
+[ 41502.226 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 41502.253 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 41750.144 ms] *** KILITLENME #221: 4 is parcacigi bloke ***
+[ 41750.197 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 41750.206 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 41875.150 ms] *** KILITLENME #222: 4 is parcacigi bloke ***
+[ 41875.178 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 41875.183 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 41999.176 ms] *** KILITLENME #223: 9 is parcacigi bloke ***
+[ 41999.354 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 41999.382 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 42125.906 ms] *** KILITLENME #224: 8 is parcacigi bloke ***
+[ 42126.084 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 42126.112 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 42438.631 ms] *** KILITLENME #225: 8 is parcacigi bloke ***
+[ 42438.665 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 42438.670 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 42624.946 ms] *** KILITLENME #226: 6 is parcacigi bloke ***
+[ 42625.142 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 42625.208 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 42749.282 ms] *** KILITLENME #227: 8 is parcacigi bloke ***
+[ 42749.587 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 42749.639 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 42873.754 ms] *** KILITLENME #228: 6 is parcacigi bloke ***
+[ 42873.780 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 42873.785 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 43002.167 ms] *** KILITLENME #229: 7 is parcacigi bloke ***
+[ 43002.200 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 43002.206 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 43123.815 ms] *** KILITLENME #230: 8 is parcacigi bloke ***
+[ 43124.074 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 43124.120 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 43250.080 ms] *** KILITLENME #231: 8 is parcacigi bloke ***
+[ 43250.340 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 43250.395 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 43376.465 ms] *** KILITLENME #232: 6 is parcacigi bloke ***
+[ 43376.667 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 43376.716 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 43564.380 ms] *** KILITLENME #233: 9 is parcacigi bloke ***
+[ 43564.596 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 43564.650 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 43812.512 ms] *** KILITLENME #234: 4 is parcacigi bloke ***
+[ 43812.544 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 43812.549 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 44062.528 ms] *** KILITLENME #235: 9 is parcacigi bloke ***
+[ 44062.569 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 44062.578 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 44248.894 ms] *** KILITLENME #236: 9 is parcacigi bloke ***
+[ 44248.927 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 44248.932 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 44750.155 ms] *** KILITLENME #237: 4 is parcacigi bloke ***
+[ 44750.204 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 44750.209 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 44998.690 ms] *** KILITLENME #238: 8 is parcacigi bloke ***
+[ 44998.864 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 44998.893 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 45560.633 ms] *** KILITLENME #239: 8 is parcacigi bloke ***
+[ 45560.812 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 45560.841 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 45689.187 ms] *** KILITLENME #240: 6 is parcacigi bloke ***
+[ 45689.375 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 45689.425 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 45811.917 ms] *** KILITLENME #241: 5 is parcacigi bloke ***
+[ 45812.124 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[ 45812.172 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 45999.215 ms] *** KILITLENME #242: 9 is parcacigi bloke ***
+[ 45999.492 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 45999.545 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 46125.876 ms] *** KILITLENME #243: 8 is parcacigi bloke ***
+[ 46125.936 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 46125.946 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 46437.311 ms] *** KILITLENME #244: 7 is parcacigi bloke ***
+[ 46437.356 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[ 46437.361 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 46560.745 ms] *** KILITLENME #245: 7 is parcacigi bloke ***
+[ 46560.907 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 46560.936 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 46688.391 ms] *** KILITLENME #246: 9 is parcacigi bloke ***
+[ 46688.438 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 46688.447 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 46874.125 ms] *** KILITLENME #247: 9 is parcacigi bloke ***
+[ 46874.330 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 46874.359 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 47125.630 ms] *** KILITLENME #248: 6 is parcacigi bloke ***
+[ 47125.665 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 47125.670 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 47250.363 ms] *** KILITLENME #249: 5 is parcacigi bloke ***
+[ 47250.560 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 47250.590 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 47376.346 ms] *** KILITLENME #250: 7 is parcacigi bloke ***
+[ 47376.378 ms]     Dongusel bekleme: C2 -[A]-> C1 -[B]-> C2
+[ 47376.405 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 47750.933 ms] *** KILITLENME #251: 8 is parcacigi bloke ***
+[ 47750.969 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 47750.974 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 47873.663 ms] *** KILITLENME #252: 9 is parcacigi bloke ***
+[ 47873.905 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 47873.957 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 48000.490 ms] *** KILITLENME #253: 9 is parcacigi bloke ***
+[ 48000.706 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 48000.734 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 48125.272 ms] *** KILITLENME #254: 9 is parcacigi bloke ***
+[ 48125.481 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 48125.509 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 48685.675 ms] *** KILITLENME #255: 5 is parcacigi bloke ***
+[ 48685.843 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 48685.872 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 48875.237 ms] *** KILITLENME #256: 5 is parcacigi bloke ***
+[ 48875.267 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 48875.285 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 49062.577 ms] *** KILITLENME #257: 8 is parcacigi bloke ***
+[ 49062.780 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 49062.808 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 49248.243 ms] *** KILITLENME #258: 9 is parcacigi bloke ***
+[ 49248.271 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 49248.275 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 49373.729 ms] *** KILITLENME #259: 5 is parcacigi bloke ***
+[ 49373.983 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 49374.030 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 49563.638 ms] *** KILITLENME #260: 5 is parcacigi bloke ***
+[ 49563.770 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 49563.797 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 49750.613 ms] *** KILITLENME #261: 8 is parcacigi bloke ***
+[ 49750.653 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 49750.658 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 49935.839 ms] *** KILITLENME #262: 5 is parcacigi bloke ***
+[ 49935.874 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 49935.882 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 50061.476 ms] *** KILITLENME #263: 9 is parcacigi bloke ***
+[ 50061.531 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 50061.542 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 50185.793 ms] *** KILITLENME #264: 5 is parcacigi bloke ***
+[ 50185.976 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 50186.012 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 50311.712 ms] *** KILITLENME #265: 7 is parcacigi bloke ***
+[ 50311.957 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 50312.013 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 50435.829 ms] *** KILITLENME #266: 7 is parcacigi bloke ***
+[ 50435.890 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 50435.899 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 50563.175 ms] *** KILITLENME #267: 7 is parcacigi bloke ***
+[ 50563.233 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 50563.245 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 50813.547 ms] *** KILITLENME #268: 4 is parcacigi bloke ***
+[ 50813.723 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 50813.771 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 51000.908 ms] *** KILITLENME #269: 8 is parcacigi bloke ***
+[ 51001.110 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 51001.161 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 51185.814 ms] *** KILITLENME #270: 4 is parcacigi bloke ***
+[ 51185.840 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 51185.845 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 51623.294 ms] *** KILITLENME #271: 8 is parcacigi bloke ***
+[ 51623.463 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 51623.467 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 51873.704 ms] *** KILITLENME #272: 7 is parcacigi bloke ***
+[ 51873.877 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 51873.905 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 52000.779 ms] *** KILITLENME #273: 9 is parcacigi bloke ***
+[ 52000.858 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 52000.866 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 52437.053 ms] *** KILITLENME #274: 5 is parcacigi bloke ***
+[ 52437.271 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 52437.324 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 52876.207 ms] *** KILITLENME #275: 9 is parcacigi bloke ***
+[ 52876.386 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 52876.424 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 53312.714 ms] *** KILITLENME #276: 6 is parcacigi bloke ***
+[ 53312.878 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 53312.906 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 53436.152 ms] *** KILITLENME #277: 6 is parcacigi bloke ***
+[ 53436.318 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 53436.346 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 53562.032 ms] *** KILITLENME #278: 9 is parcacigi bloke ***
+[ 53562.104 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 53562.108 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 53687.855 ms] *** KILITLENME #279: 5 is parcacigi bloke ***
+[ 53688.041 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 53688.069 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 53998.548 ms] *** KILITLENME #280: 9 is parcacigi bloke ***
+[ 53998.611 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 53998.617 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 54123.606 ms] *** KILITLENME #281: 6 is parcacigi bloke ***
+[ 54123.675 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 54123.684 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 54312.509 ms] *** KILITLENME #282: 5 is parcacigi bloke ***
+[ 54312.659 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 54312.693 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 54438.386 ms] *** KILITLENME #283: 6 is parcacigi bloke ***
+[ 54438.425 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 54438.434 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 54623.451 ms] *** KILITLENME #284: 9 is parcacigi bloke ***
+[ 54623.742 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 54623.771 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 54874.037 ms] *** KILITLENME #285: 9 is parcacigi bloke ***
+[ 54874.266 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 54874.317 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 55060.867 ms] *** KILITLENME #286: 9 is parcacigi bloke ***
+[ 55060.910 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 55060.915 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 55313.485 ms] *** KILITLENME #287: 8 is parcacigi bloke ***
+[ 55313.684 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 55313.712 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 55437.544 ms] *** KILITLENME #288: 6 is parcacigi bloke ***
+[ 55437.732 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 55437.784 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 55687.804 ms] *** KILITLENME #289: 7 is parcacigi bloke ***
+[ 55688.023 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 55688.056 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 55875.526 ms] *** KILITLENME #290: 5 is parcacigi bloke ***
+[ 55875.695 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 55875.724 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 56062.576 ms] *** KILITLENME #291: 9 is parcacigi bloke ***
+[ 56062.763 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 56062.856 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 56188.130 ms] *** KILITLENME #292: 5 is parcacigi bloke ***
+[ 56188.174 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 56188.179 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 56438.175 ms] *** KILITLENME #293: 6 is parcacigi bloke ***
+[ 56438.354 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 56438.440 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 56625.105 ms] *** KILITLENME #294: 4 is parcacigi bloke ***
+[ 56625.152 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 56625.160 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 56875.206 ms] *** KILITLENME #295: 9 is parcacigi bloke ***
+[ 56875.358 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 56875.385 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 56999.720 ms] *** KILITLENME #296: 7 is parcacigi bloke ***
+[ 56999.855 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 56999.883 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 57188.438 ms] *** KILITLENME #297: 6 is parcacigi bloke ***
+[ 57188.672 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 57188.698 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 57373.489 ms] *** KILITLENME #298: 9 is parcacigi bloke ***
+[ 57373.541 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 57373.546 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 57499.533 ms] *** KILITLENME #299: 8 is parcacigi bloke ***
+[ 57499.855 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 57499.901 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 57623.575 ms] *** KILITLENME #300: 6 is parcacigi bloke ***
+[ 57623.606 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 57623.611 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 57813.477 ms] *** KILITLENME #301: 4 is parcacigi bloke ***
+[ 57813.618 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 57813.646 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 58063.452 ms] *** KILITLENME #302: 9 is parcacigi bloke ***
+[ 58063.663 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 58063.696 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 58188.445 ms] *** KILITLENME #303: 8 is parcacigi bloke ***
+[ 58188.470 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 58188.477 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 58499.091 ms] *** KILITLENME #304: 9 is parcacigi bloke ***
+[ 58499.255 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 58499.284 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 58751.411 ms] *** KILITLENME #305: 5 is parcacigi bloke ***
+[ 58751.454 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 58751.459 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 58937.484 ms] *** KILITLENME #306: 9 is parcacigi bloke ***
+[ 58937.519 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 58937.524 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 59062.922 ms] *** KILITLENME #307: 7 is parcacigi bloke ***
+[ 59062.959 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 59062.965 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 59249.828 ms] *** KILITLENME #308: 9 is parcacigi bloke ***
+[ 59250.288 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 59250.325 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 59374.295 ms] *** KILITLENME #309: 9 is parcacigi bloke ***
+[ 59374.479 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 59374.507 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 59563.072 ms] *** KILITLENME #310: 8 is parcacigi bloke ***
+[ 59563.116 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 59563.125 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 59689.038 ms] *** KILITLENME #311: 5 is parcacigi bloke ***
+[ 59689.075 ms]     Dongusel bekleme: C2 -[A]-> C3 -[B]-> C2
+[ 59689.083 ms]     Kurtarma: C2 kurban secildi, beklemesi iptal ediliyor
+[ 59814.383 ms] *** KILITLENME #312: 8 is parcacigi bloke ***
+[ 59814.426 ms]     Dongusel bekleme: C1 -[B]-> C2 -[A]-> C1
+[ 59814.434 ms]     Kurtarma: C1 kurban secildi, beklemesi iptal ediliyor
+[ 60000.098 ms] *** KILITLENME #313: 9 is parcacigi bloke ***
+[ 60000.164 ms]     Dongusel bekleme: C3 -[B]-> C2 -[A]-> C3
+[ 60000.174 ms]     Kurtarma: C3 kurban secildi, beklemesi iptal ediliyor
+[ 60030.745 ms] Tum is parcaciklari sonlandi
+
+IP      uretilen tuketilen    kilit(ms)    tampon(ms)
+P1           607         0      24229.9       26042.1
+P2           584         0      23103.8       27565.7
+P3           609         0      13906.0       36331.3
+P4           621         0      14726.1       35266.7
+C1           134       134      23807.3       25154.4
+C2           162       162      35166.9       15046.2
+C3           131       131      24436.4       24907.4
+C4             0      1083      42373.7         265.0
+C5             0      1328      38732.6         405.2
+Tampon A[5]: eklenen=1353 cikan=1348 kalan=5 cekisme=2524 -> TUTARLI
+Tampon B[5]: eklenen=1495 cikan=1490 kalan=5 cekisme=1973 -> TUTARLI
+
+sure_sn=60.00
+verim_oge_sn=40.18
+islem_sn=94.77
+ort_bekleme_ms=75.882
+ort_tamponda_kalis_ms=185.705
+kilit_bloke_ms=240482.6
+tampon_bloke_ms=190984.0
+bloke_orani_yuzde=79.90
+cpu_yuzde=0.68
+kilitlenme=313
+kilitlenme_dk=313.00
+geri_alma=312
+dusen=0
+dogruluk=BASARILI
